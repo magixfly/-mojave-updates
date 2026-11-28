@@ -1,10 +1,9 @@
-Stand: 2026-11-28 21:03:05
+Stand: 2026-11-28 21:13:28
 App: 2.74
 IP: 192.168.74.150
-WLAN: 
-Wifi is connected to "Optimus Prime"
-    wlan1 - TetheredState - lastError = 0
+WLAN: LTE (Wi-Fi weak)
+wlan1 - TetheredState - lastError = 0
 Failed to write while dumping service tethering: Broken pipe
 
 ### Exit-Code: 0
-Fernwartung: 
+Fernwartung: zuletzt 158_ww.sh
