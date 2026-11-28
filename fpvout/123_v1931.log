@@ -1,0 +1,11 @@
+== 123_v1931 on mojave-fpv, 2026-11-28 21:23:34, FPV V1.9.29 ==
+VERSION = "V1.9.31"
+active
+active
+active
+cockpit: http 200
+lte: ok -104 3
+remote restart scheduled
+[100%] done
+
+== exit code 0, 11.5 s ==
