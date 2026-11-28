@@ -1,0 +1,19 @@
+== 118_v1930 on mojave-fpv, 2026-11-28 21:00:37, FPV V1.9.29 ==
+--- before: video_width        = 1280 video_height       = 720 video_fps          = 60        # Pi 4 hardware encoder: max 30 at 1080p, 60 at 720p video_bitrate_kbps = 4000      # 4000 = 4 Mbit/s. Lower it if the LTE upload is weak video_idr_period   = 60        # full picture every N frames (30 = once per second) 
+--- after:  video_idr_period = 240
+[fpv-setup] Mojave FPV LTE V1.9.30
+[fpv-setup] video server settings written
+    rpiCameraIDRPeriod: 240
+frames in 5 s: 77
+!!! video not ok - going back
+VERSION = "V1.9.29"
+active
+active
+active
+cockpit: http 200
+lte: login_failed None None
+remote restart scheduled
+[100%] done
+cp: cannot create regular file '/opt/fpv/./mediamtx': Text file busy
+
+== exit code 0, 37.6 s ==
