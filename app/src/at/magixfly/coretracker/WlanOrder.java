@@ -136,6 +136,7 @@ class WlanOrder {
                 SystemClock.sleep(60000);
                 try {
                     if (!c.getSharedPreferences("ct", 0).getBoolean("wlanAuto", true)) continue;
+                    if (WeakWifi.off) { state = "LTE (Wi-Fi weak)"; continue; }   // V2.74: Wi-Fi switched off on purpose
                     if (HotspotBoot.apOn(c)) { noConnSince = 0; state = "Hotspot an"; continue; }
                     long now = SystemClock.elapsedRealtime();
                     String cur = current();

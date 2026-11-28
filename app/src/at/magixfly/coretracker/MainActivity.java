@@ -160,7 +160,7 @@ public class MainActivity extends Activity {
                 if (nc.hasTransport(android.net.NetworkCapabilities.TRANSPORT_CELLULAR)) cell = true;
             }
         } catch (Throwable t) { }
-        if (wifi) return metered ? "phone" : "wifi";
+        if (wifi) return (metered ? "phone" : "wifi") + (cell ? ",lte" : "");   // V2.74: LTE standing by is shown too
         if (HotspotBoot.apOn(this)) return cell ? "ap,lte" : "ap";
         return cell ? "lte" : "none";
     }

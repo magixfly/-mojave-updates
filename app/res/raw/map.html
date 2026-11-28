@@ -433,8 +433,8 @@ var NI={wifi:'<path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 
 function nIco(k){return '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none">'+NI[k]+'</svg>';}
 window.ctNet=function(t){t=t||'';var k='',p=t.indexOf('|');if(p>0&&p<12){k=t.slice(0,p);t=t.slice(p+1);}var e=$('net');
  if(!k){e.textContent=t||'…';}
- else{var lte=k.indexOf('lte')>=0,ap=k.indexOf('ap')==0,txt=k=='lte'?'LTE · SIM':ap?(t.replace(/^no Wi-Fi$/i,'Hotspot')+(lte?' · LTE':'')):k=='none'?'Offline':t;
-  e.title=txt;e.innerHTML=(ap?nIco('ap')+(lte?nIco('lte'):''):nIco(k=='none'?'none':k))+'<span style="overflow:hidden;text-overflow:ellipsis">'+txt.replace(/</g,'&lt;')+'</span>';}
+ else{var lte=k.indexOf('lte')>=0,ap=k.indexOf('ap')==0,txt=k=='lte'?'LTE · SIM':k.indexOf('wifi')==0||k.indexOf('phone')==0?t:ap?(t.replace(/^no Wi-Fi$/i,'Hotspot')+(lte?' · LTE':'')):k=='none'?'Offline':t;
+  var kb=k.split(',')[0];e.title=txt+(lte&&!ap&&kb!=='lte'?' · LTE ready':'');e.innerHTML=(ap?nIco('ap')+(lte?nIco('lte'):''):nIco(kb=='none'?'none':kb)+(lte&&kb!=='lte'?nIco('lte'):''))+'<span style="overflow:hidden;text-overflow:ellipsis">'+txt.replace(/</g,'&lt;')+'</span>';}
  var m=t.match(/(-\d+) dBm/),r=m?+m[1]:0;e.style.color=k=='none'?'#f87171':!m?'#60a5fa':r>=-60?'#60a5fa':r>=-72?'#f5b13d':'#f87171';};
 window.ctMaps=function(pct,mb,st,on){$('maps').style.display=(pct>=100||st=='complete')?'none':'';   // 2.35: hidden when all maps are loaded
  $('mapsBar').style.width=pct+'%';$('mapsT').textContent='Maps '+pct+' % · '+(st=='complete'?'✓':st);$('maps').classList.toggle('on',!!on);$('maps').title=mb+' · tap: start / stop';};
