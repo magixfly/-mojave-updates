@@ -1,0 +1,116 @@
+== 128_authheader on mojave-fpv, 2026-11-28 22:27:01, FPV V1.9.31 ==
+    var rand, date, salt, strAuthHeader;
+    var  tmp, DigestRes,AuthCnonce_f;
+    var HA1, HA2;
+
+
+
+    HA1 = hex_md5(username+ ":" + Authrealm + ":" + passwd);
+    HA2 = hex_md5( requestType + ":" + "/cgi/xml_action.cgi");
+
+    rand = Math.floor(Math.random()*100001)
+           date = new Date().getTime();
+
+    salt = rand+""+date;
+    tmp = hex_md5(salt);
+    AuthCnonce_f = tmp.substring(0,16);
+    //AuthCnonce_f = tmp;
+
+    var strhex = hex(GnCount);
+    var temp = "0000000000" + strhex;
+    var  Authcount = temp.substring(temp.length-8);
+    DigestRes =hex_md5(HA1 + ":" + nonce + ":" + Authcount + ":" + AuthCnonce_f  + ":" + AuthQop + ":"+ HA2);
+
+
+    GnCount++;
+    strAuthHeader = "Digest " + "username=\"" + username + "\", realm=\"" + Authrealm + "\", nonce=\"" + nonce + "\", uri=\"" + "/cgi/xml_action.cgi" + "\", response=\"" + DigestRes + "\", qop=" + AuthQop + ", nc=" + Authcount + ", cnonce=\"" + AuthCnonce_f  +
+    DigestHeader = strAuthHeader ;
+    return strAuthHeader;
+}
+
+
+function getAuthHeaderEx(requestType,file) {
+    // return getCookie("Authheader");
+    var rand, date, salt, strAuthHeader;
+    var  tmp, DigestRes,AuthCnonce_f;
+    var HA1, HA2;
+
+
+
+    HA1 = hex_md5(username+ ":" + Authrealm + ":" + passwd);
+    HA2 = hex_md5( requestType + ":" + "/cgi/xml_action.cgi");
+
+    rand = Math.floor(Math.random()*100001)
+           date = new Date().getTime();
+
+    salt = rand+""+date;
+    tmp = hex_md5(salt);
+    AuthCnonce_f = tmp.substring(0,16);
+    //AuthCnonce_f = tmp;
+
+    var strhex = hex(GnCount);
+    var temp = "0000000000" + strhex;
+    var  Authcount = temp.substring(temp.length-8);
+    DigestRes =hex_md5(HA1 + ":" + nonce + ":" + Authcount + ":" + AuthCnonce_f  + ":" + AuthQop + ":"+ HA2);
+
+
+    GnCount++;
+    strAuthHeader = "username=" + username + "&realm=" + Authrealm + "&nonce=" + nonce + "&uri=/cgi/xml_action.cgi" + "&response=" + DigestRes + "&qop=" + AuthQop + "&nc=" + Authcount + "&cnonce=" + AuthCnonce_f ;
+    DigestHeader = strAuthHeader ;
+    return strAuthHeader;
+}
+
+
+function logOut() {
+    postLogout();
+}
+function displayBlock(id) {
+=== how xml GET requests are sent (getData / getXML) ===
+343:    url = window.location.protocol + "//" + window.location.host + "/xml_action.cgi?method=get&module=duster&file=wan";
+344-    var content =  $.ajax( {
+345-    type: "GET",
+346-    'beforeSend': function(xhr) {
+347-            xhr.setRequestHeader("Authorization",getAuthHeader("GET"))
+348-        },
+349-    url: url,
+350-    dataType: "xml",
+351-    error:function() {
+352-            if(bIsScanNetwork) {
+353-                setTimeout(QueryScanResult, 15000);
+354-            }
+355-        },
+356-    async:false
+357-    }).responseXML;
+--
+380:    url = host+'xml_action.cgi?method=get&module=duster&file='+xmlName;
+381-    // alert(url);
+382-    if(devEnv=="0") {
+383-        content = $.ajax( {
+384-        type: "GET",
+385-        'beforeSend': function(xhr) {
+386-                xhr.setRequestHeader("Authorization",getAuthHeader("GET"))
+387-            },
+388-        url: url,
+389-        dataType: "xml",
+390-        async:false
+391-        }).responseXML;
+392-    } else {
+393-        xmlName="xml/"+xmlName+".xml";
+394-        content = $.ajax( {
+--
+423:    url = host+'xml_action.cgi?method=get&module=duster&file='+xmlName+Date.parse(new Date());
+424-    // alert(url);
+425-    if(devEnv=="0") {
+426-        content = $.ajax( {
+427-        type: "GET",
+428-        'beforeSend': function(xhr) {
+429-                xhr.setRequestHeader("Authorization",getAuthHeader("GET"))
+430-            },
+431-        url: url,
+432-        dataType: "xml",
+433-        async:false
+434-        }).responseXML;
+435-    } else {
+[100%] done
+
+== exit code 0, 0.2 s ==
