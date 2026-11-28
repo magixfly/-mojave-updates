@@ -1,0 +1,14 @@
+== 125_bitrate2500 on mojave-fpv, 2026-11-28 22:19:05, FPV V1.9.31 ==
+video_bitrate_kbps = 2500      # 2500 = 2.5 Mbit/s (test 28.11. for less delay over LTE, before 4000)
+video_idr_period   = 60        # full picture every N frames (60 at 60 fps = once per second)
+emergency: {"on": false}
+[fpv-setup] video server settings written
+    rpiCameraFPS: 60
+    rpiCameraBitrate: 2500000
+    rpiCameraIDRPeriod: 60
+active
+active
+lte: login_failed None None
+[100%] done
+
+== exit code 0, 8.4 s ==
