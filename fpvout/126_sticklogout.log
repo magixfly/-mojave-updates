@@ -1,0 +1,34 @@
+== 126_sticklogout on mojave-fpv, 2026-11-28 22:22:29, FPV V1.9.31 ==
+ajax_calls.js:258:function postLogout() {
+ajax_calls.js:261:    url = host+'xml_action.cgi?Action=logout';
+utils.js:68:            url = window.location.protocol + "//" + window.location.host + "/login.cgi?Action=Digest&username="+username+"&realm="+Authrealm+"&nonce="+nonce+"&response="+DigestRes+"&qop="+AuthQop+"&cnonce="+A
+utils.js:197:function logOut() {
+utils.js:198:    postLogout();
+utils.js:543:            //setResponse = "/login.cgi?Action=Upload&file=" + file + "&username=" +  username + "&realm=" + Authrealm + "&nonce=" + Gnonce + "&response=" +  DigestRes + "&cnonce=" + AuthCnonce_f + "&nc=" + 
+utils.js:544:            setResponse= "/xml_action.cgi?Action=Upload&file=upgrade&command="
+utils.js:546:            setResponse= "/xml_action.cgi?Action=Upload&file=backfile&config_backup="
+utils.js:548:            setResponse = "/login.cgi?Action=Download&file=" + file + "&username=" +  username + "&realm=" + Authrealm + "&nonce=" + Gnonce + "&response=" +  DigestRes + "&cnonce=" + AuthCnonce_f + "&nc=" + 
+utils.js:553:        setResponse = "/login.cgi?Action=Upload&file=" + file + "&username=" +  username + "&realm=" + Authrealm + "&nonce=" + Gnonce + "&response=" +  DigestRes + "&cnonce=" + AuthCnonce_f + "&nc=" + Authco
+x_ajax_calls.js:258:function postLogout() {
+x_ajax_calls.js:261:    url = host+'xml_action.cgi?Action=logout';
+x_download.jQuery.js:34:        $('<form action="'+ url +'" method="'+ (method||'post') + '" target="iframeX">'+inputs+'</form>').appendTo('body').submit().remove();
+x_quick_setup.js:268:    document.getElementById("quickSetupSpan").innerHTML = '<a href="#."  onclick="quickSetup()" id="quickSetup" >Quick Setup</a>  |  <a href="#." id="HelpName" onclick="getMainHelp()">Help</a>  |  <a
+x_quick_setup.js:271:    document.getElementById("LogOutName").innerHTML = jQuery.i18n.prop("LogOutName");
+x_utils.js:68:            url = window.location.protocol + "//" + window.location.host + "/login.cgi?Action=Digest&username="+username+"&realm="+Authrealm+"&nonce="+nonce+"&response="+DigestRes+"&qop="+AuthQop+"&cnonce="
+x_utils.js:197:function logOut() {
+x_utils.js:198:    postLogout();
+x_utils.js:543:            //setResponse = "/login.cgi?Action=Upload&file=" + file + "&username=" +  username + "&realm=" + Authrealm + "&nonce=" + Gnonce + "&response=" +  DigestRes + "&cnonce=" + AuthCnonce_f + "&nc=" 
+x_utils.js:544:            setResponse= "/xml_action.cgi?Action=Upload&file=upgrade&command="
+x_utils.js:546:            setResponse= "/xml_action.cgi?Action=Upload&file=backfile&config_backup="
+x_utils.js:548:            setResponse = "/login.cgi?Action=Download&file=" + file + "&username=" +  username + "&realm=" + Authrealm + "&nonce=" + Gnonce + "&response=" +  DigestRes + "&cnonce=" + AuthCnonce_f + "&nc=" 
+x_utils.js:553:        setResponse = "/login.cgi?Action=Upload&file=" + file + "&username=" +  username + "&realm=" + Authrealm + "&nonce=" + Gnonce + "&response=" +  DigestRes + "&cnonce=" + AuthCnonce_f + "&nc=" + Auth
+index.html:172:				document.getElementById("MainLogOut").innerHTML = jQuery.i18n.prop("LogOutName");
+index.html:308:            document.getElementById("quickSetupSpan").innerHTML = '<a href="#."  onclick="quickSetup()" id="quickSetup" >Quick Setup</a>  |  <a href="#." id="HelpName" onclick="getMainHelp()">Help</a>  |  
+=== session timeout hints ===
+utils.js:6:var _resetTimeOut=600000;
+utils.js:130:    authHeaderIntervalID = setInterval( "clearAuthheader()", _resetTimeOut);
+utils.js:507:    authHeaderIntervalID = setInterval( "clearAuthheader()", _resetTimeOut);
+lte now: login_failed
+[100%] done
+
+== exit code 0, 4.2 s ==
