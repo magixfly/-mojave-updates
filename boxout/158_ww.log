@@ -1,0 +1,10 @@
+### 158_ww  –  2026-11-28 21:07:45
+### Box direkt (App 2.74, 192.168.74.150)
+
+Active default network: 136
+13: wlan1    inet 192.168.74.150/24 brd 192.168.74.255 scope global wl
+17: rmnet_data1    inet 10.60.19.6/30 scope global rmnet_data1\       
+
+### Exit-Code: 0
+
+### Dauer 0 s
