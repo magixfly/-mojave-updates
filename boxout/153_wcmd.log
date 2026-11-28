@@ -1,0 +1,12 @@
+### 153_wcmd  –  2026-11-28 20:58:57
+### Box direkt (App 2.73, 192.168.74.150)
+
+  connect-network <ssid> open|owe|wpa2|wpa3|wep [<passphrase>] [-x] [-m] [-d] [-b <bssid>] [-r auto|none|persistent|non_persistent]
+  status
+  set-connected-score <score>
+  set-network-selection-config <enabled|disabled> <enabled|disabled> -a <associated_network_selection_override>
+/vendor/bin/wpa_cli
+
+### Exit-Code: 0
+
+### Dauer 0 s
