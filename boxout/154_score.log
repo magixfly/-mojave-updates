@@ -1,0 +1,19 @@
+### 154_score  –  2026-11-28 20:59:33
+### Box direkt (App 2.73, 192.168.74.150)
+
+  set-connected-score <score>
+    Set connected wifi network score (to choose between LTE & Wifi for default route).
+    This turns off the active connected scorer (default or external).
+    Only works while connected to a wifi network. This score will stay in effect until you call reset-connected-score or the device disconnects from the current network.
+    <score> - Integer score should be in the range of 0 - 60
+  reset-connected-score
+    Turns on the default connected scorer.
+    Note: Will clear any external scorer set.
+Updating score: 20 for session id: 1377
+Active default network: 137
+1.1.1.1 via 192.168.178.1 dev wlan0 table wlan0 src 192.168.178.235 uid 0 
+github 200 0.275870s
+
+### Exit-Code: 0
+
+### Dauer 6 s
