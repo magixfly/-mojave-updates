@@ -1,0 +1,15 @@
+== 120_idrtest on mojave-fpv, 2026-11-28 21:06:21, FPV V1.9.29 ==
+IDR 60: 121 packets over 8.0 s = 15.1 fps, 0 full pictures
+IDR 60: 121 packets over 8.0 s = 15.1 fps, 0 full pictures
+IDR 120: 121 packets over 8.0 s = 15.1 fps, 0 full pictures
+IDR 120: 121 packets over 8.0 s = 15.1 fps, 0 full pictures
+IDR 60: 121 packets over 8.0 s = 15.1 fps, 0 full pictures
+IDR 60: 121 packets over 8.0 s = 15.1 fps, 0 full pictures
+--- final config: video_idr_period = 60;     rpiCameraIDRPeriod: 15
+VERSION = "V1.9.30"
+active
+active
+active
+[100%] done
+
+== exit code 0, 88.7 s ==
