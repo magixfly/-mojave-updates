@@ -1,0 +1,19 @@
+### 152_net  –  2026-11-28 20:57:21
+### Box direkt (App 2.73, 192.168.74.150)
+
+mWifiInfo SSID: "Optimus Prime", BSSID: ac:a7:f1:b2:a2:71, MAC: b0:5a:44:75:3e:33, IP: /192.168.178.235, Security type: 4, Supplicant state: COMPLETED, Wi-Fi standard: 11n, RSSI: -76, Link speed: 90Mbps, Tx Link speed: 9
+ID: 0 SSID: "Media" PROVIDER-NAME: null BSSID: null FQDN: null HOME-PROVIDER-NETWORK: false PRIO: 0 HIDDEN: false PMF: false CarrierId: -1 SubscriptionId: -1 SubscriptionGroup: null Currently Connected: false User Select
+Failed to write while dumping service wifi: Broken pipe
+10: wlan0    inet 192.168.178.235/24 brd 192.168.178.255 scope global wlan0\       valid_l
+13: wlan1    inet 192.168.74.150/24 brd 192.168.74.255 scope global wlan1\       valid_lft
+15: tun1    inet 100.98.59.36/32 scope global tun1\       valid_lft forever preferred_lft 
+17: rmnet_data1    inet 10.60.19.6/30 scope global rmnet_data1\       valid_lft forever pr
+  NetworkAgentInfo{network{102}  handle{441492361229}  ni{VPN CONNECTED extra: VPN:com.tailscale.ipn} created=2026-11-28
+  NetworkAgentInfo{network{136}  handle{587521249293}  ni{MOBILE[LTE] CONNECTED extra: drei.at} created=2026-11-28T17:31
+  NetworkAgentInfo{network{137}  handle{591816216589}  ni{WIFI CONNECTED extra: } created=2026-11-28T17:50:00.478Z Score
+    mDataConnectionState=2
+Failed to write while dumping service telephony.registry: Broken pipe
+
+### Exit-Code: 0
+
+### Dauer 0 s
