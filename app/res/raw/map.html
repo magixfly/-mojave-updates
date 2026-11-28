@@ -486,7 +486,8 @@ function trkSave(){lw('trkP',JSON.stringify(trkP));}
 function trkUi(){$('mTrk').textContent='Track: '+(trkOn?'on':'off');$('mTrkL').textContent='Track length: '+(trkLen?trkLen+' km':'all');}
 function setTrk(on,hint){trkOn=on;lw('trk',on?'1':'0');if(on){trkC.addTo(map);trkL.addTo(map);trkDraw();}else{map.removeLayer(trkC);map.removeLayer(trkL);}trkUi();
  if(hint){var h=$('azh');h.textContent='TRACK '+(on?'ON':'OFF');h.classList.add('on');clearTimeout(h._t);h._t=setTimeout(function(){h.classList.remove('on')},1500);}}
-function trkAdd(lat,lon,acc,gps){if(!gps||!fahrt||(acc>0&&acc>30))return;var q=[Math.round(lat*1e5)/1e5,Math.round(lon*1e5)/1e5],l=trkP[trkP.length-1];
+function trkAdd(lat,lon,acc,gps){if(!gps||!fahrt||(acc>0&&acc>30))return;var tn=Date.now(),tl=+ls('trkT','0')||0;if(tl&&tn-tl>600000&&trkP.length){trkP=[];trkDraw();}if(tn-tl>15000)lw('trkT',String(tn));   // 2.75: new drive after 10 min standing -> new line
+ var q=[Math.round(lat*1e5)/1e5,Math.round(lon*1e5)/1e5],l=trkP[trkP.length-1];
  if(l&&L.latLng(l).distanceTo(L.latLng(q))<8)return;trkP.push(q);trkCut();if(trkOn)trkDraw();if(++trkN%15==0)trkSave();}
 $('mTrk').onclick=function(){setTrk(!trkOn);};
 function trkLenNext(h){var i=TRKL.indexOf(trkLen);trkLen=TRKL[(i+1)%TRKL.length];lw('trkL',String(trkLen));trkCut();trkDraw();trkSave();trkUi();if(!trkOn)setTrk(true);
