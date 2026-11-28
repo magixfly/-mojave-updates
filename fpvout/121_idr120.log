@@ -1,0 +1,12 @@
+== 121_idr120 on mojave-fpv, 2026-11-28 21:10:06, FPV V1.9.29 ==
+emergency picture: {"on": false}
+net: {"kind": "lte", "name": "", "sig": null, "dev": "eth1", "other": "", "wifi_on": false, "lte_up": true}
+video_idr_period = 120
+[fpv-setup] video server settings written
+    rpiCameraWidth: 1280
+    rpiCameraFPS: 60
+    rpiCameraIDRPeriod: 120
+(the cockpit switches between normal and emergency picture by itself; normal = 60 fps, full picture every 120 = 2 s)
+[100%] done
+
+== exit code 0, 0.2 s ==
