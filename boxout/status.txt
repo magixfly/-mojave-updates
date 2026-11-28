@@ -1,8 +1,9 @@
-Stand: 2026-11-28 21:22:28
+Stand: 2026-11-28 21:32:46
 App: 2.75
 IP: 192.168.74.150
-WLAN: 
+WLAN: Hotspot an
 wlan1 - TetheredState - lastError = 0
+Failed to write while dumping service tethering: Broken pipe
 
 ### Exit-Code: 0
 Fernwartung: 
