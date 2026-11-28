@@ -1,0 +1,61 @@
+== 117_sticklock on mojave-fpv, 2026-11-28 20:55:48, FPV V1.9.29 ==
+index.html:11:                display: inline-block;
+index.html:180:               document.getElementById('lloginfailed').style.display = 'block';
+index.html:328:                eyeOpen.style.display = 'block';
+index.html:331:                eyeClosed.style.display = 'block';
+utils.js:200:function displayBlock(id) {
+utils.js:201:    document.getElementById(id).style.display="block";
+ajax_calls.js:9:function postXML(xmlName,xmlData,timeOutInterval,bHideWaitBox) {
+ajax_calls.js:10://document.getElementById("loadingdivimage").style.display = "block";
+ajax_calls.js:11:	if(undefined == bHideWaitBox) 
+ajax_calls.js:12:		bHideWaitBox = false;
+ajax_calls.js:15:    if(xmlName != "locale" && !bHideWaitBox) {
+ajax_calls.js:16:        sm("PleaseWait",150,100);
+ajax_calls.js:17:        $("#lPleaseWait").text(jQuery.i18n.prop("h1PleaseWait"));
+ajax_calls.js:37:    		if(xmlName != "locale" && !bHideWaitBox) {
+ajax_calls.js:46:            if(xmlName != "locale" && !bHideWaitBox) {
+ajax_calls.js:55:            if(xmlName != "locale" && !bHideWaitBox) {
+ajax_calls.js:94://document.getElementById("loadingdivimage").style.display = "block";
+ajax_calls.js:98:    //    sm("PleaseWait",150,100);
+ajax_calls.js:99:   //     $("#lPleaseWait").text(jQuery.i18n.prop("h1PleaseWait"));
+ajax_calls.js:140:    sm("PleaseWait", 150, 100);
+ajax_calls.js:141:    $("#lPleaseWait").text(jQuery.i18n.prop("h1PleaseWait"));
+ajax_calls.js:181:function postXMLTimeset(xmlName, xmlData, timeOutInterval, queryFun) {
+ajax_calls.js:185:    sm("PleaseWait", 150, 100);
+ajax_calls.js:186:    $("#lPleaseWait").text(jQuery.i18n.prop("h1PleaseWait"));
+ajax_calls.js:222://document.getElementById("loadingdivimage").style.display = "block";
+ajax_calls.js:450:    sm("PleaseWait", 150, 100);
+ajax_calls.js:451:    $("#lPleaseWait").text(jQuery.i18n.prop("h1PleaseWait"));
+ajax_calls.js:826:	sm("PleaseWait", 150, 100);
+ajax_calls.js:827:	$("#lPleaseWait").text(jQuery.i18n.prop("h1PleaseWait"));
+ajax_calls.js:864:	sm("PleaseWait", 150, 100);
+=== login_done ===
+utils.js:12:function login_done(urlData) {
+utils.js-13-    if(urlData.indexOf("200 OK") != -1 ) {
+utils.js-14-        return true;
+utils.js-15-    } else {
+utils.js-16-        return false;
+utils.js-17-    }
+utils.js-18-}
+utils.js-19-function getValue(authstr) {
+utils.js-20-    var arr=authstr.split("=");
+utils.js-21-    return arr[1].substring(1,arr[1].indexOf('\"',2) );
+utils.js-22-}
+utils.js-23-/*
+utils.js-24- * as name suggest it is function which does the authentication
+utils.js-25- * and put the AuthHeader in the Cookies. Uses Digest Auth method
+utils.js-26- */
+utils.js-27-function doLogin(username1,passwd1) {
+utils.js-28-    var url = window.location.protocol + "//" + window.location.host + "/login.cgi";
+utils.js-29-    var loginParam =  getAuthType(url);
+utils.js-30-    //alert(loginParam);
+utils.js-31-    if(loginParam!=null) {
+utils.js-32-        var loginParamArray = loginParam.split(" ");
+utils.js-33-        if(loginParamArray[0] =="Digest") {
+utils.js-34-//nonce="718337c309eacc5dc1d2558936225417", qop="auth"
+utils.js-35-            Authrealm   = getValue(loginParamArray[1]);
+utils.js-36-            nonce = getValue(loginParamArray[2]);
+utils.js-37-            AuthQop = getValue(loginParamArray[3]);
+[100%] done
+
+== exit code 0, 0.3 s ==
