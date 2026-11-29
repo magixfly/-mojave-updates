@@ -1,0 +1,14 @@
+== 132_v1933 on mojave-fpv, 2026-11-29 01:55:41, FPV V1.9.32 ==
+VERSION = "V1.9.33"
+active
+active
+active
+cockpit: http 200
+lte: ok -103 3
+remote restart scheduled
+[100%] done
+Nov 28 22:15:36 mojave-fpv python3[21030]: [lte] login_failed
+Nov 28 22:30:21 mojave-fpv python3[27412]: [lte] ok
+Nov 29 01:55:49 mojave-fpv python3[45983]: [lte] ok
+
+== exit code 0, 15.4 s ==
