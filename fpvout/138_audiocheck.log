@@ -1,0 +1,26 @@
+== 138_audiocheck on mojave-fpv, 2026-11-29 03:15:38, FPV V1.9.33 ==
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import numpy; print('numpy', numpy.__version__)
+    ^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'numpy'
+/usr/bin/aplay
+**** List of PLAYBACK Hardware Devices ****
+card 0: Headphones [bcm2835 Headphones], device 0: bcm2835 Headphones [bcm2835 Headphones]
+  Subdevices: 8/8
+  Subdevice #0: subdevice #0
+  Subdevice #1: subdevice #1
+  Subdevice #2: subdevice #2
+  Subdevice #3: subdevice #3
+  Subdevice #4: subdevice #4
+  Subdevice #5: subdevice #5
+  Subdevice #6: subdevice #6
+  Subdevice #7: subdevice #7
+card 1: vc4hdmi0 [vc4-hdmi-0], device 0: MAI PCM i2s-hifi-0 [MAI PCM i2s-hifi-0]
+11:dtparam=audio=on
+               total        used        free      shared  buff/cache   available
+Mem:             730         298         102          20         406         432
+ 03:15:38 up  8:54,  0 users,  load average: 0.25, 0.31, 0.35
+[100%] done
+
+== exit code 0, 0.2 s ==
