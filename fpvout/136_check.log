@@ -1,0 +1,9 @@
+== 136_check on mojave-fpv, 2026-11-29 02:17:42, FPV V1.9.33 ==
+2026-11-29 01:44:30 median 267 min 183 max 300 n 12 net lte -103 rtt 38 jb 128 fixed None moving None kbit 2502 hz 60
+2026-11-29 02:07:58 median 33 min 33 max 34 n 12 net lte -102 rtt 40 jb 54 fixed None moving None kbit 2503 hz 60
+2026-11-29 02:17:04 median 183 min 150 max 217 n 12 net lte -102 rtt 44 jb 38 fixed 120 moving 63 kbit 2506 hz 60
+fc: {'fc_ok': False, 'reason': 'no answer from FC', 'armed': False, 'mode': 'ELRS', 'vbat': None, 'fix': 0, 'sats': 0, 'lat': None, 'lon': None, 'lq': None}
+lte: ok -96 3
+[100%] done
+
+== exit code 0, 0.3 s ==
