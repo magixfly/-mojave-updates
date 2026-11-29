@@ -1,0 +1,13 @@
+== 133_uartcheck on mojave-fpv, 2026-11-29 01:58:41, FPV V1.9.33 ==
+61:enable_uart=1
+62:dtoverlay=disable-bt
+lrwxrwxrwx 1 root root          7 Nov 28 02:42 /dev/serial0 -> ttyAMA0
+crw-rw---- 1 root dialout 204, 64 Nov 29 01:58 /dev/ttyAMA0
+crw-rw---- 1 root dialout   4, 64 Nov 28 02:42 /dev/ttyS0
+console=tty1
+inactive inactive inactive 
+272:        return serial.Serial(self.cfg["msp_port"], self.cfg["msp_baud"], timeout=0.01)
+status fc: {"v": "V1.9.33", "fc_ok": false, "armed": false, "override_sw": false, "mode": "ELRS", "reason": "no answer from FC", "lq": null, "vbat": null, "amps": null, "mah": null, "fix": 0, "sats": 0, "lat": n
+[100%] done
+
+== exit code 0, 0.1 s ==
