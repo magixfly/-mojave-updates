@@ -1,0 +1,12 @@
+== 135_fccheck on mojave-fpv, 2026-11-29 02:12:45, FPV V1.9.33 ==
+29:msp_port           = /dev/serial0
+30:msp_baud           = 115200
+50:control_mode = msp_rx
+--- raw bytes from FC for 3 s (bridge paused) ---
+answer API_VERSION: none
+answer RAW_GPS: none
+other bytes in 2 s: 0 
+fc: False no answer from FC 0
+[100%] done
+
+== exit code 0, 8.3 s ==
