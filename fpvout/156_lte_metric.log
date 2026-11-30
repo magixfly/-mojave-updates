@@ -1,0 +1,26 @@
+== 156_lte_metric on mojave-fpv, 2026-11-30 20:35:35, FPV V1.9.36 ==
+--- before ---
+default via 192.168.100.33 dev eth1 proto dhcp src 192.168.100.100 metric 100 
+default via 192.168.178.1 dev wlan0 proto dhcp src 192.168.178.169 metric 600 
+netplan-eth0:802-3-ethernet:eth1:0
+netplan-wlan0-Optimus Prime:802-11-wireless:wlan0:0
+tailscale0:tun:tailscale0:0
+lo:loopback:lo:0
+XVII:802-11-wireless::10
+stick device: eth1
+[40%] profile fpv-lte (metric 700: Wi-Fi with 600 wins)
+Connection 'fpv-lte' (a447b5af-d60f-4f69-8366-754a04ff62e6) successfully added.
+Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/5)
+--- after ---
+default via 192.168.178.1 dev wlan0 proto dhcp src 192.168.178.169 metric 600 
+default via 192.168.100.33 dev eth1 proto dhcp src 192.168.100.100 metric 700 
+netplan-wlan0-Optimus Prime:wlan0
+fpv-lte:eth1
+tailscale0:tailscale0
+lo:lo
+{"kind": "wifi", "name": "Optimus Prime", "sig": -46, "dev": "wlan0", "other": "lte", "wifi_on": true, "lte_up": true}
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 42.914/43.477/44.040/0.563 ms
+[100%] done
+
+== exit code 0, 7.8 s ==
