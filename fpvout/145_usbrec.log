@@ -1,0 +1,16 @@
+== 145_usbrec on mojave-fpv, 2026-11-30 13:53:44, FPV V1.9.34 ==
+--- erase and format the USB stick (/dev/sda, 57 GB) ---
+--- mount it at /media/fpvrec (no problem at start if it is missing) ---
+--- recordings to the stick ---
+--- system messages (journal) to the stick ---
+NAME    SIZE FSTYPE LABEL  MOUNTPOINT
+sda    53.7G               
+└─sda1 53.7G ext4   FPVREC /media/fpvrec
+/var/log/journal /dev/sda1[/journal] ext4   rw,noatime
+Environment=FPV_REC=/media/fpvrec/rec
+active
+active
+/dev/sda1        53G  2.1M   53G   1% /media/fpvrec
+[100%] done
+
+== exit code 0, 27.9 s ==
