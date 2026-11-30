@@ -1,0 +1,18 @@
+== 147_overlay_on on mojave-fpv, 2026-11-30 14:01:57, FPV V1.9.35 ==
+--- boot partition must never block the start ---
+PARTUUID=0161d395-01  /boot/firmware  vfat    defaults,nofail          0       2
+--- Tailscale keys: copy into the protected system once a day ---
+timer ok
+--- switch on the overlay file system (system write-protected, changes go to memory) ---
+Processing triggers for initramfs-tools (0.148.4+rpt2) ...
+update-initramfs: Generating /boot/initrd.img-6.18.50+rpt-rpi-v8
+'/boot/initrd.img-6.18.50+rpt-rpi-v8' -> '/boot/firmware/initramfs8'
+update-initramfs: Generating /boot/initrd.img-6.18.50+rpt-rpi-2712
+'/boot/initrd.img-6.18.50+rpt-rpi-2712' -> '/boot/firmware/initramfs_2712'
+cmdline: overlayroot=tmpfs console=tty1 root=PARTUUID=0161d395-02 rootfstype=ext4 fsck.repair=yes rootwait ds=nocloud;i=rpi-imager-1796035355974 cfg80211.ieee80211_regdom=DE
+-rwxr-xr-x 1 root root 12353686 Nov 30 14:02 /boot/firmware/initramfs8
+--- restart in 90 s (after this result is uploaded) ---
+reboot scheduled
+[100%] done
+
+== exit code 0, 46.9 s ==
