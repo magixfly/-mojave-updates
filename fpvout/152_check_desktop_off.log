@@ -1,0 +1,42 @@
+== 152_check_desktop_off on mojave-fpv, 2026-11-30 16:01:18, FPV V1.9.34 ==
+boot: 2026-11-30 15:45:47
+coherent_pool=1M 8250.nr_uarts=1 snd_bcm2835.enable_headphones=0 cgroup_disable=memory numa_policy=interleave nvme.max_host_mem_size_mb=32 snd_bcm2835.enable_headphones=1 snd_bcm2835.enable_hdmi=1 snd_bcm2835.enable_hdmi=0  numa=fake=1 system_heap.max_order=0 iommu_dma_numa_policy=interleave smsc95xx.macaddr=D8:3A:DD:1E:E6:BA vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000  console=tty1 root=PARTUUID=78ac082f-02 rootfstype=ext4 fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles ds=nocloud;i=rpi-imager-1796049017415 cfg80211.ieee80211_regdom=DE
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+--- fstab ---
+proc            /proc           proc    defaults          0       0
+PARTUUID=78ac082f-01  /boot/firmware  vfat    defaults          0       2
+PARTUUID=78ac082f-02  /               ext4    defaults,noatime  0       1
+/dev/mmcblk0p2 ext4 rw,noatime
+--- before ---
+               total        used        free      shared  buff/cache   available
+Mem:             730         340         150          16         311         390
+graphical.target
+[30%] desktop off
+Removed '/etc/systemd/system/display-manager.service'.
+--- after ---
+               total        used        free      shared  buff/cache   available
+Mem:             730         299         140           6         352         430
+multi-user.target
+[60%] state
+active active active active 
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+
+0 loaded units listed.
+inactive
+NAME        LABEL           FSTYPE  SIZE MOUNTPOINT
+loop0       origin:rpi-swap swap    730M 
+sda                                53.7G 
+└─sda1      FPVREC          ext4   53.7G 
+mmcblk0                            59.5G 
+├─mmcblk0p1 bootfs          vfat    512M /boot/firmware
+└─mmcblk0p2 rootfs          ext4     59G /
+zram0       zram0           swap    730M [SWAP]
+{"raw": {"sys_mode": "17", "sys_submode": "17", "tx_rate": "0", "rx_rate": "0", "Battery_charging": "8", "network_name": "Magenta-T-", "rssi": "46", "roaming": "0", "network_type": "0"}, "asu": 46, "d
+
+/dev/mmcblk0p2   58G  4.8G   51G   9% /
+throttled=0x0
+[100%] done
+Removed '/etc/systemd/system/default.target'.
+Created symlink '/etc/systemd/system/default.target' → '/usr/lib/systemd/system/multi-user.target'.
+
+== exit code 0, 13.2 s ==
