@@ -1,0 +1,13 @@
+== 153_tailscale_install on mojave-fpv, 2026-11-30 16:03:59, FPV V1.9.34 ==
+[10%] install tailscale
++ set +x
+Installation complete! Log in to start using Tailscale by running:
+
+tailscale up
+[90%]
+active
+1.104.7
+active
+[100%] done
+
+== exit code 0, 111.0 s ==
