@@ -1,0 +1,13 @@
+== 146_v1935 on mojave-fpv, 2026-11-30 13:59:01, FPV V1.9.34 ==
+VERSION = "V1.9.35"
+active active active 
+rec: {"on": false, "id": null, "t": 0, "stick": true, "free_mb": 53258, "list": [], "cockpit": {"ping": 8, "mb": 0, "vd": null, "vm": null, "how": "", "jb": null, "dec": null, "fps": null, "drop": 0, "res"
+lte: ok -95 True
+overlay off - nothing to do
+/usr/bin/raspi-config
+1
+overlay now: 0
+remote restart scheduled
+[100%] done
+
+== exit code 0, 11.6 s ==
