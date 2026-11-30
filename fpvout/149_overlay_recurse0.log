@@ -1,0 +1,13 @@
+== 149_overlay_recurse0 on mojave-fpv, 2026-11-30 14:09:21, FPV V1.9.35 ==
+--- who keeps the protected card busy ---
+                     USER        PID ACCESS COMMAND
+/media/root-ro:      root     kernel mount /media/root-ro
+/dev/mmcblk0p2 /media/root-ro ext4 rw,relatime 0 0
+/dev/sda1 /media/root-ro/media/fpvrec ext4 ro,noatime 0 0
+/media/root-ro/media/fpvrec /media/root-ro/var/log/journal overlay ro,relatime,lowerdir=/media/root-ro/media/fpvrec,uppe
+--- write protection only for the system, not for USB stick and boot partition ---
+overlayroot=tmpfs:recurse=0 console=tty1 root=PARTUUID=0161d395-02 rootfstype=ext4 fsck.repair=yes rootwait ds=nocloud;i=rpi-imager-1796035355974 cfg80211.ieee80211_regdom=DE
+reboot scheduled
+[100%] done
+
+== exit code 0, 0.1 s ==
