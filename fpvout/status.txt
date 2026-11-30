@@ -1,10 +1,10 @@
-mojave-fpv remote maintenance, FPV V1.9.35
-time      2026-11-30 14:07:07 CET
-uptime    up 2 minutes
-addresses 192.168.100.100 192.168.178.169 100.103.204.62 2001:4bc9:a056:bae0:1427:9504:75e4:31c6 fd7a:115c:a1e0::d131:cc3f
+mojave-fpv remote maintenance, FPV V1.9.34
+time      2026-11-30 15:57:38 CET
+uptime    up 11 minutes
+addresses 192.168.100.100 192.168.178.169 2001:4bc9:a05f:21aa:ae00:33ff:feaa:9633
 wifi      Optimus Prime
-tailscale 100.103.204.62
-temp      58.4 C
+tailscale not installed / not logged in
+temp      52.1 C
 throttled throttled=0x0
 services  video=active bridge=active
-last      148_overlay_check at 2026-11-30 14:07:00
+last      -
