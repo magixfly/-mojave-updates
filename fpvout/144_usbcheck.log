@@ -1,0 +1,16 @@
+== 144_usbcheck on mojave-fpv, 2026-11-30 13:50:29, FPV V1.9.34 ==
+NAME         SIZE TYPE FSTYPE LABEL           MODEL        MOUNTPOINT     TRAN
+loop0        730M loop swap   origin:rpi-swap                             
+sda         53.7G disk                        Mass-Storage                usb
+└─sda1       256M part vfat                                               
+mmcblk0     59.5G disk                                                    mmc
+├─mmcblk0p1  512M part vfat   bootfs                       /boot/firmware mmc
+└─mmcblk0p2   59G part ext4   rootfs                       /              mmc
+zram0        730M disk swap   zram0                        [SWAP]         
+/opt/fpv/recorder.py:7:  /var/lib/fpv/rec/<id>/cam.mp4  cam2.mp4  mic.mp4  tl.jsonl  meta.json
+/opt/fpv/recorder.py:11:REC_DIR = os.environ.get("FPV_REC", "/var/lib/fpv/rec")
+4.0K	/var/lib/fpv/rec
+89:        self.path = os.path.join(STATE_DIR, "state.json")
+[100%] done
+
+== exit code 0, 0.0 s ==
