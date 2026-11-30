@@ -1,8 +1,8 @@
 {
- "fw": "V2.89",
- "fwDatei": "firmware/Core_V2.89.bin",
- "fwGroesse": 2038560,
- "fwMd5": "a0b42d000d9305ece294c0a9562f3ef0",
+ "fw": "V2.90",
+ "fwDatei": "firmware/Core_V2.90.bin",
+ "fwGroesse": 2039744,
+ "fwMd5": "21bf603333cceb235307e4bbdfded1ee",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,12 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.90",
+   "t": [
+    "GPS test: System → Radio off 10 min switches Wi-Fi and ESP-NOW completely off for 10 minutes, then back on by itself. If the GPS finds satellites during that time, the Wi-Fi is the problem"
+   ]
+  },
   {
    "v": "V2.89",
    "t": [
@@ -175,12 +181,6 @@
    "v": "V2.76",
    "t": [
     "New system log on the SD card (/log/sys.log): every start with its reason (power on, crash, watchdog, undervoltage …), Wi-Fi drop-outs with the reason code from the router, ESP-NOW restarts and a sign of life every 10 min. System → System log shows the last 80 lines"
-   ]
-  },
-  {
-   "v": "V2.75",
-   "t": [
-    "System → Online update: the status (e.g. All up to date) now sits next to the update buttons in the same look, green when up to date"
    ]
   }
  ]

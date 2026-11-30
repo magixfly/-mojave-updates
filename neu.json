@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.90",
+  "t": [
+   "GPS test: System → Radio off 10 min switches Wi-Fi and ESP-NOW completely off for 10 minutes, then back on by itself. If the GPS finds satellites during that time, the Wi-Fi is the problem"
+  ]
+ },
+ {
   "v": "V2.89",
   "t": [
    "Core hotspot (car Wi-Fi) and ESP-NOW radio are off by default – they disturb the GPS. The Core only joins home Wi-Fi or the phone hotspot (2.4 GHz only). Switch them on again under Wi-Fi → Core hotspot and Display → Navi → Navi on",
