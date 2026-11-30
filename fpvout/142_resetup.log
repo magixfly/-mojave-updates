@@ -1,0 +1,37 @@
+== 142_resetup on mojave-fpv, 2026-11-30 13:37:05, FPV V1.9.34 ==
+--- connections before ---
+netplan-eth0:802-3-ethernet:eth1:0
+netplan-wlan0-Optimus Prime:802-11-wireless:wlan0:0
+lo:loopback:lo:0
+XVII:802-11-wireless::10
+--- LTE stick profile fpv-lte: any USB network card, after Wi-Fi (metric 700) ---
+Connection 'fpv-lte' (a3d05fae-8e31-493e-bf8b-e4a59a8e9529) successfully added.
+netplan-wlan0-Optimus Prime:wlan0:activated
+fpv-lte:eth1:activated
+lo:lo:activated
+default via 192.168.178.1 dev wlan0 proto dhcp src 192.168.178.169 metric 600 
+default via 192.168.100.33 dev eth1 proto dhcp src 192.168.100.100 metric 700 
+--- keep the journal over restarts ---
+ok
+--- Tailscale (login: you type 'sudo tailscale up' at the Pi) ---
+1.104.7
+--- check ---
+VERSION = "V1.9.34"
+active active active active 
+video_width        = 1280
+video_height       = 720
+video_fps          = 60        # Pi 4 hardware encoder: max 30 at 1080p, 60 at 720p
+video_bitrate_kbps = 2500      # 2500 = 2.5 Mbit/s (test 28.11. for less delay over LTE, before 4000)
+control_mode = msp_rx
+dtoverlay=imx290,clock-frequency=74250000
+enable_uart=1
+dtoverlay=disable-bt
+gpu_mem=256
+console=tty1 root=PARTUUID=0161d395-02 rootfstype=ext4 fsck.repair=yes rootwait ds=nocloud;i=rpi-imager-1796035355974 cfg80211.ieee80211_regdom=DE
+lrwxrwxrwx 1 root root 7 Nov 30 13:05 /dev/serial0 -> ttyAMA0
+throttled=0x0
+/dev/mmcblk0p2   58G  3.9G   52G   7% /
+lte: no_login
+[100%] done
+
+== exit code 0, 45.3 s ==
