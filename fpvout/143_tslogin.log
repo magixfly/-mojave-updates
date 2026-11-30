@@ -1,0 +1,10 @@
+== 143_tslogin on mojave-fpv, 2026-11-30 13:43:35, FPV V1.9.34 ==
+no login link - state: 100.103.204.62  mojave-fpv      thorsten@  linux    -                          
+100.79.194.65   gamerpro        thorsten@  windows  offline, last seen 1d ago  
+page: http://192.168.178.169:8090  (home network only, 20 minutes)
+page answers: 200
+[100%] done
+Running as unit: fpv-ts-up.service; invocation ID: 907bddd8d1f14f0cb91eb737cc321f81
+Running as unit: fpv-ts-page.service; invocation ID: f782466eef7342c98718fa863f0bbb45
+
+== exit code 0, 32.4 s ==
