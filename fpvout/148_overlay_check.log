@@ -1,0 +1,32 @@
+== 148_overlay_check on mojave-fpv, 2026-11-30 14:07:00, FPV V1.9.35 ==
+boot: 2026-11-30 14:04:54
+overlayroot overlay rw,relatime,lowerdir=/media/root-ro,upperdir=/media/root-rw/overlay,workdir=/media/root-rw/overlay-workdir/_,uuid=on
+0
+(0 = write protection active)
+/media/root-ro/media/fpvrec rw,relatime,lowerdir=/media/root-ro/media/fpvrec,upperdir=/media/root-rw/overlay/media/fpvrec,workdir=/media/root-rw/overlay-workdir/media/fpvrec,uuid=on
+/media/root-ro/var/log/journal
+ro,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro
+active active active active active 
+tailscale: 100.103.204.62
+lte: ok -91
+rec: stick True 364 MB free
+--- keep test: write a file, keep it, look at the protected card ---
+kept: /etc/fpv/persist-test.txt
+protected card at: /media/root-ro
+persist test 14:07:00
+rw
+github-token
+mediamtx.yml
+stick-login
+               total        used        free      shared  buff/cache   available
+Mem:             730         297         221          16         283         432
+overlayroot     366M  440K  365M   1% /
+IDX BOOT ID                          FIRST ENTRY                 LAST ENTRY
+  0 768c9a4e849c489fba161b39aa068aee Mon 2026-11-30 14:04:41 CET Mon 2026-11-30 14:07:01 CET
+[100%] done
+mount: /media/root-ro: mount point is busy.
+       dmesg(1) may have more information after failed mount system call.
+mount: /media/root-ro: mount point is busy.
+       dmesg(1) may have more information after failed mount system call.
+
+== exit code 0, 1.5 s ==
