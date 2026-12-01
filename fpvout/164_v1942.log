@@ -1,0 +1,14 @@
+== 164_v1942 on mojave-fpv, 2026-12-01 11:57:35, FPV V1.9.41 ==
+[40%] install
+video_width        = 1920
+video_height       = 1080
+video_fps          = 30        # P
+video_idr_period   = 30        # f
+    rpiCameraFPS: 30
+    rpiCameraIDRPeriod: 30
+h264,1920,1080,30/1
+VERSION = "V1.9.42"
+remote restart scheduled
+[100%] done
+
+== exit code 0, 14.8 s ==
