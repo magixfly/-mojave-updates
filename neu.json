@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.92",
+  "t": [
+   "FC line protection: the Core only switches on its transmit line to the FC when the FC has power (its line is high). With the FC off nothing can flow from the Core into the FC"
+  ]
+ },
+ {
   "v": "V2.91",
   "t": [
    "ESP-NOW removed completely – no Navi or ground station radio from the Core any more (Navi gets everything from the MT12, tracker and box via the ELRS backpack). Navi settings removed from the web page"

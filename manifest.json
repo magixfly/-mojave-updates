@@ -1,8 +1,8 @@
 {
- "fw": "V2.91",
- "fwDatei": "firmware/Core_V2.91.bin",
- "fwGroesse": 2025520,
- "fwMd5": "9f8254737623039670acfca53e1f21ff",
+ "fw": "V2.92",
+ "fwDatei": "firmware/Core_V2.92.bin",
+ "fwGroesse": 2026256,
+ "fwMd5": "e40a2c478749e04b58429935a181f0ca",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,12 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.92",
+   "t": [
+    "FC line protection: the Core only switches on its transmit line to the FC when the FC has power (its line is high). With the FC off nothing can flow from the Core into the FC"
+   ]
+  },
   {
    "v": "V2.91",
    "t": [
@@ -175,12 +181,6 @@
    "v": "V2.78",
    "t": [
     "High beam is always off after switching on (new battery). Button turns it on (set % while disarmed); after arming as before"
-   ]
-  },
-  {
-   "v": "V2.77",
-   "t": [
-    "Fix: the first line of the system log (start) showed the time 1 hour too early – now local time right away"
    ]
   }
  ]
