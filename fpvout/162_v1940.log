@@ -1,0 +1,43 @@
+== 162_v1940 on mojave-fpv, 2026-12-01 11:29:44, FPV V1.9.39 ==
+[40%] install
+[fpv-setup] Mojave FPV LTE V1.9.40
+video_width        = 1920
+video_height       = 1080
+video_fps          = 30        # Pi 4 ha
+video_bitrate_kbps = 4000      # 2500 = 
+video_idr_period   = 60        # full pi
+video_hflip        = 0         # 1 = mir
+video_vflip        = 0         # 1 = ups
+video_shutter_us = 0
+video_tuning = imx462
+video_ev_x10 = 0
+video_metering = matrix
+video_contrast_pct = 100
+video_denoise = cdn_hq
+video_saturation_pct = 80
+video_sharpness_pct = 60
+    rpiCameraVFlip: false
+    rpiCameraMetering: matrix
+    rpiCameraSaturation: 0.8
+    rpiCameraSharpness: 0.6
+    rpiCameraDenoise: cdn_hq
+    rpiCameraTuningFile: /usr/share/libcamera/ipa/rpi/vc4/imx462.json
+h264,1920,1080,30/1
+VERSION = "V1.9.40"
+remote restart scheduled
+[100%] done
+Traceback (most recent call last):
+  File "/opt/fpv/apply_config.py", line 287, in <module>
+    main()
+    ~~~~^^
+  File "/opt/fpv/apply_config.py", line 280, in main
+    log("video server settings written")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/fpv/apply_config.py", line 24, in log
+    print(f"[fpv-setup] {msg}", flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored on flushing sys.stdout:
+BrokenPipeError: [Errno 32] Broken pipe
+
+== exit code 0, 16.4 s ==
