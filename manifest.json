@@ -1,8 +1,8 @@
 {
- "fw": "V2.96",
- "fwDatei": "firmware/Core_V2.96.bin",
- "fwGroesse": 2027232,
- "fwMd5": "ec624eb19a3c8b710e613aa6af495ab4",
+ "fw": "V2.97",
+ "fwDatei": "firmware/Core_V2.97.bin",
+ "fwGroesse": 2034240,
+ "fwMd5": "48fc33a0ab94eaf02ed85657cdb3edea",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,13 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.97",
+   "t": [
+    "OSD page: the INAV OSD elements (speed, battery, sats …) are shown in the preview at their current positions (blue) and can be dragged there – saved in the FC automatically, only while disarmed, no INAV Configurator needed",
+    "Unticking Positions from INAV takes over the current INAV positions of the Core texts"
+   ]
+  },
   {
    "v": "V2.96",
    "t": [
@@ -174,13 +181,6 @@
    "v": "V2.83",
    "t": [
     "Navi: the Core now also sends the cell voltage with every position (for Navi versions that show it; older Navis are not affected)"
-   ]
-  },
-  {
-   "v": "V2.82",
-   "t": [
-    "Fix: the button “Update Navi to …” was always visible (now only with a real new version)",
-    "Display → Navi: new line Navi status with the text the Navi sends – its IP address is a link that opens the Navi page in a new tab (Navi from V1.12)"
    ]
   }
  ]

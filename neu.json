@@ -1,5 +1,12 @@
 [
  {
+  "v": "V2.97",
+  "t": [
+   "OSD page: the INAV OSD elements (speed, battery, sats …) are shown in the preview at their current positions (blue) and can be dragged there – saved in the FC automatically, only while disarmed, no INAV Configurator needed",
+   "Unticking Positions from INAV takes over the current INAV positions of the Core texts"
+  ]
+ },
+ {
   "v": "V2.96",
   "t": [
    "OSD always shows WIFI ON or WIFI OFF (element 8, position on the OSD page). With alarm sound off it alternates with ALARM SOUND OFF"
