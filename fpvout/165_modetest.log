@@ -1,0 +1,25 @@
+== 165_modetest on mojave-fpv, 2026-12-01 12:40:46, FPV V1.9.42 ==
+video_width        = 1280
+video_height       = 720
+video_fps          = 60       
+Available cameras
+-----------------
+0 : imx290 [1945x1097 12-bit RGGB] (/base/soc/i2c0mux/i2c@1/imx290@1a)
+    Modes: 'SRGGB10_CSI2P' : 1280x720 [30.00 fps - (65535, 65535)/65535x65535 crop]
+                             1920x1080 [30.00 fps - (65535, 65535)/65535x65535 crop]
+           'SRGGB12_CSI2P' : 1280x720 [30.00 fps - (65535, 65535)/65535x65535 crop]
+                             1920x1080 [30.00 fps - (65535, 65535)/65535x65535 crop]
+
+== 720p from the whole sensor, asked 60 fps: frame=  211 in 6 s
+827]: [20:55:00.151403650] [185827]  INFO Camera camera.cpp:1216 configuring streams: (0) 1280x720-YUV420/Rec709 (1) 1920x1080-SRGGB12_CSI2P/RAW
+827]: [20:55:00.151765275] [185828]  INFO RPI vc4.cpp:620 Sensor: /base/soc/i2c0mux/i2c@1/imx290@1a - Selected sensor format: 1920x1080-SRGGB12_1X12/RAW - Selected unicam format: 19
+== 720p from the whole sensor, asked 30 fps: frame=  167 in 6 s
+884]: [20:55:14.762499408] [185884]  INFO Camera camera.cpp:1216 configuring streams: (0) 1280x720-YUV420/Rec709
+884]: [20:55:14.762861718] [185885]  INFO RPI vc4.cpp:620 Sensor: /base/soc/i2c0mux/i2c@1/imx290@1a - Selected sensor format: 1280x720-SRGGB12_1X12/RAW - Selected unicam format: 128
+911]: [20:55:15.172398596] [185911]  INFO Camera camera.cpp:1216 configuring streams: (0) 1280x720-YUV420/Rec709 (1) 1920x1080-SRGGB12_CSI2P/RAW
+911]: [20:55:15.172760813] [185912]  INFO RPI vc4.cpp:620 Sensor: /base/soc/i2c0mux/i2c@1/imx290@1a - Selected sensor format: 1920x1080-SRGGB12_1X12/RAW - Selected unicam format: 19
+restored:  rpiCameraWidth: 1280; rpiCameraFPS: 60;
+active
+[100%] done
+
+== exit code 0, 38.6 s ==
