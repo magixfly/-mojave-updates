@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.95",
+  "t": [
+   "Fix: no FC data since V2.92 – the transmit line to the FC is now switched on correctly when the FC has power"
+  ]
+ },
+ {
   "v": "V2.94",
   "t": [
    "Button Wi-Fi off in the info line on top: Wi-Fi stays off until the Core loses power (or transmitter button Wi-Fi on)"
