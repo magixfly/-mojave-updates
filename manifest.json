@@ -1,8 +1,8 @@
 {
- "fw": "V2.97",
- "fwDatei": "firmware/Core_V2.97.bin",
- "fwGroesse": 2034240,
- "fwMd5": "48fc33a0ab94eaf02ed85657cdb3edea",
+ "fw": "V2.98",
+ "fwDatei": "firmware/Core_V2.98.bin",
+ "fwGroesse": 2033952,
+ "fwMd5": "54e9949f811c30b74c8621dd1eeb3aa3",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,12 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.98",
+   "t": [
+    "No automatic Wi-Fi scans while connected: the Core no longer searches for a stronger access point, and the Wi-Fi page only scans when you press Scan now"
+   ]
+  },
   {
    "v": "V2.97",
    "t": [
@@ -175,12 +181,6 @@
    "v": "V2.84",
    "t": [
     "Display → Navi: new line Online – how long the Navi has been connected without a break (min:sec, from 1 hour h:mm:ss)"
-   ]
-  },
-  {
-   "v": "V2.83",
-   "t": [
-    "Navi: the Core now also sends the cell voltage with every position (for Navi versions that show it; older Navis are not affected)"
    ]
   }
  ]
