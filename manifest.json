@@ -1,8 +1,8 @@
 {
- "fw": "V2.90",
- "fwDatei": "firmware/Core_V2.90.bin",
- "fwGroesse": 2039744,
- "fwMd5": "21bf603333cceb235307e4bbdfded1ee",
+ "fw": "V2.91",
+ "fwDatei": "firmware/Core_V2.91.bin",
+ "fwGroesse": 2025520,
+ "fwMd5": "9f8254737623039670acfca53e1f21ff",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,12 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.91",
+   "t": [
+    "ESP-NOW removed completely – no Navi or ground station radio from the Core any more (Navi gets everything from the MT12, tracker and box via the ELRS backpack). Navi settings removed from the web page"
+   ]
+  },
   {
    "v": "V2.90",
    "t": [
@@ -175,12 +181,6 @@
    "v": "V2.77",
    "t": [
     "Fix: the first line of the system log (start) showed the time 1 hour too early – now local time right away"
-   ]
-  },
-  {
-   "v": "V2.76",
-   "t": [
-    "New system log on the SD card (/log/sys.log): every start with its reason (power on, crash, watchdog, undervoltage …), Wi-Fi drop-outs with the reason code from the router, ESP-NOW restarts and a sign of life every 10 min. System → System log shows the last 80 lines"
    ]
   }
  ]

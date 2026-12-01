@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.91",
+  "t": [
+   "ESP-NOW removed completely – no Navi or ground station radio from the Core any more (Navi gets everything from the MT12, tracker and box via the ELRS backpack). Navi settings removed from the web page"
+  ]
+ },
+ {
   "v": "V2.90",
   "t": [
    "GPS test: System → Radio off 10 min switches Wi-Fi and ESP-NOW completely off for 10 minutes, then back on by itself. If the GPS finds satellites during that time, the Wi-Fi is the problem"
