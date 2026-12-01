@@ -1,0 +1,12 @@
+== 161_v1939 on mojave-fpv, 2026-12-01 11:24:35, FPV V1.9.38 ==
+[50%] install
+VERSION = "V1.9.39"
+active active active 
+video_width        = 1280
+video_height       = 720
+video_fps          = 60        # Pi 4 hardware encoder: max 30 at 1080p, 60 at 720p
+video_bitrate_kbps = 4000      # 2500 = 2.5 Mbit/s (test 28.11. for less delay over LTE, before 4000)
+remote restart scheduled
+[100%] done
+
+== exit code 0, 8.8 s ==
