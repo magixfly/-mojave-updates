@@ -1,0 +1,10 @@
+== 159_pic2 on mojave-fpv, 2026-12-01 11:14:02, FPV V1.9.37 ==
+[fpv-setup] Mojave FPV LTE V1.9.37
+    rpiCameraMetering: matrix
+    rpiCameraContrast: 1.15
+    rpiCameraDenoise: cdn_hq
+    rpiCameraTuningFile: /usr/share/libcamera/ipa/rpi/vc4/imx462.json
+h264,1280,720
+[100%] done
+
+== exit code 0, 12.5 s ==
