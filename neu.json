@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.93",
+  "t": [
+   "HDOP next to GPS and LQ in the info line on top (green below 1.5, orange below 2.5, red above)"
+  ]
+ },
+ {
   "v": "V2.92",
   "t": [
    "FC line protection: the Core only switches on its transmit line to the FC when the FC has power (its line is high). With the FC off nothing can flow from the Core into the FC"
