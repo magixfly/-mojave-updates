@@ -1,0 +1,24 @@
+== 158_v1937 on mojave-fpv, 2026-12-01 11:10:14, FPV V1.9.36 ==
+[10%] download
+[30%] install
+[50%] apply
+[fpv-setup] video server settings written
+[fpv-setup] audio_enable = 1 but no USB microphone found - path 'mic' not created
+[fpv-setup] cam2_enable = 1 but no USB camera found - path 'cam2' not created
+22:    rpiCameraHFlip: true
+23:    rpiCameraVFlip: true
+24:    rpiCameraEV: 0.5
+25:    rpiCameraTuningFile: /usr/share/libcamera/ipa/rpi/vc4/imx462.json
+stream: h264,1280,720,60/1
+Dec 01 11:10:15 mojave-fpv mediamtx[1239]: 2026/12/01 11:10:15 WAR parameter 'rpiCameraHardwareH264Profile' is deprecated and has been replaced with 'rpiCameraH264Profile'
+Dec 01 11:10:15 mojave-fpv mediamtx[171757]: [19:24:28.519016179] [171758]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/vc4/imx462.json
+Dec 01 11:10:15 mojave-fpv mediamtx[171757]: using hardware H264 encoder
+Dec 01 11:10:16 mojave-fpv mediamtx[171775]: 2026/12/01 11:10:16 WAR parameter 'rpiCameraHardwareH264Profile' is deprecated and has been replaced with 'rpiCameraH264Profile'
+Dec 01 11:10:16 mojave-fpv mediamtx[171793]: [19:24:29.009975290] [171794]  INFO IPAProxy ipa_proxy.cpp:184 Using tuning file /usr/share/libcamera/ipa/rpi/vc4/imx462.json
+Dec 01 11:10:16 mojave-fpv mediamtx[171793]: using hardware H264 encoder
+VERSION = "V1.9.37"
+active active active 
+remote restart scheduled
+[100%] done
+
+== exit code 0, 16.8 s ==
