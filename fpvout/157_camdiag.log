@@ -1,0 +1,33 @@
+== 157_camdiag on mojave-fpv, 2026-12-01 11:08:40, FPV V1.9.36 ==
+video_width        = 1280
+video_height       = 720
+video_fps          = 60        # Pi 4 hardware encoder: max 30 at 1080p, 60 at 720p
+video_bitrate_kbps = 2500      # 2500 = 2.5 Mbit/s (test 28.11. for less delay over LTE, before 4000)
+video_idr_period   = 60        # full picture every N frames (60 at 60 fps = once per second)
+video_hflip        = 1         # 1 = mirror left/right
+video_vflip        = 1         # 1 = upside down
+video_shutter_us = 0
+/etc/fpv/mediamtx.yml:15:    source: rpiCamera
+/etc/fpv/mediamtx.yml:16:    rpiCameraWidth: 1280
+/etc/fpv/mediamtx.yml:17:    rpiCameraHeight: 720
+/etc/fpv/mediamtx.yml:18:    rpiCameraFPS: 60
+/etc/fpv/mediamtx.yml:19:    rpiCameraBitrate: 2500000
+/etc/fpv/mediamtx.yml:20:    rpiCameraIDRPeriod: 60
+/etc/fpv/mediamtx.yml:21:    rpiCameraHardwareH264Profile: high
+/etc/fpv/mediamtx.yml:22:    rpiCameraHFlip: true
+/etc/fpv/mediamtx.yml:23:    rpiCameraVFlip: true
+imx290.json
+imx327.json
+imx462.json
+# Automatically load overlays for detected cameras
+camera_auto_detect=0
+dtoverlay=vc4-kms-v3d
+dtoverlay=dwc2,dr_mode=host
+dtoverlay=nospi10
+dtoverlay=imx290,clock-frequency=74250000
+dtoverlay=disable-bt
+# Mojave FPV LTE: memory for the video chip (USB camera next to the main camera)
+v1.21.4
+[100%] done
+
+== exit code 0, 0.3 s ==
