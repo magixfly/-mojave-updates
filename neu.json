@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.96",
+  "t": [
+   "OSD always shows WIFI ON or WIFI OFF (element 8, position on the OSD page). With alarm sound off it alternates with ALARM SOUND OFF"
+  ]
+ },
+ {
   "v": "V2.95",
   "t": [
    "Fix: no FC data since V2.92 – the transmit line to the FC is now switched on correctly when the FC has power"

@@ -1,8 +1,8 @@
 {
- "fw": "V2.95",
- "fwDatei": "firmware/Core_V2.95.bin",
- "fwGroesse": 2027024,
- "fwMd5": "2b4d86adae721e2a696cfd626b9f623e",
+ "fw": "V2.96",
+ "fwDatei": "firmware/Core_V2.96.bin",
+ "fwGroesse": 2027232,
+ "fwMd5": "ec624eb19a3c8b710e613aa6af495ab4",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,12 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.96",
+   "t": [
+    "OSD always shows WIFI ON or WIFI OFF (element 8, position on the OSD page). With alarm sound off it alternates with ALARM SOUND OFF"
+   ]
+  },
   {
    "v": "V2.95",
    "t": [
@@ -175,12 +181,6 @@
    "t": [
     "Fix: the button “Update Navi to …” was always visible (now only with a real new version)",
     "Display → Navi: new line Navi status with the text the Navi sends – its IP address is a link that opens the Navi page in a new tab (Navi from V1.12)"
-   ]
-  },
-  {
-   "v": "V2.81",
-   "t": [
-    "Display → Navi: the button “Update Navi to …” only appears with a real new version number (before it sometimes showed without a version)"
    ]
   }
  ]
