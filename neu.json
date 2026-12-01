@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.94",
+  "t": [
+   "Button Wi-Fi off in the info line on top: Wi-Fi stays off until the Core loses power (or transmitter button Wi-Fi on)"
+  ]
+ },
+ {
   "v": "V2.93",
   "t": [
    "HDOP next to GPS and LQ in the info line on top (green below 1.5, orange below 2.5, red above)"
