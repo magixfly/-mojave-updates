@@ -1,8 +1,8 @@
 {
- "fw": "V2.98",
- "fwDatei": "firmware/Core_V2.98.bin",
- "fwGroesse": 2033952,
- "fwMd5": "54e9949f811c30b74c8621dd1eeb3aa3",
+ "fw": "V2.99",
+ "fwDatei": "firmware/Core_V2.99.bin",
+ "fwGroesse": 2034208,
+ "fwMd5": "db1909e1aa1004bd80625a076fbfee4c",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,12 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.99",
+   "t": [
+    "OSD preview: texts in neighbouring rows can be grabbed reliably (SPEED above HOME DIST could not be moved)"
+   ]
+  },
   {
    "v": "V2.98",
    "t": [
@@ -175,12 +181,6 @@
     "Battery: current and used mAh now come from the FC (its sensor measures the whole battery) – before the Core estimated them from the voltage drop and showed far too much",
     "A battery that is not full only continues the last count if its voltage fits; otherwise a new count starts",
     "Without FC current the estimate can no longer climb clearly above what the voltage shows as used"
-   ]
-  },
-  {
-   "v": "V2.84",
-   "t": [
-    "Display → Navi: new line Online – how long the Navi has been connected without a break (min:sec, from 1 hour h:mm:ss)"
    ]
   }
  ]

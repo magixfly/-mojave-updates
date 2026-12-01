@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.99",
+  "t": [
+   "OSD preview: texts in neighbouring rows can be grabbed reliably (SPEED above HOME DIST could not be moved)"
+  ]
+ },
+ {
   "v": "V2.98",
   "t": [
    "No automatic Wi-Fi scans while connected: the Core no longer searches for a stronger access point, and the Wi-Fi page only scans when you press Scan now"
