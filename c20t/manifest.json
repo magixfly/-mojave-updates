@@ -1,0 +1,12 @@
+{
+ "fw":"4.0",
+ "file":"firmware/C20T_HeadTracking_V4.0.bin",
+ "size":1400224,
+ "md5":"5e2394a9de26dc87a6fd4b33b2e1ebe0",
+ "notes":[
+  {
+   "v":"4.0",
+   "t":"• Online update from GitHub with what's new and progress in %\n• Automatic update check (UPDATE_AUTO)\n• S.Bus: frames with the lost flag are used, short gaps are no error, speed stays once found\n• Live status shows gaps, lost flags and DJI failsafe\n• Firmware version in the page header"
+  }
+ ]
+}
