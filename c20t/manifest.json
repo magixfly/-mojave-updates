@@ -1,9 +1,13 @@
 {
- "fw":"4.0.1",
- "file":"firmware/C20T_HeadTracking_V4.0.1.bin",
- "size":1401728,
- "md5":"d3bc8a2b0cee864cccaf0a3f28973f63",
+ "fw":"4.0.2",
+ "file":"firmware/C20T_HeadTracking_V4.0.2.bin",
+ "size":1475392,
+ "md5":"b619b84f914e67a5acaede126bdf6ee4",
  "notes":[
+  {
+   "v":"4.0.2",
+   "t":"• Wiring diagram on the web page (works without internet), link to the copy on GitHub"
+  },
   {
    "v":"4.0.1",
    "t":"• Second Wi-Fi (e.g. phone hotspot): home Wi-Fi first, phone hotspot when home is not there\n• Header shows which network the ESP32 uses"
