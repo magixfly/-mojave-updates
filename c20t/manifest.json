@@ -1,9 +1,13 @@
 {
- "fw":"4.0",
- "file":"firmware/C20T_HeadTracking_V4.0.bin",
- "size":1400224,
- "md5":"5e2394a9de26dc87a6fd4b33b2e1ebe0",
+ "fw":"4.0.1",
+ "file":"firmware/C20T_HeadTracking_V4.0.1.bin",
+ "size":1401728,
+ "md5":"d3bc8a2b0cee864cccaf0a3f28973f63",
  "notes":[
+  {
+   "v":"4.0.1",
+   "t":"• Second Wi-Fi (e.g. phone hotspot): home Wi-Fi first, phone hotspot when home is not there\n• Header shows which network the ESP32 uses"
+  },
   {
    "v":"4.0",
    "t":"• Online update from GitHub with what's new and progress in %\n• Automatic update check (UPDATE_AUTO)\n• S.Bus: frames with the lost flag are used, short gaps are no error, speed stays once found\n• Live status shows gaps, lost flags and DJI failsafe\n• Firmware version in the page header"
