@@ -1,9 +1,13 @@
 {
- "fw":"4.0.25",
- "file":"firmware/C20T_HeadTracking_V4.0.25.bin",
- "size":1623600,
- "md5":"72199f74bb78c872fa70686f3c96d625",
+ "fw":"4.0.26",
+ "file":"firmware/C20T_HeadTracking_V4.0.26.bin",
+ "size":1627616,
+ "md5":"c72b85fe6c94dbccc6b94846980a6b5e",
  "notes":[
+  {
+   "v":"4.0.26",
+   "t":"• Switch: choose what it does (tracking, FPV sensitivity, head gain or FPV/Horizon)\n• Status for an iNav OSD as craft name: mode, sensitivity, zero point set\n• C-20T gimbal service: calibrate gyro, motors off/on"
+  },
   {
    "v":"4.0.25",
    "t":"• New: C-20T gimbal service - calibrate gyro, motors off/on, status of the gimbal (Advanced)\n• Looking up or down: camera follows without delay"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.5",
    "t":"• Switch only as PWM from the ELRS PWM receiver (optional), CRSF removed\n• Servos: each can be switched off (also one servo only), pulse range per servo with presets (500-2500 us 270/300/180 deg, standard 1000-2000 us)\n• Gain and expo per axis\n• New wiring diagrams for C-20T and servos"
-  },
-  {
-   "v":"4.0.4",
-   "t":"• Head gestures with the goggles (each on/off): tilt head sideways + hold = tracking on/off or set zero, shake head = set zero, look far down/up + hold = tracking on/off\n• Rest position per axis: where the camera points when tracking is off"
   }
  ]
 }
