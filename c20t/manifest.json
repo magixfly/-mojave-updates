@@ -1,9 +1,13 @@
 {
- "fw":"4.0.7",
- "file":"firmware/C20T_HeadTracking_V4.0.7.bin",
- "size":1600192,
- "md5":"86b8331aed8736462ed517018fe9167b",
+ "fw":"4.0.8",
+ "file":"firmware/C20T_HeadTracking_V4.0.8.bin",
+ "size":1602016,
+ "md5":"c2d1232dc23558f2607045b6d531886b",
  "notes":[
+  {
+   "v":"4.0.8",
+   "t":"• Web page rebuilt: 'Setup' at the top (switch yes/no, C-20T gimbal or servos) - only the matching parts are shown, changing the output saves and restarts\n• Servos on their own pins GPIO8/9 (from 4.0.7) - the C-20T plug can stay soldered"
+  },
   {
    "v":"4.0.7",
    "t":"• Servos on their own pins: pan GPIO8, tilt GPIO9 - the C-20T plug on GPIO6/7 can stay soldered, OUTPUT selects which one is active"
