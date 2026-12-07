@@ -1,9 +1,13 @@
 {
- "fw":"4.0.2",
- "file":"firmware/C20T_HeadTracking_V4.0.2.bin",
- "size":1475392,
- "md5":"b619b84f914e67a5acaede126bdf6ee4",
+ "fw":"4.0.3",
+ "file":"firmware/C20T_HeadTracking_V4.0.3.bin",
+ "size":1491904,
+ "md5":"167cd9d9a957fc084856a1a1c5efe919",
  "notes":[
+  {
+   "v":"4.0.3",
+   "t":"• Servo mode: two normal servos (pan + tilt) instead of the C-20T, gain/trim/limits as before, travel per servo (e.g. 270 or 300 degrees), 500-2500 us\n• PWM receiver: switch channel as servo pulse on GPIO5 (RC_INPUT=1)"
+  },
   {
    "v":"4.0.2",
    "t":"• Wiring diagram on the web page (works without internet), link to the copy on GitHub"
