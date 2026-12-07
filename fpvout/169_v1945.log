@@ -1,0 +1,10 @@
+== 169_v1945 on mojave-fpv, 2026-12-07 14:47:42, FPV V1.9.44 ==
+[50%] install
+VERSION = "V1.9.45"
+active active active 
+Cache-Control: no-cache
+ok -91 LTE 8
+remote restart scheduled
+[100%] done
+
+== exit code 0, 9.6 s ==
