@@ -1,9 +1,13 @@
 {
- "fw":"4.0.14",
- "file":"firmware/C20T_HeadTracking_V4.0.14.bin",
- "size":1618592,
- "md5":"4adaa7b32091215f124a85707b928bc5",
+ "fw":"4.0.15",
+ "file":"firmware/C20T_HeadTracking_V4.0.15.bin",
+ "size":1616912,
+ "md5":"c7b35672616b8c9d63b2eeb46817ed9c",
  "notes":[
+  {
+   "v":"4.0.15",
+   "t":"• Tap detection rebuilt from a real Goggles 3 recording (fast 1.5-4 deg jump, head still before and after)\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant removed, default DJI channels roll 16 / pitch 14 / yaw 15"
+  },
   {
    "v":"4.0.14",
    "t":"• Axis assistant speaks each step (turn up the volume) and gives 5 s to put the goggles on\n• Includes 4.0.13: assign head axes automatically\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
