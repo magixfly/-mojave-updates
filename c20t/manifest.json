@@ -1,9 +1,13 @@
 {
- "fw":"4.0.16",
- "file":"firmware/C20T_HeadTracking_V4.0.16.bin",
- "size":1615872,
- "md5":"1a5357ed025076b204d5686f87a892d0",
+ "fw":"4.0.17",
+ "file":"firmware/C20T_HeadTracking_V4.0.17.bin",
+ "size":1615040,
+ "md5":"55f9df76237383bca38ede5afe26e906",
  "notes":[
+  {
+   "v":"4.0.17",
+   "t":"• Tap detection now also finds soft taps (tested with two real Goggles 3 recordings: 4 of 4 hard, 7 of 7 soft taps)\n• New tap settings: threshold (TAP_SENS) and head still within (TAP_QUIET)"
+  },
   {
    "v":"4.0.16",
    "t":"• Tap detection rebuilt from a real Goggles 3 recording\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant, GPIO, baud and DJI channel fields removed from the page (fixed: roll 16 / pitch 14 / yaw 15)"
