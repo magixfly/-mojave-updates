@@ -1,9 +1,13 @@
 {
- "fw":"4.0.22",
- "file":"firmware/C20T_HeadTracking_V4.0.22.bin",
- "size":1615776,
- "md5":"e6ab2f92b39b4ceb1ec59aa98cb459ee",
+ "fw":"4.0.23",
+ "file":"firmware/C20T_HeadTracking_V4.0.23.bin",
+ "size":1616240,
+ "md5":"316740a76be38de9c6dffd086b01e4ff",
  "notes":[
+  {
+   "v":"4.0.23",
+   "t":"• Fix: after looking straight up the camera could stay frozen\n• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign"
+  },
   {
    "v":"4.0.22",
    "t":"• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign\n• Gesture 'look far down' removed"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.2",
    "t":"• Wiring diagram on the web page (works without internet), link to the copy on GitHub"
-  },
-  {
-   "v":"4.0.1",
-   "t":"• Second Wi-Fi (e.g. phone hotspot): home Wi-Fi first, phone hotspot when home is not there\n• Header shows which network the ESP32 uses"
   }
  ]
 }
