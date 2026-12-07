@@ -1,9 +1,13 @@
 {
- "fw":"4.0.17",
- "file":"firmware/C20T_HeadTracking_V4.0.17.bin",
- "size":1615040,
- "md5":"55f9df76237383bca38ede5afe26e906",
+ "fw":"4.0.18",
+ "file":"firmware/C20T_HeadTracking_V4.0.18.bin",
+ "size":1615264,
+ "md5":"2c528eb4f4a5f8a73c16bc5826ccc2e2",
  "notes":[
+  {
+   "v":"4.0.18",
+   "t":"• Head gestures use the real head angle now - tilt gesture fires reliably (set Angle to 20)\n• Neutral head tilt is learned automatically\n• Includes 4.0.17: tap detection for soft taps"
+  },
   {
    "v":"4.0.17",
    "t":"• Tap detection now also finds soft taps (tested with two real Goggles 3 recordings: 4 of 4 hard, 7 of 7 soft taps)\n• New tap settings: threshold (TAP_SENS) and head still within (TAP_QUIET)"
