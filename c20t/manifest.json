@@ -1,9 +1,13 @@
 {
- "fw":"4.0.12",
- "file":"firmware/C20T_HeadTracking_V4.0.12.bin",
- "size":1615504,
- "md5":"e0b11a2c35a6998d47fc507bb19e1425",
+ "fw":"4.0.13",
+ "file":"firmware/C20T_HeadTracking_V4.0.13.bin",
+ "size":1617968,
+ "md5":"90e87b30a17762ae6e5dfd0391a5afa7",
  "notes":[
+  {
+   "v":"4.0.13",
+   "t":"• Assistant: assign head axes automatically (turn, nod, tilt) - fixes mixed-up yaw/pitch/roll\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
+  },
   {
    "v":"4.0.12",
    "t":"• Tap the goggles once: tracking on/off or set zero (double tap = PiP is ignored)\n• Head data recorder with chart and CSV (Head gestures)\n• Wiring plans: PWM input, real C-20T cable colours"
