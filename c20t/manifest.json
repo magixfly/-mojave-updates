@@ -1,9 +1,13 @@
 {
- "fw":"4.0.19",
- "file":"firmware/C20T_HeadTracking_V4.0.19.bin",
- "size":1615232,
- "md5":"a6ab68283febd50b4d226864d1e83359",
+ "fw":"4.0.20",
+ "file":"firmware/C20T_HeadTracking_V4.0.20.bin",
+ "size":1614864,
+ "md5":"7515cc34ed2ca976c5e237b0bc56f0dd",
  "notes":[
+  {
+   "v":"4.0.20",
+   "t":"• Gesture 'look far down' removed\n• Head gestures use the real head angle - tilt gesture fires reliably (set Angle to 20)\n• Tap detection for soft taps"
+  },
   {
    "v":"4.0.19",
    "t":"• Head gestures use the real head angle now - tilt gesture fires reliably (set Angle to 20)\n• Neutral head tilt is learned automatically\n• Tap detection for soft taps"
