@@ -1,9 +1,13 @@
 {
- "fw":"4.0.6",
- "file":"firmware/C20T_HeadTracking_V4.0.6.bin",
- "size":1601872,
- "md5":"107d5d3e116fa09035d821e8ee53f49d",
+ "fw":"4.0.7",
+ "file":"firmware/C20T_HeadTracking_V4.0.7.bin",
+ "size":1600192,
+ "md5":"86b8331aed8736462ed517018fe9167b",
  "notes":[
+  {
+   "v":"4.0.7",
+   "t":"• Servos on their own pins: pan GPIO8, tilt GPIO9 - the C-20T plug on GPIO6/7 can stay soldered, OUTPUT selects which one is active"
+  },
   {
    "v":"4.0.6",
    "t":"• Profiles: save settings per model, load, delete (max. 20); the loaded profile stays active and saved changes go into it\n• EXPERIMENTAL OSD in the goggles (only without a flight controller on the O4 UART): GPIO1/GPIO2, diagnostics on the web page"
