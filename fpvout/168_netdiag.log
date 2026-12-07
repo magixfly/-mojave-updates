@@ -1,0 +1,28 @@
+== 168_netdiag on mojave-fpv, 2026-12-07 14:44:53, FPV V1.9.44 ==
+default via 192.168.100.33 dev eth1 proto dhcp src 192.168.100.100 metric 700 
+{"kind": "lte", "name": "", "sig": null, "dev": "eth1", "other": "", "wifi_on": false, "lte_up": true}
+{'state': 'ok', 'dbm': -88, 'band': '8', 'mode': 'LTE', 'op': 'Magenta-T-', 'rx': 2128, 'tx': 302964, 'sinr': None, 'rsrq': None}
+--- tailscale peers (direct or relay) ---
+100.74.156.91   mojave-fpv      thorsten@  linux    -                                                             
+100.79.194.65   gamerpro        thorsten@  windows  offline, last seen 1d ago                                     
+100.115.89.62   homeassistant   thorsten@  linux    -                                                             
+100.76.27.53    iphone-xii      thorsten@  iOS      -                                                             
+100.98.59.36    lito-for-arm64  thorsten@  android  offline, last seen 8d ago                                     
+100.101.199.46  nbl             thorsten@  windows  active; direct 81.217.204.231:62307, tx 118676752 rx 1416936  
+	* UDP: true
+	* MappingVariesByDestIP: false
+	* PortMapping: 
+	* Nearest DERP: Nuremberg
+		- fra: 59.3ms  (Frankfurt)
+		- waw: 71.3ms  (Warsaw)
+--- ping over the stick / over the default route ---
+eth1: 5 packets transmitted, 5 received, 0% packet loss, time 1204ms rtt min/avg/max/mdev = 20.542/30.421/42.642/7.879 ms 
+wlan0: ping: connect: Network is unreachable 
+--- upload over the stick (2 MB) ---
+up 929058 B/s in 2.257287s
+ 14:44:57 up 46 min,  1 user,  load average: 0.22, 0.19, 0.18
+throttled=0x0
+temp=49.6'C
+[100%] done
+
+== exit code 0, 4.0 s ==
