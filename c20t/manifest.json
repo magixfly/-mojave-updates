@@ -1,9 +1,13 @@
 {
- "fw":"4.0.24",
- "file":"firmware/C20T_HeadTracking_V4.0.24.bin",
- "size":1620128,
- "md5":"bcf1e271bfb39b7a90f42bf5dd2fb36d",
+ "fw":"4.0.25",
+ "file":"firmware/C20T_HeadTracking_V4.0.25.bin",
+ "size":1623600,
+ "md5":"72199f74bb78c872fa70686f3c96d625",
  "notes":[
+  {
+   "v":"4.0.25",
+   "t":"• New: C-20T gimbal service - calibrate gyro, motors off/on, status of the gimbal (Advanced)\n• Looking up or down: camera follows without delay"
+  },
   {
    "v":"4.0.24",
    "t":"• Looking up or down: camera follows without delay and no longer swings sideways (yaw is corrected with roll and pitch)\n• Head gestures only while looking roughly level"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.4",
    "t":"• Head gestures with the goggles (each on/off): tilt head sideways + hold = tracking on/off or set zero, shake head = set zero, look far down/up + hold = tracking on/off\n• Rest position per axis: where the camera points when tracking is off"
-  },
-  {
-   "v":"4.0.3",
-   "t":"• Servo mode: two normal servos (pan + tilt) instead of the C-20T, gain/trim/limits as before, travel per servo (e.g. 270 or 300 degrees), 500-2500 us\n• PWM receiver: switch channel as servo pulse on GPIO5 (RC_INPUT=1)"
   }
  ]
 }
