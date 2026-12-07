@@ -1,9 +1,13 @@
 {
- "fw":"4.0.23",
- "file":"firmware/C20T_HeadTracking_V4.0.23.bin",
- "size":1616240,
- "md5":"316740a76be38de9c6dffd086b01e4ff",
+ "fw":"4.0.24",
+ "file":"firmware/C20T_HeadTracking_V4.0.24.bin",
+ "size":1620128,
+ "md5":"bcf1e271bfb39b7a90f42bf5dd2fb36d",
  "notes":[
+  {
+   "v":"4.0.24",
+   "t":"• Looking up or down: camera follows without delay and no longer swings sideways (yaw is corrected with roll and pitch)\n• Head gestures only while looking roughly level"
+  },
   {
    "v":"4.0.23",
    "t":"• Fix: after looking straight up the camera could stay frozen\n• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.3",
    "t":"• Servo mode: two normal servos (pan + tilt) instead of the C-20T, gain/trim/limits as before, travel per servo (e.g. 270 or 300 degrees), 500-2500 us\n• PWM receiver: switch channel as servo pulse on GPIO5 (RC_INPUT=1)"
-  },
-  {
-   "v":"4.0.2",
-   "t":"• Wiring diagram on the web page (works without internet), link to the copy on GitHub"
   }
  ]
 }
