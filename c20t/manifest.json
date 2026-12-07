@@ -1,9 +1,13 @@
 {
- "fw":"4.0.15",
- "file":"firmware/C20T_HeadTracking_V4.0.15.bin",
- "size":1616912,
- "md5":"c7b35672616b8c9d63b2eeb46817ed9c",
+ "fw":"4.0.16",
+ "file":"firmware/C20T_HeadTracking_V4.0.16.bin",
+ "size":1615872,
+ "md5":"1a5357ed025076b204d5686f87a892d0",
  "notes":[
+  {
+   "v":"4.0.16",
+   "t":"• Tap detection rebuilt from a real Goggles 3 recording\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant, GPIO, baud and DJI channel fields removed from the page (fixed: roll 16 / pitch 14 / yaw 15)"
+  },
   {
    "v":"4.0.15",
    "t":"• Tap detection rebuilt from a real Goggles 3 recording (fast 1.5-4 deg jump, head still before and after)\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant removed, default DJI channels roll 16 / pitch 14 / yaw 15"
