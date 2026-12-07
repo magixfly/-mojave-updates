@@ -1,0 +1,11 @@
+== 172_v1947 on mojave-fpv, 2026-12-07 15:20:03, FPV V1.9.46 ==
+[50%] install
+VERSION = "V1.9.47"
+active active active 
+/video -> 200, 7231 bytes
+whep reachable -> 204
+ok -90 LTE 8
+remote restart scheduled
+[100%] done
+
+== exit code 0, 9.6 s ==
