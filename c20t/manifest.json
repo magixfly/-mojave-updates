@@ -1,9 +1,13 @@
 {
- "fw":"4.0.5",
- "file":"firmware/C20T_HeadTracking_V4.0.5.bin",
- "size":1578080,
- "md5":"eef9efc08a3d89f6cf5f3dce37f6c2f8",
+ "fw":"4.0.6",
+ "file":"firmware/C20T_HeadTracking_V4.0.6.bin",
+ "size":1601872,
+ "md5":"107d5d3e116fa09035d821e8ee53f49d",
  "notes":[
+  {
+   "v":"4.0.6",
+   "t":"• Profiles: save settings per model, load, delete (max. 20); the loaded profile stays active and saved changes go into it\n• EXPERIMENTAL OSD in the goggles (only without a flight controller on the O4 UART): GPIO1/GPIO2, diagnostics on the web page"
+  },
   {
    "v":"4.0.5",
    "t":"• Switch only as PWM from the ELRS PWM receiver (optional), CRSF removed\n• Servos: each can be switched off (also one servo only), pulse range per servo with presets (500-2500 us 270/300/180 deg, standard 1000-2000 us)\n• Gain and expo per axis\n• New wiring diagrams for C-20T and servos"
