@@ -1,9 +1,13 @@
 {
- "fw":"4.0.10",
- "file":"firmware/C20T_HeadTracking_V4.0.10.bin",
- "size":1602272,
- "md5":"9b6d3ad5611ab3f92e55a479ebbfca0e",
+ "fw":"4.0.12",
+ "file":"firmware/C20T_HeadTracking_V4.0.12.bin",
+ "size":1615504,
+ "md5":"e0b11a2c35a6998d47fc507bb19e1425",
  "notes":[
+  {
+   "v":"4.0.12",
+   "t":"• Tap the goggles once: tracking on/off or set zero (double tap = PiP is ignored)\n• Head data recorder with chart and CSV (Head gestures)\n• Wiring plans: PWM input, real C-20T cable colours"
+  },
   {
    "v":"4.0.10",
    "t":"• Fix: switching gimbal / servos was lost on the restart - saving now always sends pending changes first"
