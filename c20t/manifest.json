@@ -1,9 +1,13 @@
 {
- "fw":"4.0.13",
- "file":"firmware/C20T_HeadTracking_V4.0.13.bin",
- "size":1617968,
- "md5":"90e87b30a17762ae6e5dfd0391a5afa7",
+ "fw":"4.0.14",
+ "file":"firmware/C20T_HeadTracking_V4.0.14.bin",
+ "size":1618592,
+ "md5":"4adaa7b32091215f124a85707b928bc5",
  "notes":[
+  {
+   "v":"4.0.14",
+   "t":"• Axis assistant speaks each step (turn up the volume) and gives 5 s to put the goggles on\n• Includes 4.0.13: assign head axes automatically\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
+  },
   {
    "v":"4.0.13",
    "t":"• Assistant: assign head axes automatically (turn, nod, tilt) - fixes mixed-up yaw/pitch/roll\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
