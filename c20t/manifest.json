@@ -1,9 +1,13 @@
 {
- "fw":"4.0.21",
- "file":"firmware/C20T_HeadTracking_V4.0.21.bin",
- "size":1614880,
- "md5":"b2a9e088dcc0dc9fb921a5133fb37ea9",
+ "fw":"4.0.22",
+ "file":"firmware/C20T_HeadTracking_V4.0.22.bin",
+ "size":1615776,
+ "md5":"e6ab2f92b39b4ceb1ec59aa98cb459ee",
  "notes":[
+  {
+   "v":"4.0.22",
+   "t":"• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign\n• Gesture 'look far down' removed"
+  },
   {
    "v":"4.0.21",
    "t":"• Live display: measured pitch had the wrong sign\n• Gesture 'look far down' removed\n• Head gestures use the real head angle (set Angle to 20)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.1",
    "t":"• Second Wi-Fi (e.g. phone hotspot): home Wi-Fi first, phone hotspot when home is not there\n• Header shows which network the ESP32 uses"
-  },
-  {
-   "v":"4.0",
-   "t":"• Online update from GitHub with what's new and progress in %\n• Automatic update check (UPDATE_AUTO)\n• S.Bus: frames with the lost flag are used, short gaps are no error, speed stays once found\n• Live status shows gaps, lost flags and DJI failsafe\n• Firmware version in the page header"
   }
  ]
 }
