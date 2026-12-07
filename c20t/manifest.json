@@ -1,9 +1,13 @@
 {
- "fw":"4.0.10",
- "file":"firmware/C20T_HeadTracking_V4.0.10.bin",
+ "fw":"4.0.11",
+ "file":"firmware/C20T_HeadTracking_V4.0.11.bin",
  "size":1602272,
  "md5":"9b6d3ad5611ab3f92e55a479ebbfca0e",
  "notes":[
+  {
+   "v":"4.0.11",
+   "t":"• Wiring diagrams: switch input as generic PWM input (servo signal from any receiver)"
+  },
   {
    "v":"4.0.10",
    "t":"• Fix: switching gimbal / servos was lost on the restart - saving now always sends pending changes first"
