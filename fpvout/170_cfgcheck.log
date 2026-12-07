@@ -1,0 +1,35 @@
+== 170_cfgcheck on mojave-fpv, 2026-12-07 15:03:25, FPV V1.9.45 ==
+video_width        = 1280
+video_height       = 720
+video_fps          = 60        # Pi 4 hardwa
+video_bitrate_kbps = 2500      # 2500 = 2.5 
+video_idr_period   = 60        # full pictur
+video_hflip        = 0         # 1 = mirror 
+video_vflip        = 0         # 1 = upside 
+emergency_fps          = 15
+emergency_bitrate_kbps = 400
+video_shutter_us = 0
+video_tuning = imx462
+video_ev_x10 = -2
+video_metering = centre
+video_contrast_pct = 100
+video_denoise = cdn_hq
+video_saturation_pct = 80
+video_sharpness_pct = 60
+video_wide = 0
+    rpiCameraWidth: 1280
+    rpiCameraHeight: 720
+    rpiCameraFPS: 60
+    rpiCameraBitrate: 2500000
+    rpiCameraIDRPeriod: 60
+{"kind": "lte", "name": "", "sig": null, "dev": "eth1", "other": "", "wifi_on": false, "lte_up": true}
+--- what leaves the Pi right now (10 s) ---
+eth1: 2395 kbit/s sent
+--- ping to the viewer over Tailscale ---
+100.101.199.46  nbl             thorsten@  windows  active; direct 81.217.204.231:62307, tx 31306788 rx 208932  
+pong from nbl (100.101.199.46) via 81.217.204.231:62307 in 37ms
+8 packets transmitted, 8 received, 0% packet loss, time 2105ms
+rtt min/avg/max/mdev = 36.499/42.777/51.721/5.385 ms
+[100%] done
+
+== exit code 0, 12.3 s ==
