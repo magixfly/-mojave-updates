@@ -1,9 +1,13 @@
 {
- "fw":"4.0.31",
- "file":"firmware/C20T_HeadTracking_V4.0.31.bin",
- "size":1626736,
- "md5":"44ee53c0bd91d0f8db068ffafca8e89e",
+ "fw":"4.0.32",
+ "file":"firmware/C20T_HeadTracking_V4.0.32.bin",
+ "size":1627200,
+ "md5":"19a9809e1891405e0ee0d5453f40302d",
  "notes":[
+  {
+   "v":"4.0.32",
+   "t":"• Fix for holes in the head data (jerky camera): S.Bus frames were thrown away when the processor was briefly busy\n• Fix: camera jumped when the head turned past a certain point"
+  },
   {
    "v":"4.0.31",
    "t":"• Switch input made robust against interference (possible cause of the jerky camera)\n• Fix: camera jumped when the head turned past a certain point\n• Live status shows damaged S.Bus frames"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.12",
    "t":"• Tap the goggles once: tracking on/off or set zero (double tap = PiP is ignored)\n• Head data recorder with chart and CSV (Head gestures)\n• Wiring plans: PWM input, real C-20T cable colours"
-  },
-  {
-   "v":"4.0.10",
-   "t":"• Fix: switching gimbal / servos was lost on the restart - saving now always sends pending changes first"
   }
  ]
 }
