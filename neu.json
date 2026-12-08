@@ -1,5 +1,12 @@
 [
  {
+  "v": "V2.100",
+  "t": [
+   "GPS page: new card GPS settings (INAV) – satellite systems, SBAS, dynamic model, rate, min. satellites; save restarts the FC",
+   "No automatic update search any more (the check every minute disturbed the GPS) – use the check button on the web page"
+  ]
+ },
+ {
   "v": "V2.99",
   "t": [
    "OSD preview: texts in neighbouring rows can be grabbed reliably (SPEED above HOME DIST could not be moved)"

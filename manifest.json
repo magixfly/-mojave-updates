@@ -1,8 +1,8 @@
 {
- "fw": "V2.99",
- "fwDatei": "firmware/Core_V2.99.bin",
- "fwGroesse": 2034208,
- "fwMd5": "db1909e1aa1004bd80625a076fbfee4c",
+ "fw": "V2.100",
+ "fwDatei": "firmware/Core_V2.100.bin",
+ "fwGroesse": 2067232,
+ "fwMd5": "8105132f73be885039c97dfd27fd4c9a",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -50,7 +50,7 @@
    "p": "/player.html.gz",
    "url": "sd/player.html.gz",
    "s": 97467,
-   "md5": "e5a4cb173cd6cbd6117baf8d16a0e50d"
+   "md5": "917fccec110da27008a6d531c733f75a"
   },
   {
    "p": "/sounds/system/warn_akku.mp3",
@@ -87,6 +87,13 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.100",
+   "t": [
+    "GPS page: new card GPS settings (INAV) – satellite systems, SBAS, dynamic model, rate, min. satellites; save restarts the FC",
+    "No automatic update search any more (the check every minute disturbed the GPS) – use the check button on the web page"
+   ]
+  },
   {
    "v": "V2.99",
    "t": [
@@ -173,14 +180,6 @@
     "Battery: correction of V2.85 – the FC measures everything except the motor. Base current = FC value (no extra any more), motor current while armed again from the voltage drop",
     "The used mAh can no longer climb clearly above what the voltage shows as used",
     "A battery that is not full only continues the last count if its voltage fits; otherwise a new count starts"
-   ]
-  },
-  {
-   "v": "V2.85",
-   "t": [
-    "Battery: current and used mAh now come from the FC (its sensor measures the whole battery) – before the Core estimated them from the voltage drop and showed far too much",
-    "A battery that is not full only continues the last count if its voltage fits; otherwise a new count starts",
-    "Without FC current the estimate can no longer climb clearly above what the voltage shows as used"
    ]
   }
  ]
