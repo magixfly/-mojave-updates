@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.105",
+  "t": [
+   "Display settings: switch is now simply Display on/off (off = nothing is sent to the display)"
+  ]
+ },
+ {
   "v": "V2.104",
   "t": [
    "Display settings: clearer text – Disable display (nothing is sent to it)"

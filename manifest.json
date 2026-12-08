@@ -1,8 +1,8 @@
 {
- "fw": "V2.104",
- "fwDatei": "firmware/Core_V2.104.bin",
- "fwGroesse": 2068224,
- "fwMd5": "985a473ff265c19e6b9582552f3b992f",
+ "fw": "V2.105",
+ "fwDatei": "firmware/Core_V2.105.bin",
+ "fwGroesse": 2068352,
+ "fwMd5": "8f81812219a362d32a71473f9f75a01e",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.105",
+   "t": [
+    "Display settings: switch is now simply Display on/off (off = nothing is sent to the display)"
+   ]
+  },
+  {
    "v": "V2.104",
    "t": [
     "Display settings: clearer text – Disable display (nothing is sent to it)"
@@ -172,12 +178,6 @@
    "v": "V2.91",
    "t": [
     "ESP-NOW removed completely – no Navi or ground station radio from the Core any more (Navi gets everything from the MT12, tracker and box via the ELRS backpack). Navi settings removed from the web page"
-   ]
-  },
-  {
-   "v": "V2.90",
-   "t": [
-    "GPS test: System → Radio off 10 min switches Wi-Fi and ESP-NOW completely off for 10 minutes, then back on by itself. If the GPS finds satellites during that time, the Wi-Fi is the problem"
    ]
   }
  ]
