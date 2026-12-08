@@ -1,9 +1,13 @@
 {
- "fw":"4.0.32",
- "file":"firmware/C20T_HeadTracking_V4.0.32.bin",
- "size":1627200,
- "md5":"19a9809e1891405e0ee0d5453f40302d",
+ "fw":"4.0.33",
+ "file":"firmware/C20T_HeadTracking_V4.0.33.bin",
+ "size":1626816,
+ "md5":"d9879e4a36526b8b812ad4663d5ab70d",
  "notes":[
+  {
+   "v":"4.0.33",
+   "t":"• Jerky camera: holes in the head data from the O4 are now bridged (the movement continues)\n• Fix: camera jumped when the head turned past a certain point"
+  },
   {
    "v":"4.0.32",
    "t":"• Fix for holes in the head data (jerky camera): S.Bus frames were thrown away when the processor was briefly busy\n• Fix: camera jumped when the head turned past a certain point"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.13",
    "t":"• Assistant: assign head axes automatically (turn, nod, tilt) - fixes mixed-up yaw/pitch/roll\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
-  },
-  {
-   "v":"4.0.12",
-   "t":"• Tap the goggles once: tracking on/off or set zero (double tap = PiP is ignored)\n• Head data recorder with chart and CSV (Head gestures)\n• Wiring plans: PWM input, real C-20T cable colours"
   }
  ]
 }
