@@ -1,9 +1,13 @@
 {
- "fw":"4.0.30",
- "file":"firmware/C20T_HeadTracking_V4.0.30.bin",
- "size":1625760,
- "md5":"a714a563a177f8f87b59b4e399de7e02",
+ "fw":"4.0.31",
+ "file":"firmware/C20T_HeadTracking_V4.0.31.bin",
+ "size":1626736,
+ "md5":"44ee53c0bd91d0f8db068ffafca8e89e",
  "notes":[
+  {
+   "v":"4.0.31",
+   "t":"• Switch input made robust against interference (possible cause of the jerky camera)\n• Fix: camera jumped when the head turned past a certain point\n• Live status shows damaged S.Bus frames"
+  },
   {
    "v":"4.0.30",
    "t":"• Fix: camera jumped when the head turned past a certain point (found in a recording)\n• Fix: pan was jerky since 4.0.24\n• Status only to iNav as craft name, experimental O4 text removed"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.10",
    "t":"• Fix: switching gimbal / servos was lost on the restart - saving now always sends pending changes first"
-  },
-  {
-   "v":"4.0.9",
-   "t":"• Profiles card at the top of the web page"
   }
  ]
 }
