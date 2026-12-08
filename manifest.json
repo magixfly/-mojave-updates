@@ -1,8 +1,8 @@
 {
- "fw": "V2.102",
- "fwDatei": "firmware/Core_V2.102.bin",
- "fwGroesse": 2067648,
- "fwMd5": "eba827a804d90a983e21d8481f168ba7",
+ "fw": "V2.103",
+ "fwDatei": "firmware/Core_V2.103.bin",
+ "fwGroesse": 2068112,
+ "fwMd5": "3d1e87091d5af29d81b65ef54adc603b",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -87,6 +87,12 @@
   "/player.html"
  ],
  "neu": [
+  {
+   "v": "V2.103",
+   "t": [
+    "Display off (Status tile) is now completely off: no start screen, no update screen, no battery warning on the display – the display lines stay silent"
+   ]
+  },
   {
    "v": "V2.102",
    "t": [
@@ -173,12 +179,6 @@
    "t": [
     "Core hotspot (car Wi-Fi) and ESP-NOW radio are off by default – they disturb the GPS. The Core only joins home Wi-Fi or the phone hotspot (2.4 GHz only). Switch them on again under Wi-Fi → Core hotspot and Display → Navi → Navi on",
     "New transmitter button action Core hotspot on/off – emergency access at 192.168.4.1 until the Core restarts"
-   ]
-  },
-  {
-   "v": "V2.88",
-   "t": [
-    "While armed the Core does not use its radio at all (no car Wi-Fi, no home Wi-Fi, no ESP-NOW) – no 2.4 GHz next to ELRS and GPS. When you disarm, Wi-Fi comes back by itself after a few seconds"
    ]
   }
  ]
