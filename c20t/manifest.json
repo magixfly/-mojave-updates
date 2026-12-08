@@ -1,9 +1,13 @@
 {
- "fw":"4.0.26",
- "file":"firmware/C20T_HeadTracking_V4.0.26.bin",
+ "fw":"4.0.27",
+ "file":"firmware/C20T_HeadTracking_V4.0.27.bin",
  "size":1627616,
- "md5":"c72b85fe6c94dbccc6b94846980a6b5e",
+ "md5":"ea54b8d9f74ef027c28ed780e8eb2f0f",
  "notes":[
+  {
+   "v":"4.0.27",
+   "t":"• Fix: pan was jerky and could jump to the end stop when turning far (since 4.0.24)\n• Switch: choose what it does\n• Status for an iNav OSD as craft name"
+  },
   {
    "v":"4.0.26",
    "t":"• Switch: choose what it does (tracking, FPV sensitivity, head gain or FPV/Horizon)\n• Status for an iNav OSD as craft name: mode, sensitivity, zero point set\n• C-20T gimbal service: calibrate gyro, motors off/on"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.6",
    "t":"• Profiles: save settings per model, load, delete (max. 20); the loaded profile stays active and saved changes go into it\n• EXPERIMENTAL OSD in the goggles (only without a flight controller on the O4 UART): GPIO1/GPIO2, diagnostics on the web page"
-  },
-  {
-   "v":"4.0.5",
-   "t":"• Switch only as PWM from the ELRS PWM receiver (optional), CRSF removed\n• Servos: each can be switched off (also one servo only), pulse range per servo with presets (500-2500 us 270/300/180 deg, standard 1000-2000 us)\n• Gain and expo per axis\n• New wiring diagrams for C-20T and servos"
   }
  ]
 }
