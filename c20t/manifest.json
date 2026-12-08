@@ -1,9 +1,13 @@
 {
- "fw":"4.0.27",
- "file":"firmware/C20T_HeadTracking_V4.0.27.bin",
- "size":1627616,
- "md5":"ea54b8d9f74ef027c28ed780e8eb2f0f",
+ "fw":"4.0.28",
+ "file":"firmware/C20T_HeadTracking_V4.0.28.bin",
+ "size":1627856,
+ "md5":"290d2f3cf95c0d17242132a06a012a8c",
  "notes":[
+  {
+   "v":"4.0.28",
+   "t":"• Fix: pan was jerky and could jump to the end stop when turning far (since 4.0.24)\n• Switch: choose what it does\n• Status for an iNav OSD as craft name"
+  },
   {
    "v":"4.0.27",
    "t":"• Fix: pan was jerky and could jump to the end stop when turning far (since 4.0.24)\n• Switch: choose what it does\n• Status for an iNav OSD as craft name"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.7",
    "t":"• Servos on their own pins: pan GPIO8, tilt GPIO9 - the C-20T plug on GPIO6/7 can stay soldered, OUTPUT selects which one is active"
-  },
-  {
-   "v":"4.0.6",
-   "t":"• Profiles: save settings per model, load, delete (max. 20); the loaded profile stays active and saved changes go into it\n• EXPERIMENTAL OSD in the goggles (only without a flight controller on the O4 UART): GPIO1/GPIO2, diagnostics on the web page"
   }
  ]
 }
