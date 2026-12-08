@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.107",
+  "t": [
+   "FC line protection: no more false FC has no power (the FC went offline for about 1 s when the Core was busy, e.g. saving settings)"
+  ]
+ },
+ {
   "v": "V2.106",
   "t": [
    "Display settings: switch Display on/off is now the first entry"

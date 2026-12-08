@@ -1,8 +1,8 @@
 {
- "fw": "V2.106",
- "fwDatei": "firmware/Core_V2.106.bin",
- "fwGroesse": 2068432,
- "fwMd5": "be4a0d054c0242d69088f98ab50cdf0f",
+ "fw": "V2.107",
+ "fwDatei": "firmware/Core_V2.107.bin",
+ "fwGroesse": 2068608,
+ "fwMd5": "f881c4b9b514f573a6c23b048750e8dc",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.107",
+   "t": [
+    "FC line protection: no more false FC has no power (the FC went offline for about 1 s when the Core was busy, e.g. saving settings)"
+   ]
+  },
+  {
    "v": "V2.106",
    "t": [
     "Display settings: switch Display on/off is now the first entry"
@@ -172,12 +178,6 @@
    "v": "V2.93",
    "t": [
     "HDOP next to GPS and LQ in the info line on top (green below 1.5, orange below 2.5, red above)"
-   ]
-  },
-  {
-   "v": "V2.92",
-   "t": [
-    "FC line protection: the Core only switches on its transmit line to the FC when the FC has power (its line is high). With the FC off nothing can flow from the Core into the FC"
    ]
   }
  ]
