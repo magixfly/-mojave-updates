@@ -1,8 +1,8 @@
 {
- "fw": "V2.101",
- "fwDatei": "firmware/Core_V2.101.bin",
- "fwGroesse": 2067408,
- "fwMd5": "0b9008498b09c89ee22898a0a0610c94",
+ "fw": "V2.102",
+ "fwDatei": "firmware/Core_V2.102.bin",
+ "fwGroesse": 2067648,
+ "fwMd5": "eba827a804d90a983e21d8481f168ba7",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,13 @@
  ],
  "neu": [
   {
+   "v": "V2.102",
+   "t": [
+    "The web page no longer searches for updates by itself when it is opened – only the button Check for updates",
+    "GPS settings card only talks to the Core for a few seconds after opening or saving"
+   ]
+  },
+  {
    "v": "V2.101",
    "t": [
     "GPS settings (INAV): values are read up to 3 times and written twice – single answers from the FC got lost"
@@ -172,12 +179,6 @@
    "v": "V2.88",
    "t": [
     "While armed the Core does not use its radio at all (no car Wi-Fi, no home Wi-Fi, no ESP-NOW) – no 2.4 GHz next to ELRS and GPS. When you disarm, Wi-Fi comes back by itself after a few seconds"
-   ]
-  },
-  {
-   "v": "V2.87",
-   "t": [
-    "Car Wi-Fi (Core hotspot) is off while armed – less 2.4 GHz radio next to ELRS and GPS. It comes back by itself when you disarm. Navi and ESP-NOW keep working"
    ]
   }
  ]

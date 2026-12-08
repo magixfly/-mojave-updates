@@ -1,5 +1,12 @@
 [
  {
+  "v": "V2.102",
+  "t": [
+   "The web page no longer searches for updates by itself when it is opened – only the button Check for updates",
+   "GPS settings card only talks to the Core for a few seconds after opening or saving"
+  ]
+ },
+ {
   "v": "V2.101",
   "t": [
    "GPS settings (INAV): values are read up to 3 times and written twice – single answers from the FC got lost"
