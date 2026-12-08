@@ -1,8 +1,8 @@
 {
- "fw": "V2.107",
- "fwDatei": "firmware/Core_V2.107.bin",
- "fwGroesse": 2068608,
- "fwMd5": "f881c4b9b514f573a6c23b048750e8dc",
+ "fw": "V2.108",
+ "fwDatei": "firmware/Core_V2.108.bin",
+ "fwGroesse": 2068800,
+ "fwMd5": "0ecdee08b3d95c2892a6e449885594b0",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.108",
+   "t": [
+    "Header: firmware version next to Mojave, same font size"
+   ]
+  },
+  {
    "v": "V2.107",
    "t": [
     "FC line protection: no more false FC has no power (the FC went offline for about 1 s when the Core was busy, e.g. saving settings)"
@@ -172,12 +178,6 @@
    "v": "V2.94",
    "t": [
     "Button Wi-Fi off in the info line on top: Wi-Fi stays off until the Core loses power (or transmitter button Wi-Fi on)"
-   ]
-  },
-  {
-   "v": "V2.93",
-   "t": [
-    "HDOP next to GPS and LQ in the info line on top (green below 1.5, orange below 2.5, red above)"
    ]
   }
  ]
