@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.104",
+  "t": [
+   "Display settings: clearer text – Disable display (nothing is sent to it)"
+  ]
+ },
+ {
   "v": "V2.103",
   "t": [
    "Display off (Status tile) is now completely off: no start screen, no update screen, no battery warning on the display – the display lines stay silent"

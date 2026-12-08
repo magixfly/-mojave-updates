@@ -1,8 +1,8 @@
 {
- "fw": "V2.103",
- "fwDatei": "firmware/Core_V2.103.bin",
- "fwGroesse": 2068112,
- "fwMd5": "3d1e87091d5af29d81b65ef54adc603b",
+ "fw": "V2.104",
+ "fwDatei": "firmware/Core_V2.104.bin",
+ "fwGroesse": 2068224,
+ "fwMd5": "985a473ff265c19e6b9582552f3b992f",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.104",
+   "t": [
+    "Display settings: clearer text – Disable display (nothing is sent to it)"
+   ]
+  },
+  {
    "v": "V2.103",
    "t": [
     "Display off (Status tile) is now completely off: no start screen, no update screen, no battery warning on the display – the display lines stay silent"
@@ -172,13 +178,6 @@
    "v": "V2.90",
    "t": [
     "GPS test: System → Radio off 10 min switches Wi-Fi and ESP-NOW completely off for 10 minutes, then back on by itself. If the GPS finds satellites during that time, the Wi-Fi is the problem"
-   ]
-  },
-  {
-   "v": "V2.89",
-   "t": [
-    "Core hotspot (car Wi-Fi) and ESP-NOW radio are off by default – they disturb the GPS. The Core only joins home Wi-Fi or the phone hotspot (2.4 GHz only). Switch them on again under Wi-Fi → Core hotspot and Display → Navi → Navi on",
-    "New transmitter button action Core hotspot on/off – emergency access at 192.168.4.1 until the Core restarts"
    ]
   }
  ]
