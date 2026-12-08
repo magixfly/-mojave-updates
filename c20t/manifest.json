@@ -1,9 +1,13 @@
 {
- "fw":"4.0.29",
- "file":"firmware/C20T_HeadTracking_V4.0.29.bin",
- "size":1625744,
- "md5":"5f0bf02e89dae74c48e5b68b1f08e9c4",
+ "fw":"4.0.30",
+ "file":"firmware/C20T_HeadTracking_V4.0.30.bin",
+ "size":1625760,
+ "md5":"a714a563a177f8f87b59b4e399de7e02",
  "notes":[
+  {
+   "v":"4.0.30",
+   "t":"• Fix: camera jumped when the head turned past a certain point (found in a recording)\n• Fix: pan was jerky since 4.0.24\n• Status only to iNav as craft name, experimental O4 text removed"
+  },
   {
    "v":"4.0.29",
    "t":"• Fix: pan was jerky and could jump to the end stop when turning far (since 4.0.24)\n• Experimental O4 text removed - status now only to iNav as craft name\n• Switch: choose what it does"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.9",
    "t":"• Profiles card at the top of the web page"
-  },
-  {
-   "v":"4.0.8",
-   "t":"• Web page rebuilt: 'Setup' at the top (switch yes/no, C-20T gimbal or servos) - only the matching parts are shown, changing the output saves and restarts\n• Servos on their own pins GPIO8/9 (from 4.0.7) - the C-20T plug can stay soldered"
   }
  ]
 }
