@@ -1,8 +1,8 @@
 {
- "fw": "V2.100",
- "fwDatei": "firmware/Core_V2.100.bin",
- "fwGroesse": 2067232,
- "fwMd5": "8105132f73be885039c97dfd27fd4c9a",
+ "fw": "V2.101",
+ "fwDatei": "firmware/Core_V2.101.bin",
+ "fwGroesse": 2067408,
+ "fwMd5": "0b9008498b09c89ee22898a0a0610c94",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.101",
+   "t": [
+    "GPS settings (INAV): values are read up to 3 times and written twice – single answers from the FC got lost"
+   ]
+  },
+  {
    "v": "V2.100",
    "t": [
     "GPS page: new card GPS settings (INAV) – satellite systems, SBAS, dynamic model, rate, min. satellites; save restarts the FC",
@@ -172,14 +178,6 @@
    "v": "V2.87",
    "t": [
     "Car Wi-Fi (Core hotspot) is off while armed – less 2.4 GHz radio next to ELRS and GPS. It comes back by itself when you disarm. Navi and ESP-NOW keep working"
-   ]
-  },
-  {
-   "v": "V2.86",
-   "t": [
-    "Battery: correction of V2.85 – the FC measures everything except the motor. Base current = FC value (no extra any more), motor current while armed again from the voltage drop",
-    "The used mAh can no longer climb clearly above what the voltage shows as used",
-    "A battery that is not full only continues the last count if its voltage fits; otherwise a new count starts"
    ]
   }
  ]
