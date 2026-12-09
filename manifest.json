@@ -1,8 +1,8 @@
 {
- "fw": "V2.108",
- "fwDatei": "firmware/Core_V2.108.bin",
- "fwGroesse": 2068800,
- "fwMd5": "0ecdee08b3d95c2892a6e449885594b0",
+ "fw": "V2.109",
+ "fwDatei": "firmware/Core_V2.109.bin",
+ "fwGroesse": 2068944,
+ "fwMd5": "c4eacc3e2648819633c34de22a9faf26",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.109",
+   "t": [
+    "FC line protection: incoming FC data now counts as FC has power – no more false FC has no power during long answers"
+   ]
+  },
+  {
    "v": "V2.108",
    "t": [
     "Header: firmware version next to Mojave, same font size"
@@ -172,12 +178,6 @@
    "v": "V2.95",
    "t": [
     "Fix: no FC data since V2.92 – the transmit line to the FC is now switched on correctly when the FC has power"
-   ]
-  },
-  {
-   "v": "V2.94",
-   "t": [
-    "Button Wi-Fi off in the info line on top: Wi-Fi stays off until the Core loses power (or transmitter button Wi-Fi on)"
    ]
   }
  ]

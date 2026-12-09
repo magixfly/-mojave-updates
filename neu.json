@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.109",
+  "t": [
+   "FC line protection: incoming FC data now counts as FC has power – no more false FC has no power during long answers"
+  ]
+ },
+ {
   "v": "V2.108",
   "t": [
    "Header: firmware version next to Mojave, same font size"
