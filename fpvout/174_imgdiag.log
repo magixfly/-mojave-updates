@@ -1,0 +1,44 @@
+== 174_imgdiag on mojave-fpv, 2026-12-14 19:03:57, FPV V1.9.47 ==
+NAME               SIZE FSTYPE LABEL           PARTUUID                             MOUNTPOINT
+loop0         765460480 swap   origin:rpi-swap                                      
+mmcblk0     63864569856                                                             
+├─mmcblk0p1   536870912 vfat   bootfs          78ac082f-01                          /boot/firmware
+└─mmcblk0p2 63319310336 ext4   rootfs          78ac082f-02                          /
+zram0         765460480 swap   zram0                                                [SWAP]
+label: dos
+label-id: 0x78ac082f
+device: /dev/mmcblk0
+unit: sectors
+sector-size: 512
+
+/dev/mmcblk0p1 : start=       16384, size=     1048576, type=c
+/dev/mmcblk0p2 : start=     1064960, size=   123670528, type=83
+/dev/mmcblk0p2   58G  4.9G   51G   9% /
+/dev/mmcblk0p1  505M   88M  417M  18% /boot/firmware
+ 4990
+   88
+console=tty1 root=PARTUUID=78ac082f-02 rootfstype=ext4 fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles ds=nocloud;i=rpi-imager-1796049017415 cfg80211.ieee80211_regdom=DEproc            /proc           proc    defaults          0       0
+PARTUUID=78ac082f-01  /boot/firmware  vfat    defaults          0       2
+PARTUUID=78ac082f-02  /               ext4    defaults,noatime  0       1
+rsync=y sfdisk=y mkfs.vfat=y mkfs.ext4=y losetup=y pigz=n gzip=y zstd=y parted=y e2fsck=y resize2fs=y tune2fs=y fatlabel=y 
+--- first boot resize mechanism ---
+/usr/share/initramfs-tools/scripts/local-premount/resize_early
+/usr/share/initramfs-tools/scripts/local-bottom/set_partuuid
+get_fw_loc
+i2cprobe
+imager_custom
+sshswitch
+rpi-resize-swap-file.service                 static          -
+rpi-resize.service                           disabled        enabled
+systemd-firstboot.service                    static          -
+systemd-growfs-root.service                  static          -
+systemd-growfs@.service                      static          -
+1	/var/lib/fpv
+1	/var/log
+170	/var/cache/apt
+3	/home
+4
+Mem:             730         334          93          27         389         395
+[100%] done
+
+== exit code 0, 1.7 s ==
