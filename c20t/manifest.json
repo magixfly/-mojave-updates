@@ -1,9 +1,13 @@
 {
- "fw":"4.0.33",
- "file":"firmware/C20T_HeadTracking_V4.0.33.bin",
- "size":1626816,
- "md5":"d9879e4a36526b8b812ad4663d5ab70d",
+ "fw":"4.0.34",
+ "file":"firmware/C20T_HeadTracking_V4.0.34.bin",
+ "size":1627904,
+ "md5":"66a9a3eec40e472108a5eab14ad0cca1",
  "notes":[
+  {
+   "v":"4.0.34",
+   "t":"• Travel limits now as Min / Max per axis, up to the full C-20T range: roll ±60°, pitch −105…+145°, yaw ±160°\n• The page shows the C-20T range next to each axis\n• Limits start at the full range after this update – set smaller values if cables are in the way"
+  },
   {
    "v":"4.0.33",
    "t":"• Jerky camera: holes in the head data from the O4 are now bridged (the movement continues)\n• Fix: camera jumped when the head turned past a certain point"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.14",
    "t":"• Axis assistant speaks each step (turn up the volume) and gives 5 s to put the goggles on\n• Includes 4.0.13: assign head axes automatically\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
-  },
-  {
-   "v":"4.0.13",
-   "t":"• Assistant: assign head axes automatically (turn, nod, tilt) - fixes mixed-up yaw/pitch/roll\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
   }
  ]
 }
