@@ -1,0 +1,10 @@
+== 175_v1948 on mojave-fpv, 2026-12-14 19:07:37, FPV V1.9.47 ==
+[50%] install
+VERSION = "V1.9.48"
+active active active 
+{"state": "idle", "pct": 0, "stage": "", "file": null, "free_mb": 51907, "used_mb": 4989}
+start without header -> 403
+remote restart scheduled
+[100%] done
+
+== exit code 0, 8.9 s ==
