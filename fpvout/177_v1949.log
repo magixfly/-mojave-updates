@@ -1,0 +1,14 @@
+== 177_v1949 on mojave-fpv, 2026-12-14 19:24:29, FPV V1.9.48 ==
+VERSION = "V1.9.49"
+active active active 
+plan: copy 4257 MB, left out 2583 MB, system part 5795 MB, free 50058 MB, needed 7836 MB
+rc 0
+ 6840
+731	/var/swap
+1851	/var/lib/fpv/backup
+/var/swap
+{"state": "idle", "pct": 0, "stage": "", "file": {"name": "mojave-fpv_2026-12-14_1908_V1.9.48.img.gz", "bytes": 1939917066, "made": 1797272303}, "free_mb": 50057, "used_mb": 6839}
+remote restart scheduled
+[100%] done
+
+== exit code 0, 9.1 s ==
