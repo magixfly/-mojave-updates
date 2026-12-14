@@ -1,9 +1,13 @@
 {
- "fw":"4.0.34",
- "file":"firmware/C20T_HeadTracking_V4.0.34.bin",
- "size":1627904,
- "md5":"66a9a3eec40e472108a5eab14ad0cca1",
+ "fw":"4.0.35",
+ "file":"firmware/C20T_HeadTracking_V4.0.35.bin",
+ "size":1628768,
+ "md5":"d128ad5c6dbde2da8d2302cc990c9953",
  "notes":[
+  {
+   "v":"4.0.35",
+   "t":"• New: Pitch change at full yaw – the camera tilts by a set angle while it turns sideways (0° at the centre, full value at the yaw limit). Setup → axis table, 0 = off"
+  },
   {
    "v":"4.0.34",
    "t":"• Travel limits now as Min / Max per axis, up to the full C-20T range: roll ±60°, pitch −105…+145°, yaw ±160°\n• The page shows the C-20T range next to each axis\n• Limits start at the full range after this update – set smaller values if cables are in the way"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.15",
    "t":"• Tap detection rebuilt from a real Goggles 3 recording (fast 1.5-4 deg jump, head still before and after)\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant removed, default DJI channels roll 16 / pitch 14 / yaw 15"
-  },
-  {
-   "v":"4.0.14",
-   "t":"• Axis assistant speaks each step (turn up the volume) and gives 5 s to put the goggles on\n• Includes 4.0.13: assign head axes automatically\n• Includes 4.0.12: tap the goggles once, head data recorder, wiring plan with real cable colours"
   }
  ]
 }
