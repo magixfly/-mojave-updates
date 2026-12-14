@@ -1,0 +1,110 @@
+== 176_backup_test on mojave-fpv, 2026-12-14 19:08:44, FPV V1.9.48 ==
+start: {"ok": true}
+12s  running 7 Copying the system (  163 of 3526 MB)
+23s  running 11 Copying the system (  393 of 3526 MB)
+33s  running 14 Copying the system (  552 of 3526 MB)
+44s  running 17 Copying the system (  734 of 3526 MB)
+54s  running 20 Copying the system (  928 of 3526 MB)
+64s  running 24 Copying the system ( 1130 of 3526 MB)
+74s  running 27 Copying the system ( 1324 of 3526 MB)
+85s  running 31 Copying the system ( 1550 of 3526 MB)
+95s  running 34 Copying the system ( 1729 of 3526 MB)
+106s  running 37 Copying the system ( 1901 of 3526 MB)
+116s  running 40 Copying the system ( 2101 of 3526 MB)
+126s  running 43 Copying the system ( 2273 of 3526 MB)
+138s  running 46 Copying the system ( 2416 of 3526 MB)
+148s  running 47 Copying the system ( 2509 of 3526 MB)
+158s  running 49 Copying the system ( 2621 of 3526 MB)
+169s  running 51 Copying the system ( 2731 of 3526 MB)
+181s  running 54 Copying the system ( 2893 of 3526 MB)
+191s  running 56 Copying the system ( 3044 of 3526 MB)
+201s  running 58 Copying the system ( 3135 of 3526 MB)
+211s  running 60 Copying the system ( 3250 of 3526 MB)
+222s  running 61 Copying the system ( 3349 of 3526 MB)
+232s  running 64 Copying the system ( 3508 of 3526 MB)
+243s  running 65 Copying the system ( 3643 of 3526 MB)
+321s  running 68 Compressing
+331s  running 71 Compressing
+342s  running 72 Compressing
+352s  running 73 Compressing
+362s  running 74 Compressing
+372s  running 75 Compressing
+382s  running 76 Compressing
+393s  running 78 Compressing
+403s  running 79 Compressing
+413s  running 80 Compressing
+433s  running 82 Compressing
+444s  running 83 Compressing
+454s  running 84 Compressing
+464s  running 86 Compressing
+474s  running 87 Compressing
+485s  running 88 Compressing
+495s  running 89 Compressing
+505s  running 90 Compressing
+515s  running 92 Compressing
+525s  running 93 Compressing
+536s  running 94 Compressing
+546s  running 95 Compressing
+556s  running 96 Compressing
+566s  running 97 Compressing
+576s  running 98 Compressing
+658s  done 100 Ready
+took 658 s
+{"state":"done","pct":100,"stage":"Ready","at":1797272379,"name":"mojave-fpv_2026-12-14_1908_V1.9.48.img.gz","bytes":1939917066,"image_mb":5169,"files":139230,"rec":0}
+total 1894464
+drwxr-xr-x 2 root root       4096 Dec 14 19:19 .
+drwxr-xr-x 4 root root       4096 Dec 14 19:08 ..
+-rw-r--r-- 1 root root 1939917066 Dec 14 19:18 mojave-fpv_2026-12-14_1908_V1.9.48.img.gz
+Dec 14 19:08:44 mojave-fpv systemd[1]: Started fpv-backup.service - [systemd-run] /bin/bash /opt/fpv/fullbackup.sh --no-rec.
+Dec 14 19:08:45 mojave-fpv bash[578050]: mkfs.fat: Warning: lowercase labels might not work properly on some systems
+Dec 14 19:19:39 mojave-fpv bash[577989]: fullbackup: ready /var/lib/fpv/backup/mojave-fpv_2026-12-14_1908_V1.9.48.img.gz
+Dec 14 19:19:39 mojave-fpv systemd[1]: fpv-backup.service: Deactivated successfully.
+Dec 14 19:19:39 mojave-fpv systemd[1]: fpv-backup.service: Consumed 6min 28.986s CPU time.
+--- download headers ---
+HTTP/1.1 206 Partial Content
+Content-Disposition: attachment; filename="mojave-fpv_2026-12-14_1908_V1.9.48.img.gz"
+Content-Type: application/gzip
+Content-Length: 100
+Content-Range: bytes 0-99/1939917066
+--- verify: unpack and look inside ---
+-rw-r--r-- 1 root root 5420089344 Dec 14 19:23 /var/lib/fpv/backup/verify.img
+5170
+label-id: 0x78ac082f
+/var/lib/fpv/backup/verify.img1 : start=       16384, size=     1048576, type=c
+/var/lib/fpv/backup/verify.img2 : start=     1064960, size=     9521152, type=83
+Pass 5: Checking group summary information
+rootfs: 139230/297776 files (0.1% non-contiguous), 1178347/1190144 blocks
+/dev/loop1p2    4.4G  4.4G     0 100% /run/bkv/r
+/dev/loop1p1    511M   90M  422M  18% /run/bkv/b
+console=tty1 root=PARTUUID=78ac082f-02 rootfstype=ext4 fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles ds=nocloud;i=rpi-imager-1796049017415 cfg80211.ieee80211_regdom=DE
+proc            /proc           proc    defaults          0       0
+PARTUUID=78ac082f-01  /boot/firmware  vfat    defaults          0       2
+PARTUUID=78ac082f-02  /               ext4    defaults,noatime  0       1
+total 65164
+drwxr-xr-x 4 root root     4096 Dec 14 19:07 .
+drwxr-xr-x 4 root root     4096 Nov 30 15:44 ..
+-rwxr-xr-x 1 root root    13063 Dec 14 19:07 apply_config.py
+-rw-r--r-- 1 root root     5266 Dec 14 19:07 backup.py
+-rwxr-xr-x 1 root root    22591 Dec 14 19:07 bridge.py
+drwxr-xr-x 2 root root     4096 Dec 14 19:07 cockpit
+-rwxr-xr-x 1 root root    14779 Dec 14 19:07 fpvcfg.py
+avahi-daemon.service console-setup.service cron.service cups.path e2scrub_reap.service fpv-bridge.service fpv-grow-root.service fpv-mediamtx.service fpv-remote.service fpv-setup.service fpv-stickpage.service glamor-test.service NetworkManager.service nfs-client.target remote-fs.target rp1-test.service rpcbind.service rpi-eeprom-update.service ssh.service sshswitch.service tailscaled.service wpa_supplicant.service 
+restored from the full backup made on 2026-12-14 19:13
+total 12
+drwxr-xr-x  2 root root 4096 Dec 14 19:13 .
+drwxr-xr-x 11 root root 4096 Nov 30 05:04 ..
+-rwxr-xr-x  1 root root  403 Dec 14 19:13 fpv-grow-root
+files: image 140384  /  live 140410
+tailscale state: 8 files; NM connections: 2; netplan: 2
+739a740
+> etc/fpv/from-backup.txt
+1715a1717
+> etc/systemd/system/fpv-grow-root.service
+1733a1736
+> etc/systemd/system/multi-user.target.wants/fpv-grow-root.service
+bridge.py identical
+kernel identical
+active active /dev/mmcblk0p2   58G  6.7G   49G  13% /
+[100%] done
+
+== exit code 0, 879.1 s ==
