@@ -1,9 +1,13 @@
 {
- "fw":"4.0.35",
- "file":"firmware/C20T_HeadTracking_V4.0.35.bin",
- "size":1628768,
- "md5":"d128ad5c6dbde2da8d2302cc990c9953",
+ "fw":"4.0.36",
+ "file":"firmware/C20T_HeadTracking_V4.0.36.bin",
+ "size":1636464,
+ "md5":"9ad39e24e5679cf79cf6a52b07f6ae26",
  "notes":[
+  {
+   "v":"4.0.36",
+   "t":"• Free assignment: choose what each switch position (up / middle / down, 2× up, 2× down) and each head gesture (tilt left, tilt right, shake, tap) does – tracking, zero point, FPV/Horizon, sensitivity, head gain, Wi-Fi\n• Sensitivity and head gain can now be changed by head gesture too (fixed values, next value, step up/down)\n• Wi-Fi can be switched off and on by switch or gesture, off automatically after a set time (System), or with a button; LED white = on, blue = off\n• Your previous switch and gesture settings are taken over automatically"
+  },
   {
    "v":"4.0.35",
    "t":"• New: Pitch change at full yaw – the camera tilts by a set angle while it turns sideways (0° at the centre, full value at the yaw limit). Setup → axis table, 0 = off"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.16",
    "t":"• Tap detection rebuilt from a real Goggles 3 recording\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant, GPIO, baud and DJI channel fields removed from the page (fixed: roll 16 / pitch 14 / yaw 15)"
-  },
-  {
-   "v":"4.0.15",
-   "t":"• Tap detection rebuilt from a real Goggles 3 recording (fast 1.5-4 deg jump, head still before and after)\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant removed, default DJI channels roll 16 / pitch 14 / yaw 15"
   }
  ]
 }
