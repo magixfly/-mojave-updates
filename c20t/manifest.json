@@ -1,9 +1,13 @@
 {
- "fw":"4.0.38",
- "file":"firmware/C20T_HeadTracking_V4.0.38.bin",
- "size":1637616,
- "md5":"7cf28f0fa144d9492dfaa0eac24cee8e",
+ "fw":"4.0.39",
+ "file":"firmware/C20T_HeadTracking_V4.0.39.bin",
+ "size":1467808,
+ "md5":"dae1f48141fadc11f5cb5a00cd29c972",
  "notes":[
+  {
+   "v":"4.0.39",
+   "t":"• Wiring picture now comes from GitHub only (one picture, no extra links) – the firmware is smaller and the page loads faster\n• iNav OSD: the sensitivity is always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
+  },
   {
    "v":"4.0.38",
    "t":"• Fix: the wiring picture sometimes did not load – it now loads again by itself\n• iNav OSD: the sensitivity is always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.19",
    "t":"• Head gestures use the real head angle now - tilt gesture fires reliably (set Angle to 20)\n• Neutral head tilt is learned automatically\n• Tap detection for soft taps"
-  },
-  {
-   "v":"4.0.18",
-   "t":"• Head gestures use the real head angle now - tilt gesture fires reliably (set Angle to 20)\n• Neutral head tilt is learned automatically\n• Includes 4.0.17: tap detection for soft taps"
   }
  ]
 }
