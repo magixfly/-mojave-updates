@@ -1,9 +1,13 @@
 {
- "fw":"4.0.36",
- "file":"firmware/C20T_HeadTracking_V4.0.36.bin",
- "size":1636464,
- "md5":"9ad39e24e5679cf79cf6a52b07f6ae26",
+ "fw":"4.0.37",
+ "file":"firmware/C20T_HeadTracking_V4.0.37.bin",
+ "size":1637424,
+ "md5":"d6536743cb84fb1517544fef904eee58",
  "notes":[
+  {
+   "v":"4.0.37",
+   "t":"• iNav OSD: the sensitivity is now always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
+  },
   {
    "v":"4.0.36",
    "t":"• Free assignment: choose what each switch position (up / middle / down, 2× up, 2× down) and each head gesture (tilt left, tilt right, shake, tap) does – tracking, zero point, FPV/Horizon, sensitivity, head gain, Wi-Fi\n• Sensitivity and head gain can now be changed by head gesture too (fixed values, next value, step up/down)\n• Wi-Fi can be switched off and on by switch or gesture, off automatically after a set time (System), or with a button; LED white = on, blue = off\n• Your previous switch and gesture settings are taken over automatically"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.17",
    "t":"• Tap detection now also finds soft taps (tested with two real Goggles 3 recordings: 4 of 4 hard, 7 of 7 soft taps)\n• New tap settings: threshold (TAP_SENS) and head still within (TAP_QUIET)"
-  },
-  {
-   "v":"4.0.16",
-   "t":"• Tap detection rebuilt from a real Goggles 3 recording\n• Camera no longer jumps to the other side when the head value wraps past its range\n• Axis assistant, GPIO, baud and DJI channel fields removed from the page (fixed: roll 16 / pitch 14 / yaw 15)"
   }
  ]
 }
