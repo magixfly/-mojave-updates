@@ -1,8 +1,8 @@
 {
- "fw": "V2.109",
- "fwDatei": "firmware/Core_V2.109.bin",
- "fwGroesse": 2068944,
- "fwMd5": "c4eacc3e2648819633c34de22a9faf26",
+ "fw": "V2.110",
+ "fwDatei": "firmware/Core_V2.110.bin",
+ "fwGroesse": 2069088,
+ "fwMd5": "d84a852855e0d22886aa2613867c6294",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.110",
+   "t": [
+    "OSD page: only the 8 Core elements are shown and moved – INAV elements are arranged in the INAV Configurator again"
+   ]
+  },
+  {
    "v": "V2.109",
    "t": [
     "FC line protection: incoming FC data now counts as FC has power – no more false FC has no power during long answers"
@@ -172,12 +178,6 @@
    "v": "V2.96",
    "t": [
     "OSD always shows WIFI ON or WIFI OFF (element 8, position on the OSD page). With alarm sound off it alternates with ALARM SOUND OFF"
-   ]
-  },
-  {
-   "v": "V2.95",
-   "t": [
-    "Fix: no FC data since V2.92 – the transmit line to the FC is now switched on correctly when the FC has power"
    ]
   }
  ]

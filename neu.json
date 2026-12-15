@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.110",
+  "t": [
+   "OSD page: only the 8 Core elements are shown and moved – INAV elements are arranged in the INAV Configurator again"
+  ]
+ },
+ {
   "v": "V2.109",
   "t": [
    "FC line protection: incoming FC data now counts as FC has power – no more false FC has no power during long answers"
