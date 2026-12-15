@@ -1,9 +1,13 @@
 {
- "fw":"4.0.40",
- "file":"firmware/C20T_HeadTracking_V4.0.40.bin",
- "size":1470512,
- "md5":"9952a2dbf84bb626b3b930f430e5c318",
+ "fw":"4.0.41",
+ "file":"firmware/C20T_HeadTracking_V4.0.41.bin",
+ "size":1470640,
+ "md5":"72166eeaea88bdd58aa9c8405d647989",
  "notes":[
+  {
+   "v":"4.0.41",
+   "t":"• Wiring: both pictures are shown (C-20T gimbal and servos), loaded from GitHub\n• New (System): own hotspot off while connected to the home Wi-Fi / phone hotspot; Wi-Fi transmit power adjustable; reception from the router is shown\n• iNav OSD: the sensitivity is always shown · new button “Save the current values”"
+  },
   {
    "v":"4.0.40",
    "t":"• New (System): own hotspot off while connected to the home Wi-Fi / phone hotspot – less radio traffic next to another ESP32\n• New (System): Wi-Fi transmit power adjustable; the reception from the router is shown\n• Wiring picture now comes from GitHub only (one picture, no extra links)\n• iNav OSD: the sensitivity is always shown · new button “Save the current values”"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.21",
    "t":"• Live display: measured pitch had the wrong sign\n• Gesture 'look far down' removed\n• Head gestures use the real head angle (set Angle to 20)"
-  },
-  {
-   "v":"4.0.20",
-   "t":"• Gesture 'look far down' removed\n• Head gestures use the real head angle - tilt gesture fires reliably (set Angle to 20)\n• Tap detection for soft taps"
   }
  ]
 }
