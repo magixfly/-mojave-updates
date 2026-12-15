@@ -1,8 +1,8 @@
 {
- "fw": "V2.112",
- "fwDatei": "firmware/Core_V2.112.bin",
- "fwGroesse": 2070432,
- "fwMd5": "6d2a4184323266fb0b600dc46eb84ffc",
+ "fw": "V2.113",
+ "fwDatei": "firmware/Core_V2.113.bin",
+ "fwGroesse": 2072656,
+ "fwMd5": "0990aaf6da684d92b57c5d23af587eec",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.113",
+   "t": [
+    "System page: new button Restart FC (press twice, only when disarmed)"
+   ]
+  },
+  {
    "v": "V2.112",
    "t": [
     "OSD preview uses the grid of the INAV video system (e.g. DJIWTF 60 × 22 instead of 53 × 20)"
@@ -171,12 +177,6 @@
    "v": "V2.99",
    "t": [
     "OSD preview: texts in neighbouring rows can be grabbed reliably (SPEED above HOME DIST could not be moved)"
-   ]
-  },
-  {
-   "v": "V2.98",
-   "t": [
-    "No automatic Wi-Fi scans while connected: the Core no longer searches for a stronger access point, and the Wi-Fi page only scans when you press Scan now"
    ]
   }
  ]

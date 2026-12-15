@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.113",
+  "t": [
+   "System page: new button Restart FC (press twice, only when disarmed)"
+  ]
+ },
+ {
   "v": "V2.112",
   "t": [
    "OSD preview uses the grid of the INAV video system (e.g. DJIWTF 60 × 22 instead of 53 × 20)"
