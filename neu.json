@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.112",
+  "t": [
+   "OSD preview uses the grid of the INAV video system (e.g. DJIWTF 60 × 22 instead of 53 × 20)"
+  ]
+ },
+ {
   "v": "V2.111",
   "t": [
    "OSD: positions of the Core texts always come from INAV – the Core only sends the texts; the OSD page is a preview only"

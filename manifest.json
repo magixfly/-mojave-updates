@@ -1,8 +1,8 @@
 {
- "fw": "V2.111",
- "fwDatei": "firmware/Core_V2.111.bin",
- "fwGroesse": 2069136,
- "fwMd5": "c837fab3e7aa47475c700a2cbc04e913",
+ "fw": "V2.112",
+ "fwDatei": "firmware/Core_V2.112.bin",
+ "fwGroesse": 2070432,
+ "fwMd5": "6d2a4184323266fb0b600dc46eb84ffc",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.112",
+   "t": [
+    "OSD preview uses the grid of the INAV video system (e.g. DJIWTF 60 × 22 instead of 53 × 20)"
+   ]
+  },
+  {
    "v": "V2.111",
    "t": [
     "OSD: positions of the Core texts always come from INAV – the Core only sends the texts; the OSD page is a preview only"
@@ -171,13 +177,6 @@
    "v": "V2.98",
    "t": [
     "No automatic Wi-Fi scans while connected: the Core no longer searches for a stronger access point, and the Wi-Fi page only scans when you press Scan now"
-   ]
-  },
-  {
-   "v": "V2.97",
-   "t": [
-    "OSD page: the INAV OSD elements (speed, battery, sats …) are shown in the preview at their current positions (blue) and can be dragged there – saved in the FC automatically, only while disarmed, no INAV Configurator needed",
-    "Unticking Positions from INAV takes over the current INAV positions of the Core texts"
    ]
   }
  ]
