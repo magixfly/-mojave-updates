@@ -1,9 +1,13 @@
 {
- "fw":"4.0.39",
- "file":"firmware/C20T_HeadTracking_V4.0.39.bin",
- "size":1467808,
- "md5":"dae1f48141fadc11f5cb5a00cd29c972",
+ "fw":"4.0.40",
+ "file":"firmware/C20T_HeadTracking_V4.0.40.bin",
+ "size":1470512,
+ "md5":"9952a2dbf84bb626b3b930f430e5c318",
  "notes":[
+  {
+   "v":"4.0.40",
+   "t":"• New (System): own hotspot off while connected to the home Wi-Fi / phone hotspot – less radio traffic next to another ESP32\n• New (System): Wi-Fi transmit power adjustable; the reception from the router is shown\n• Wiring picture now comes from GitHub only (one picture, no extra links)\n• iNav OSD: the sensitivity is always shown · new button “Save the current values”"
+  },
   {
    "v":"4.0.39",
    "t":"• Wiring picture now comes from GitHub only (one picture, no extra links) – the firmware is smaller and the page loads faster\n• iNav OSD: the sensitivity is always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.20",
    "t":"• Gesture 'look far down' removed\n• Head gestures use the real head angle - tilt gesture fires reliably (set Angle to 20)\n• Tap detection for soft taps"
-  },
-  {
-   "v":"4.0.19",
-   "t":"• Head gestures use the real head angle now - tilt gesture fires reliably (set Angle to 20)\n• Neutral head tilt is learned automatically\n• Tap detection for soft taps"
   }
  ]
 }
