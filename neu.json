@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.111",
+  "t": [
+   "OSD: positions of the Core texts always come from INAV – the Core only sends the texts; the OSD page is a preview only"
+  ]
+ },
+ {
   "v": "V2.110",
   "t": [
    "OSD page: only the 8 Core elements are shown and moved – INAV elements are arranged in the INAV Configurator again"

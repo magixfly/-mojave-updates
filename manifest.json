@@ -1,8 +1,8 @@
 {
- "fw": "V2.110",
- "fwDatei": "firmware/Core_V2.110.bin",
- "fwGroesse": 2069088,
- "fwMd5": "d84a852855e0d22886aa2613867c6294",
+ "fw": "V2.111",
+ "fwDatei": "firmware/Core_V2.111.bin",
+ "fwGroesse": 2069136,
+ "fwMd5": "c837fab3e7aa47475c700a2cbc04e913",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.111",
+   "t": [
+    "OSD: positions of the Core texts always come from INAV – the Core only sends the texts; the OSD page is a preview only"
+   ]
+  },
+  {
    "v": "V2.110",
    "t": [
     "OSD page: only the 8 Core elements are shown and moved – INAV elements are arranged in the INAV Configurator again"
@@ -172,12 +178,6 @@
    "t": [
     "OSD page: the INAV OSD elements (speed, battery, sats …) are shown in the preview at their current positions (blue) and can be dragged there – saved in the FC automatically, only while disarmed, no INAV Configurator needed",
     "Unticking Positions from INAV takes over the current INAV positions of the Core texts"
-   ]
-  },
-  {
-   "v": "V2.96",
-   "t": [
-    "OSD always shows WIFI ON or WIFI OFF (element 8, position on the OSD page). With alarm sound off it alternates with ALARM SOUND OFF"
    ]
   }
  ]
