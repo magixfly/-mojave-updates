@@ -1,0 +1,40 @@
+== 193_wifi_fix on mojave-fpv, 2026-12-16 14:22:45, FPV V1.9.50 ==
+--- profile (password hidden) ---
+[connection]
+id=netplan-wlan0-Optimus Prime
+type=wifi
+uuid=34693398-862b-3ee3-b723-c87570d14d6e
+
+[ipv4]
+method=auto
+
+[ipv6]
+method=ignore
+
+[wifi]
+ssid=Optimus Prime
+mode=infrastructure
+
+[wifi-security]
+key-mgmt=wpa-psk
+
+[proxy]
+/etc/netplan/90-NM-34693398-862b-3ee3-b723-c87570d14d6e.yaml:          auth:
+/etc/netplan/90-NM-34693398-862b-3ee3-b723-c87570d14d6e.yaml:            passthrough:
+/etc/netplan/90-NM-75a1216a-9d1a-30cd-8aca-ace5526ec021.yaml:        passthrough:
+--- how the FRITZ!Box offers the network ---
+SSID           BSSID              CHAN  SIGNAL  SECURITY   RSN-FLAGS                    
+Optimus Prime  F0:A7:31:A9:A0:A7  4     100     WPA2 WPA3  pair_ccmp group_ccmp psk sae 
+Media          F0:A7:31:A9:A0:A6  36    100     WPA2 WPA3  pair_ccmp group_ccmp psk sae 
+Optimus Prime  F0:A7:31:A9:B4:45  6     54      WPA2       pair_ccmp group_ccmp psk     
+Optimus Prime  04:18:D6:E7:21:0F  11    44      WPA2       pair_ccmp group_ccmp psk     
+wlan0 MAC now: d8:3a:dd:1e:e6:bc  permanent: d8:3a:dd:1e:e6:bc
+--- try 1: as it is ---
+Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/6)
+   wlan0: UP 192.168.178.169/24
+wpa-psk|0
+default via 192.168.178.1 dev eth0 proto dhcp src 192.168.178.200 metric 100 
+default via 192.168.178.1 dev wlan0 proto dhcp src 192.168.178.169 metric 600 
+[100%] done
+
+== exit code 0, 9.3 s ==
