@@ -1,0 +1,34 @@
+== 182_usb_nosuspend on mojave-fpv, 2026-12-16 12:55:45, FPV V1.9.50 ==
+1-1.1 Hy RGB Came: power/control=on
+watching 180 s ... (drops so far: 6)
+30s: drops +0, camera streaming
+50s: drops +1, camera streaming
+60s: drops +1, camera streaming
+70s: drops +1, camera streaming
+80s: drops +2, camera idle
+90s: drops +2, camera streaming
+100s: drops +2, camera streaming
+110s: drops +3, camera streaming
+121s: drops +3, camera streaming
+131s: drops +4, camera idle
+141s: drops +4, camera streaming
+151s: drops +5, camera idle
+161s: drops +5, camera streaming
+171s: drops +5, camera streaming
+181s: drops +6, camera idle
+[Wed Dec 16 12:57:29 2026] usb 1-1.1: USB disconnect, device
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: USB disconnect, device
+[Wed Dec 16 12:58:16 2026] usb 1-1.1: USB disconnect, device
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: USB disconnect, device
+Dec 16 12:56:33 0]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode h
+Dec 16 12:57:10 0]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode h
+Dec 16 12:57:29 0]: [usbcam] cam2: camera was unplugged
+Dec 16 12:57:34 8]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode h
+Dec 16 12:58:01 3]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode h
+Dec 16 12:58:16 3]: [usbcam] cam2: camera was unplugged
+Dec 16 12:58:22 0]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode h
+on
+throttled=0x0
+[100%] done
+
+== exit code 0, 183.4 s ==
