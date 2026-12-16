@@ -1,0 +1,11 @@
+== 194_wifi_retry on mojave-fpv, 2026-12-16 14:23:58, FPV V1.9.50 ==
+Created symlink '/etc/systemd/system/timers.target.wants/fpv-wifi-retry.timer' → '/etc/systemd/system/fpv-wifi-retry.timer'.
+Wed 2026-12-16 14:25:04 CET 55s Wed 2026-12-16 14:24:04 CET 4s ago fpv-wifi-retry.timer fpv-wifi-ret
+inactive
+eth0:connected:netplan-eth0
+wlan0:connected:netplan-wlan0-Optimus Prime
+p2p-dev-wlan0:disconnected:
+restart of the Pi in 40 s (network cable stays plugged as the safety line)
+[100%] done
+
+== exit code 0, 10.9 s ==
