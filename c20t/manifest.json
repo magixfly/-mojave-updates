@@ -1,9 +1,13 @@
 {
- "fw":"4.0.42",
- "file":"firmware/C20T_HeadTracking_V4.0.42.bin",
- "size":1470704,
- "md5":"49a112a2558284f17b1a5ec718e02ccb",
+ "fw":"4.0.43",
+ "file":"firmware/C20T_HeadTracking_V4.0.43.bin",
+ "size":1470848,
+ "md5":"ac95bd1d4aad874c998d2242ec02bc95",
  "notes":[
+  {
+   "v":"4.0.43",
+   "t":"• iPhone: the page no longer zooms in and shifts sideways when a field is tapped\n• System: Wi-Fi settings in a clearer order, shorter texts\n• More space at the bottom of the page"
+  },
   {
    "v":"4.0.42",
    "t":"• Web page: more space at the bottom, so the last lines are no longer hidden behind the Save bar"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.23",
    "t":"• Fix: after looking straight up the camera could stay frozen\n• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign"
-  },
-  {
-   "v":"4.0.22",
-   "t":"• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign\n• Gesture 'look far down' removed"
   }
  ]
 }
