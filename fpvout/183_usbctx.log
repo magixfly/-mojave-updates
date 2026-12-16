@@ -1,0 +1,42 @@
+== 183_usbctx on mojave-fpv, 2026-12-16 12:59:20, FPV V1.9.50 ==
+[Wed Dec 16 12:57:30 2026] usb 1-1.1: Manufacturer: SBJS-240520-H
+[Wed Dec 16 12:57:30 2026] usb 1-1.1: SerialNumber: 01.00.00
+[Wed Dec 16 12:57:30 2026] uvcvideo 1-1.1:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: USB disconnect, device number 13
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: new high-speed USB device number 14 using xhci_hcd
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: Product: Hy RGB Came
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: Manufacturer: SBJS-240520-H
+[Wed Dec 16 12:57:56 2026] usb 1-1.1: SerialNumber: 01.00.00
+[Wed Dec 16 12:57:56 2026] uvcvideo 1-1.1:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+[Wed Dec 16 12:58:16 2026] usb 1-1.1: USB disconnect, device number 14
+[Wed Dec 16 12:58:17 2026] usb 1-1.1: new high-speed USB device number 15 using xhci_hcd
+[Wed Dec 16 12:58:17 2026] usb 1-1.1: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[Wed Dec 16 12:58:17 2026] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[Wed Dec 16 12:58:17 2026] usb 1-1.1: Product: Hy RGB Came
+[Wed Dec 16 12:58:17 2026] usb 1-1.1: Manufacturer: SBJS-240520-H
+[Wed Dec 16 12:58:17 2026] usb 1-1.1: SerialNumber: 01.00.00
+[Wed Dec 16 12:58:17 2026] uvcvideo 1-1.1:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: USB disconnect, device number 15
+[Wed Dec 16 12:58:43 2026] uvcvideo 1-1.1:1.1: Failed to resubmit video URB (-19).
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: new high-speed USB device number 16 using xhci_hcd
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: Product: Hy RGB Came
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: Manufacturer: SBJS-240520-H
+[Wed Dec 16 12:58:43 2026] usb 1-1.1: SerialNumber: 01.00.00
+[Wed Dec 16 12:58:43 2026] uvcvideo 1-1.1:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+[Wed Dec 16 12:59:10 2026] usb 1-1.1: USB disconnect, device number 16
+[Wed Dec 16 12:59:10 2026] usb 1-1.1: new high-speed USB device number 17 using xhci_hcd
+[Wed Dec 16 12:59:10 2026] usb 1-1.1: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[Wed Dec 16 12:59:10 2026] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+--- other kernel warnings since start ---
+volt=0.9260V
+temp=65.7'C
+vc_gencmd_read_response returned -1
+error=1 error_msg="Command not registered"
+drops total: 13 since 2026-12-16 12:37:26
+[100%] done
+
+== exit code 0, 0.1 s ==
