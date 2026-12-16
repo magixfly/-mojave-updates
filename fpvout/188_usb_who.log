@@ -1,0 +1,45 @@
+== 188_usb_who on mojave-fpv, 2026-12-16 13:44:16, FPV V1.9.50 ==
+--- everything the system logged in 12 s around three drops (not only the kernel) ---
+13:28:57.071497 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Scheduled restart job, restart counter is at 585.
+13:28:57.073260 mojave-fpv systemd[1201]: Starting rpi-connect-wayvnc.service - WayVNC process used by Raspberry Pi Connect...
+13:28:57.111085 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Control process exited, code=exited, status=1/FAILURE
+13:28:57.145609 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Failed with result 'exit-code'.
+13:28:57.147902 mojave-fpv systemd[1201]: Failed to start rpi-connect-wayvnc.service - WayVNC process used by Raspberry Pi Connect.
+13:29:02.321758 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Scheduled restart job, restart counter is at 586.
+13:29:02.324925 mojave-fpv systemd[1201]: Starting rpi-connect-wayvnc.service - WayVNC process used by Raspberry Pi Connect...
+13:29:02.374467 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Control process exited, code=exited, status=1/FAILURE
+13:29:02.430088 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Failed with result 'exit-code'.
+13:29:02.431118 mojave-fpv systemd[1201]: Failed to start rpi-connect-wayvnc.service - WayVNC process used by Raspberry Pi Connect.
+13:29:07.571818 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Scheduled restart job, restart counter is at 587.
+13:29:07.575572 mojave-fpv systemd[1201]: Starting rpi-connect-wayvnc.service - WayVNC process used by Raspberry Pi Connect...
+13:29:07.630798 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Control process exited, code=exited, status=1/FAILURE
+13:29:07.660970 mojave-fpv systemd[1201]: rpi-connect-wayvnc.service: Failed with result 'exit-code'.
+13:29:07.662372 mojave-fpv systemd[1201]: Failed to start rpi-connect-wayvnc.service - WayVNC process used by Raspberry Pi Connect.
+13:29:08.688077 mojave-fpv kernel: usb 1-1.3: USB disconnect, device number 85
+13:29:08.892023 mojave-fpv kernel: usb 1-1.3: new high-speed USB device number 86 using xhci_hcd
+13:29:08.996037 mojave-fpv kernel: usb 1-1.3: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+13:29:08.997128 mojave-fpv kernel: usb 1-1.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+13:29:08.997509 mojave-fpv kernel: usb 1-1.3: Product: Hy RGB Came
+13:29:08.997783 mojave-fpv kernel: usb 1-1.3: Manufacturer: SBJS-240520-H
+13:29:08.998055 mojave-fpv kernel: usb 1-1.3: SerialNumber: 01.00.00
+13:29:09.008064 mojave-fpv kernel: uvcvideo 1-1.3:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+13:29:09.046673 mojave-fpv mtp-probe[15833]: checking bus 1, device 86: "/sys/devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.3"
+13:29:09.047620 mojave-fpv mtp-probe[15833]: bus: 1, device: 86 was not an MTP device
+13:29:09.115326 mojave-fpv mtp-probe[15836]: checking bus 1, device 86: "/sys/devices/platform/scb/fd500000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/usb1/1-1/1-1.3"
+13:29:09.116308 mojave-fpv mtp-probe[15836]: bus: 1, device: 86 was not an MTP device
+13:29:09.164711 mojave-fpv pipewire[1256]: [0:51:42.688636124] [1424]  INFO Camera camera_manager.cpp:223 Adding camera '/base/scb/pcie@7d500000/pci@0,0/usb@0,0-1.3:1.0-1bcf:2ced' for pipeline 
+13:29:09.165459 mojave-fpv wireplumber[1259]: [0:51:42.688750844] [1366]  INFO Camera camera_manager.cpp:223 Adding camera '/base/scb/pcie@7d500000/pci@0,0/usb@0,0-1.3:1.0-1bcf:2ced' for pipeli
+--- services that react to USB devices ---
+inactive inactive inactive inactive
+user1       1256 /usr/bin/pipewire
+user1       1257 /usr/bin/pipewire -c filter-chain.conf
+user1       1259 /usr/bin/wireplumber
+user1       1260 /usr/bin/pipewire-pulse
+root       15194 /dev/shm/mediamtx-rpicamera-1797424052021507397/mtxrpicam
+99-fpv-usbcam.rules
+39-usbmuxd.rules
+40-usb_modeswitch.rules
+60-persistent-v4l.rules
+[100%] done
+
+== exit code 0, 0.1 s ==
