@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C-20T Head Tracking – install</title>
+<style>
+ body{font-family:system-ui,Segoe UI,Arial,sans-serif;background:#f5f4ef;color:#1d2b28;margin:0;padding:24px;line-height:1.5}
+ main{max-width:720px;margin:0 auto;background:#fff;border-radius:16px;padding:28px;box-shadow:0 1px 4px #0002}
+ h1{margin:0 0 4px;font-size:26px} h2{font-size:18px;margin:26px 0 8px} .sub{color:#5d6b68;margin:0 0 18px}
+ ol{padding-left:22px} li{margin:6px 0} code{background:#eef1ef;padding:1px 6px;border-radius:6px}
+ .box{background:#eef6f3;border:1px solid #cfe3dc;border-radius:12px;padding:16px;margin:18px 0;text-align:center}
+ .warn{background:#fff6e5;border:1px solid #f0d9a8;border-radius:12px;padding:12px 16px;margin:14px 0}
+ .hint{color:#5d6b68;font-size:14px} img{max-width:100%;border-radius:10px;border:1px solid #dde3e0}
+ esp-web-install-button button,button.b{background:#0f7a68;color:#fff;border:0;border-radius:10px;padding:12px 22px;font-size:17px;font-weight:600;cursor:pointer}
+</style>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+</head><body><main>
+<h1>C-20T Head Tracking</h1>
+<p class="sub">First installation on a new ESP32-S3 SuperMini (4 MB flash) – straight from this page, over USB. Version <span id="v">…</span>.</p>
+
+<div class="box">
+ <esp-web-install-button manifest="manifest.json">
+  <button slot="activate">Install on the ESP32</button>
+  <span slot="unsupported">This browser cannot do it. Please open this page in <b>Chrome</b> or <b>Edge</b> on a Windows PC (not on a phone).</span>
+  <span slot="not-allowed">This page must be opened with https://.</span>
+ </esp-web-install-button>
+ <p class="hint" style="margin:10px 0 0">Takes about one minute. A progress bar shows how far it is.</p>
+</div>
+
+<h2>How it works</h2>
+<ol>
+ <li>Plug the ESP32 into the PC with a USB-C <b>data</b> cable. Nothing else needs to be connected.</li>
+ <li>Click <b>Install on the ESP32</b>, choose the entry with “USB JTAG/serial” or “COM…” and click <b>Connect</b>.</li>
+ <li>Click <b>Install C-20T Head Tracking</b> and confirm. Wait until “Installation complete” appears.</li>
+ <li>Unplug the ESP32 and plug it in again.</li>
+</ol>
+<div class="warn"><b>No device in the list?</b> Hold the <b>BOOT</b> button on the ESP32, press <b>RESET</b> briefly, release BOOT – then click the install button again. If it still does not appear, the cable is probably a charging-only cable.</div>
+
+<h2>After the installation</h2>
+<ol>
+ <li>On the phone, connect to the Wi-Fi <code>C20T-Gimbal</code>, password <code>gimbal1234</code>.</li>
+ <li>Open <code>http://192.168.4.1</code> in the browser.</li>
+ <li>Under <b>Advanced → System</b>: enter your home Wi-Fi, set your own hotspot password, save and restart.</li>
+ <li>From then on new versions come over the air: <b>Check now</b> → <b>Update now</b> on that page.</li>
+</ol>
+
+<h2>Wiring</h2>
+<p class="hint">C-20T gimbal</p><a href="../Wiring_C20T.png"><img src="../Wiring_C20T.png" alt="Wiring C-20T" loading="lazy"></a>
+<p class="hint" style="margin-top:14px">Servos instead of the gimbal</p><a href="../Wiring_Servos.png"><img src="../Wiring_Servos.png" alt="Wiring servos" loading="lazy"></a>
+</main>
+<script>fetch('manifest.json').then(r=>r.json()).then(m=>document.getElementById('v').textContent=m.version).catch(()=>{})</script>
+</body></html>
