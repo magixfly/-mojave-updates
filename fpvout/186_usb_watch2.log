@@ -1,0 +1,19 @@
+== 186_usb_watch2 on mojave-fpv, 2026-12-16 13:28:26, FPV V1.9.50 ==
+2026-12-16 12:37:26
+        |__ Port 003: Dev 074, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 003: Dev 074, If 1, Class=Video, Driver=uvcvideo, 480M
+camera at port: 1-1.3  power/control=on
+drops on this port before the watch: 236
+40s: drops +-3, camera idle
+81s: drops +-2, camera idle
+121s: drops +-2, camera idle
+161s: drops +-2, camera idle
+drops in 200 s: -2
+[Wed Dec 16 13:28:47 2026] usb 1-1.3: USB disconnect, device n
+[Wed Dec 16 13:29:08 2026] usb 1-1.3: USB disconnect, device n
+[Wed Dec 16 13:29:23 2026] usb 1-1.3: USB disconnect, device n
+cam2_width = 1280;cam2_height = 720;cam2_vflip = 0;
+throttled=0x0
+[100%] done
+
+== exit code 0, 181.7 s ==
