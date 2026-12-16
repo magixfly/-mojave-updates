@@ -1,0 +1,37 @@
+== 201_usbcam_state on mojave-fpv, 2026-12-16 20:41:15, FPV V1.9.52 ==
+ 20:41:15 up  6:01,  0 users,  load average: 0.09, 0.12, 0.09
+throttled=0x80000
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub
+Bus 001 Device 033: ID 1bcf:2ced Sunplus Innovation Technology Inc. Hy RGB Came
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+USB camera: 1-1.4
+standby (power saving) of the camera: control=on (on = never sleeps), state=active
+drops since start: 30
+[Wed Dec 16 15:57:14 2026] usb 1-1.4: USB disconnect, device number 30
+[Wed Dec 16 15:57:14 2026] usb 1-1.4: new high-speed USB device number 31 using 
+[Wed Dec 16 15:58:46 2026] usb 1-1.4: USB disconnect, device number 31
+[Wed Dec 16 15:58:46 2026] usb 1-1.4: new high-speed USB device number 32 using 
+[Wed Dec 16 16:00:16 2026] usb 1-1.4: USB disconnect, device number 32
+[Wed Dec 16 16:00:17 2026] usb 1-1.4: new high-speed USB device number 33 using 
+desktop helpers running: 0; processes of user1: 0
+usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index1 
+cam2 auto none -1:-1:-1:-1:-1:0
+cam2_enable = 1;cam2_width = 1920;cam2_height = 1080;cam2_fps = 30;
+--- last camera lines ---
+Dec 16 20:40:07 28]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is still in use
+Dec 16 20:40:07 0]: 2026/12/16 20:40:07 INF [path cam2] runOnDemand command exited: command exited with code 1
+Dec 16 20:40:10 0]: 2026/12/16 20:40:10 INF [path cam2] runOnDemand command stopped: timed out
+Dec 16 20:40:10 0]: 2026/12/16 20:40:10 INF [WebRTC] [session a1b69e2a] closed: source of path 'cam2' has timed out
+Dec 16 20:40:10 0]: 2026/12/16 20:40:10 INF [WebRTC] [session 12573c82] closed: source of path 'cam2' has timed out
+Dec 16 20:40:10 0]: 2026/12/16 20:40:10 INF [WebRTC] [session f2e0157d] closed: source of path 'cam2' has timed out
+Dec 16 20:40:10 0]: 2026/12/16 20:40:10 INF [WebRTC] [session 726659b3] closed: source of path 'cam2' has timed out
+Dec 16 20:40:13 0]: 2026/12/16 20:40:13 INF [path cam2] runOnDemand command started
+Dec 16 20:40:29 52]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is still in use
+Dec 16 20:40:29 0]: 2026/12/16 20:40:29 INF [path cam2] runOnDemand command exited: command exited with code 1
+Dec 16 20:40:33 0]: 2026/12/16 20:40:33 INF [path cam2] runOnDemand command stopped: timed out
+Dec 16 20:40:33 0]: 2026/12/16 20:40:33 INF [WebRTC] [session 06a2fe19] closed: source of path 'cam2' has timed out
+cam2 now: rtsp://127.0.0.1:8554/cam2: Server returned 400 Bad Request
+[100%] done
+
+== exit code 0, 20.5 s ==
