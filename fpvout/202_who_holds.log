@@ -1,0 +1,24 @@
+== 202_who_holds on mojave-fpv, 2026-12-16 20:42:08, FPV V1.9.52 ==
+camera device: /dev/video2
+--- processes that hold it ---
+--- all camera related processes ---
+  14841       1   16997  0.0 /bin/bash /opt/fpv/usbcam.sh /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920 1080 30 3500 cam2 auto none -1:-1:-1:-1:
+  14843   14841   16997  0.4 gst-launch-1.0 -q v4l2src device=/dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 do-timestamp=true ! image/jpeg,width=1920
+--- drops today, per hour ---
+     29 15:00       1 16:00 
+[Wed Dec 16 15:00:22 2026] usb 1-1.4: USB disconnect, device number 3
+[Wed Dec 16 15:10:36 2026] usb 1-1.4: USB disconnect, device number 4
+[Wed Dec 16 15:13:38 2026] usb 1-1.4: USB disconnect, device number 5
+--- heat ---
+temp=64.2'C
+throttled=0x80000
+--- when did cam2 last deliver a picture / first 'still in use' ---
+Dec 16 15:54:26 78]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw, flip none
+Dec 16 15:55:49 61]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw, flip none
+Dec 16 15:57:20 59]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw, flip none
+Dec 16 15:58:51 65]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw, flip none
+"still in use" lines today: 3
+Dec 16 20:40:07 
+[100%] done
+
+== exit code 0, 0.9 s ==
