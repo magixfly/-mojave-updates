@@ -1,0 +1,31 @@
+== 178_v1950 on mojave-fpv, 2026-12-16 12:44:31, FPV V1.9.49 ==
+[20%] install
+VERSION = "V1.9.50"
+active active active 
+USB cameras: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0
+cam2_enable = 1
+cam2_device        = auto      # auto = 
+cam2_width = 1920
+cam2_height = 1080
+cam2_fps           = 30
+cam2_bitrate_kbps = 3500
+cam2_pipeline = auto
+cam2_pip_width        = 640
+cam2_pip_height       = 480
+cam2_pip_fps          = 30
+cam2_pip_bitrate_kbps = 500
+33:      /bin/bash /opt/fpv/usbcam.sh /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920 1080 30
+34-      3500 cam2 auto none
+--
+42:      /bin/bash /opt/fpv/usbcam.sh /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 640 480 30
+43-      500 cam2s auto none
+videoflip: available
+[50%] test every flip on the real camera (path camtest, 8 s each)
+flip none -> rtsp://127.0.0.1:8554/camtest: Server returned 400 Bad Request   0 errors
+flip h -> rtsp://127.0.0.1:8554/camtest: Server returned 400 Bad Request   0 errors
+flip v -> rtsp://127.0.0.1:8554/camtest: Server returned 400 Bad Request   0 errors
+flip hv -> rtsp://127.0.0.1:8554/camtest: Server returned 400 Bad Request   0 errors
+remote restart scheduled
+[100%] done
+
+== exit code 0, 68.2 s ==
