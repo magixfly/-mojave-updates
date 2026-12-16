@@ -1,0 +1,75 @@
+== 192_wifi_diag on mojave-fpv, 2026-12-16 14:22:12, FPV V1.9.50 ==
+eth0             UP             192.168.178.200/24 fe80::da3a:ddff:fe1e:e6ba/64 
+wlan0            DOWN           
+tailscale0       UNKNOWN        100.74.156.91/32 fd7a:115c:a1e0::7631:9c5c/128 fe80::7a03:cb01:c018:f9e2/64 
+default via 192.168.178.1 dev eth0 proto dhcp src 192.168.178.200 metric 100 
+--- radio / devices ---
+WIFI-HW  WIFI     WWAN-HW  WWAN    
+enabled  enabled  missing  enabled 
+0: phy0: Wireless LAN		Soft blocked: no		Hard blocked: no
+eth0:ethernet:connected:netplan-eth0
+tailscale0:tun:connected (externally):tailscale0
+lo:loopback:connected (externally):lo
+wlan0:wifi:disconnected:
+p2p-dev-wlan0:wifi-p2p:disconnected:
+--- connections ---
+netplan-eth0:802-3-ethernet:yes:0:/run/NetworkManager/system-connections/netplan-eth0.nmconnection
+tailscale0:tun:no:0:/run/NetworkManager/system-connections/tailscale0.nmconnection
+lo:loopback:no:0:/run/NetworkManager/system-connections/lo.nmconnection
+fpv-lte:802-3-ethernet:yes:50:/etc/NetworkManager/system-connections/fpv-lte.nmconnection
+netplan-wlan0-Optimus Prime:802-11-wireless:yes:0:/run/NetworkManager/system-connections/netplan-wlan0-Optimus%20Prime.nmconnection
+XVII:802-11-wireless:yes:10:/etc/NetworkManager/system-connections/XVII.nmconnection
+[netplan-wlan0-Optimus] 
+[Prime] 
+[XVII] |0|yes|XVII
+--- what NetworkManager and wpa said since this start ---
+mojave-fpv NetworkManager[683]: <info>  [1797425709.5481] device (wlan0): state change: config -> need-auth (reason 'none', managed-type: 'full')
+mojave-fpv NetworkManager[683]: <info>  [1797425709.5486] sup-iface[0bb4e50435764541,0,wlan0]: wps: type pbc start...
+mojave-fpv NetworkManager[683]: <warn>  [1797425709.5490] device (wlan0): Activation: (wifi) asking for new secrets
+mojave-fpv NetworkManager[683]: <info>  [1797425709.5515] device (wlan0): state change: need-auth -> prepare (reason 'none', managed-type: 'full')
+mojave-fpv NetworkManager[683]: <info>  [1797425709.5521] device (wlan0): state change: prepare -> config (reason 'none', managed-type: 'full')
+mojave-fpv NetworkManager[683]: <info>  [1797425709.5528] device (wlan0): Activation: (wifi) connection 'netplan-wlan0-Optimus Prime' has security, and secrets exist.  No new
+mojave-fpv NetworkManager[683]: <info>  [1797425709.9751] device (wlan0): supplicant interface state: scanning -> associating
+mojave-fpv NetworkManager[683]: <info>  [1797425709.9753] device (p2p-dev-wlan0): supplicant management interface state: scanning -> associating
+mojave-fpv NetworkManager[683]: <info>  [1797425719.9817] device (wlan0): supplicant interface state: associating -> disconnected
+mojave-fpv NetworkManager[683]: <info>  [1797425719.9818] device (p2p-dev-wlan0): supplicant management interface state: associating -> disconnected
+mojave-fpv NetworkManager[683]: <info>  [1797425720.1026] device (wlan0): supplicant interface state: disconnected -> scanning
+mojave-fpv NetworkManager[683]: <info>  [1797425720.1027] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> scanning
+mojave-fpv NetworkManager[683]: <info>  [1797425732.2679] device (wlan0): supplicant interface state: scanning -> associating
+mojave-fpv NetworkManager[683]: <info>  [1797425732.2680] device (p2p-dev-wlan0): supplicant management interface state: scanning -> associating
+mojave-fpv NetworkManager[683]: <info>  [1797425732.6711] device (wlan0): supplicant interface state: associating -> disconnected
+mojave-fpv NetworkManager[683]: <info>  [1797425732.6713] device (p2p-dev-wlan0): supplicant management interface state: associating -> disconnected
+mojave-fpv NetworkManager[683]: <warn>  [1797425734.5477] device (wlan0): Activation: (wifi) association took too long
+mojave-fpv NetworkManager[683]: <info>  [1797425734.5479] device (wlan0): state change: config -> failed (reason 'no-secrets', managed-type: 'full')
+mojave-fpv NetworkManager[683]: <warn>  [1797425734.5503] device (wlan0): Activation: failed for connection 'netplan-wlan0-Optimus Prime'
+mojave-fpv NetworkManager[683]: <info>  [1797425734.5512] device (wlan0): state change: failed -> disconnected (reason 'none', managed-type: 'full')
+mojave-fpv NetworkManager[683]: <info>  [1797425744.6721] device (wlan0): supplicant interface state: disconnected -> inactive
+mojave-fpv NetworkManager[683]: <info>  [1797425744.6723] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+mojave-fpv wpa_supplicant[684]: wlan0: PMKSA-CACHE-ADDED f0:a7:31:a9:a0:a7 0
+mojave-fpv wpa_supplicant[684]: wlan0: CTRL-EVENT-ASSOC-REJECT bssid=00:00:00:00:00:00 status_code=16
+mojave-fpv wpa_supplicant[684]: wlan0: PMKSA-CACHE-REMOVED f0:a7:31:a9:a0:a7 0
+mojave-fpv wpa_supplicant[684]: BSSID f0:a7:31:a9:a0:a7 ignore list count incremented to 3, ignoring for 60 seconds
+mojave-fpv wpa_supplicant[684]: wlan0: CTRL-EVENT-SSID-TEMP-DISABLED id=0 ssid="Optimus Prime" auth_failures=2 duration=20 reason=CONN_FAILED
+[main] NetworkingEnabled=true WirelessEnabled=true WWANEnabled=true 
+/etc/netplan/:
+drwxr-xr-x   2 root root  4096 Dec 16 13:54 .
+drwxr-xr-x 132 root root 12288 Dec 16 14:21 ..
+-rw-------   1 root root   538 Dec 16 13:54 90-NM-34693398-862b-3ee3-b723-c87570d14d6e.yaml
+-rw-------   1 root root   275 Dec 16 13:54 90-NM-75a1216a-9d1a-30cd-8aca-ace5526ec021.yaml
+
+/etc/NetworkManager/system-connections/:
+drwxr-xr-x 2 root root 4096 Dec 16 13:54 .
+drwxr-xr-x 8 root root 4096 Nov 30 05:07 ..
+-rw------- 1 root root  267 Nov 30 20:35 fpv-lte.nmconnection
+-rw------- 1 root root  275 Nov 30 20:32 XVII.nmconnection
+
+/run/NetworkManager/system-connections/:
+drwxr-xr-x 2 root root 120 Dec 16 13:54 .
+drwxr-xr-x 5 root root 140 Dec 16 14:21 ..
+-rw------- 1 root root 314 Dec 16 13:54 lo.nmconnection
+-rw------- 1 root root 174 Dec 16 13:54 netplan-eth0.nmconnection
+-rw------- 1 root root 242 Dec 16 13:54 netplan-wlan0-Optimus%20Prime.nmconnection
+-rw------- 1 root root 361 Dec 16 13:54 tailscale0.nmconnection
+[100%] done
+
+== exit code 0, 0.9 s ==
