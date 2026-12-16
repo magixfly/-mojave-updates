@@ -1,0 +1,17 @@
+== 203_v1953 on mojave-fpv, 2026-12-16 20:44:42, FPV V1.9.52 ==
+VERSION = "V1.9.53"
+left-over before: 1 usbcam, 1 gst
+cam2 for 20 s: frame=  567, camera drops 0, temp 68.6'C, CPU load 0.66
+      1 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw,
+      1 [usbcam] cam2: removing a left-over camera program (14841)
+left-over after the first start: 3 usbcam (2 = one running + its watcher is fine), 1 gst
+--- A) big picture 1920x1080 (software) 200 s ---
+cam2 for 200 s: frame= 5843, camera drops 0, temp 74.5'C, CPU load 2.38
+      1 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw,
+--- B) small picture 640x480 (video chip) 200 s ---
+cam2s for 200 s: frame=  767, camera drops 1, temp 69.6'C, CPU load 1.90
+      1 [usbcam] cam2s: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 640x480@30 500k, mode hw, f
+throttled=0x80000
+active active [100%] done
+
+== exit code 0, 280.8 s ==
