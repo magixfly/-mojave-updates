@@ -1,0 +1,27 @@
+== 179_fliptest on mojave-fpv, 2026-12-16 12:46:06, FPV V1.9.50 ==
+== hflip/vflip 0 0 : cam2 auto none
+   big   (1080p): h264,1920,1080,30/1
+   CPU of the converter: ? %
+   small (480p) : rtsp://127.0.0.1:8554/cam2s: Server returned 400 Bad Request
+== hflip/vflip 1 0 : cam2 auto h
+   big   (1080p): h264,1920,1080,30/1
+   CPU of the converter: ? %
+   small (480p) : rtsp://127.0.0.1:8554/cam2s: Server returned 400 Bad Request
+      1 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw, flip h
+      1 [usbcam] cam2s: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is still in use
+== hflip/vflip 0 1 : cam2 auto v
+   big   (1080p): h264,1920,1080,30/1
+   CPU of the converter: ? %
+   small (480p) : h264,640,480,30/1
+      1 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw, flip v
+      1 [usbcam] cam2s: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 640x480@30 500k, mode hw, flip v
+== hflip/vflip 1 1 : cam2 auto hv
+   big   (1080p): h264,1920,1080,30/1
+   CPU of the converter: ? %
+   small (480p) : rtsp://127.0.0.1:8554/cam2s: Server returned 400 Bad Request
+      1 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1920x1080@30 3500k, mode sw, flip hv
+      1 [usbcam] cam2s: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is still in use
+restored: cam2 auto none; main camera: h264,1920,1080,30/1
+active active [100%] done
+
+== exit code 0, 203.1 s ==
