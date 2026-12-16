@@ -1,0 +1,13 @@
+== 189_no_pipewire on mojave-fpv, 2026-12-16 13:44:49, FPV V1.9.50 ==
+before: 4  desktop sound/camera helpers running
+Created symlink '/etc/systemd/user/rpi-connect-wayvnc.service' → '/dev/null'.
+Created symlink '/etc/systemd/user/rpi-connect-wayvnc-watcher.path' → '/dev/null'.
+after:  0  running
+user1    /usr/bin/rpi-connectd -socket /run/user/1000/rpi-connect-wayvnc.sock
+root     bash /var/lib/fpv-remote/189_no_pipewire.sh
+wayvnc restart lines in the last 8 s: 7
+active active active 
+sound of the car (USB microphone) still found: 0
+[100%] done
+
+== exit code 0, 4.6 s ==
