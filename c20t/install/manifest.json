@@ -1,8 +1,16 @@
 {
-  "name": "C-20T Head Tracking",
-  "version": "4.0.41",
-  "new_install_prompt_erase": true,
-  "builds": [
-    { "chipFamily": "ESP32-S3", "parts": [ { "path": "C20T_HeadTracking_V4_full.bin", "offset": 0 } ] }
-  ]
+ "name": "C-20T Head Tracking",
+ "version": "4.0.42",
+ "new_install_prompt_erase": true,
+ "builds": [
+  {
+   "chipFamily": "ESP32-S3",
+   "parts": [
+    {
+     "path": "C20T_HeadTracking_V4_full.bin",
+     "offset": 0
+    }
+   ]
+  }
+ ]
 }

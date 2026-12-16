@@ -1,9 +1,13 @@
 {
- "fw":"4.0.41",
- "file":"firmware/C20T_HeadTracking_V4.0.41.bin",
- "size":1470640,
- "md5":"72166eeaea88bdd58aa9c8405d647989",
+ "fw":"4.0.42",
+ "file":"firmware/C20T_HeadTracking_V4.0.42.bin",
+ "size":1470704,
+ "md5":"49a112a2558284f17b1a5ec718e02ccb",
  "notes":[
+  {
+   "v":"4.0.42",
+   "t":"• Web page: more space at the bottom, so the last lines are no longer hidden behind the Save bar"
+  },
   {
    "v":"4.0.41",
    "t":"• Wiring: both pictures are shown (C-20T gimbal and servos), loaded from GitHub\n• New (System): own hotspot off while connected to the home Wi-Fi / phone hotspot; Wi-Fi transmit power adjustable; reception from the router is shown\n• iNav OSD: the sensitivity is always shown · new button “Save the current values”"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.22",
    "t":"• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign\n• Gesture 'look far down' removed"
-  },
-  {
-   "v":"4.0.21",
-   "t":"• Live display: measured pitch had the wrong sign\n• Gesture 'look far down' removed\n• Head gestures use the real head angle (set Angle to 20)"
   }
  ]
 }
