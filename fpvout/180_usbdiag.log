@@ -1,0 +1,88 @@
+== 180_usbdiag on mojave-fpv, 2026-12-16 12:53:38, FPV V1.9.50 ==
+ 12:53:38 up 16 min,  1 user,  load average: 0.98, 2.02, 1.38
+throttled=0x0
+--- USB / camera messages of the kernel ---
+[Wed Dec 16 12:50:19 2026] uvcvideo 1-1.1:1.1: Failed to resubmit video URB (-19).
+[Wed Dec 16 12:50:19 2026] usb 1-1.1: new high-speed USB device number 6 using xhci_hcd
+[Wed Dec 16 12:50:20 2026] usb 1-1.1: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[Wed Dec 16 12:50:20 2026] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[Wed Dec 16 12:50:20 2026] usb 1-1.1: Product: Hy RGB Came
+[Wed Dec 16 12:50:20 2026] usb 1-1.1: Manufacturer: SBJS-240520-H
+[Wed Dec 16 12:50:20 2026] usb 1-1.1: SerialNumber: 01.00.00
+[Wed Dec 16 12:50:20 2026] uvcvideo 1-1.1:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+[Wed Dec 16 12:51:51 2026] usb 1-1.1: USB disconnect, device number 6
+[Wed Dec 16 12:51:51 2026] uvcvideo 1-1.1:1.1: Failed to resubmit video URB (-19).
+[Wed Dec 16 12:51:51 2026] usb 1-1.1: new high-speed USB device number 7 using xhci_hcd
+[Wed Dec 16 12:51:52 2026] usb 1-1.1: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[Wed Dec 16 12:51:52 2026] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[Wed Dec 16 12:51:52 2026] usb 1-1.1: Product: Hy RGB Came
+[Wed Dec 16 12:51:52 2026] usb 1-1.1: Manufacturer: SBJS-240520-H
+[Wed Dec 16 12:51:52 2026] usb 1-1.1: SerialNumber: 01.00.00
+[Wed Dec 16 12:51:52 2026] uvcvideo 1-1.1:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+[Wed Dec 16 12:52:42 2026] usb 1-1.1: USB disconnect, device number 7
+[Wed Dec 16 12:52:45 2026] usb 1-1.1: new high-speed USB device number 8 using xhci_hcd
+[Wed Dec 16 12:52:45 2026] usb 1-1.1: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[Wed Dec 16 12:52:45 2026] usb 1-1.1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[Wed Dec 16 12:52:45 2026] usb 1-1.1: Product: Hy RGB Came
+[Wed Dec 16 12:52:45 2026] usb 1-1.1: Manufacturer: SBJS-240520-H
+[Wed Dec 16 12:52:45 2026] usb 1-1.1: SerialNumber: 01.00.00
+[Wed Dec 16 12:52:45 2026] uvcvideo 1-1.1:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+--- usbcam log (last 40) ---
+Dec 16 12:51:23 mojave-fpv mediamtx[5086]: 2026/12/16 12:51:23 INF [WebRTC] [session 3f0913f6] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:51:42 mojave-fpv mediamtx[5086]: 2026/12/16 12:51:42 WAR parameter 'rpiCameraHardwareH264Profile' is deprecated and has been replaced with 'rpiCameraH264Profile'
+Dec 16 12:51:42 mojave-fpv mediamtx[5086]: 2026/12/16 12:51:42 INF [path cam2] runOnDemand command stopped: path destroyed
+Dec 16 12:51:42 mojave-fpv mediamtx[5287]: ERROR: from element /GstPipeline:pipeline0/GstRTSPClientSink:rtspclientsink0: Could not read from resource.
+Dec 16 12:51:42 mojave-fpv mediamtx[5287]: ERROR: from element /GstPipeline:pipeline0/GstRTSPClientSink:rtspclientsink0: Could not write to resource.
+Dec 16 12:51:42 mojave-fpv mediamtx[5287]: ERROR: from element /GstPipeline:pipeline0/GstRTSPClientSink:rtspclientsink0: Could not write to resource.
+Dec 16 12:51:42 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:42 WAR parameter 'rpiCameraHardwareH264Profile' is deprecated and has been replaced with 'rpiCameraH264Profile'
+Dec 16 12:51:44 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:44 INF [path cam2] runOnDemand command started
+Dec 16 12:51:44 mojave-fpv mediamtx[5615]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode hw, flip v
+Dec 16 12:51:45 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:45 INF [path cam2] stream is available and online, 1 track (H264)
+Dec 16 12:51:45 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:45 INF [RTSP] [session 892cafbc] is publishing to path 'cam2'
+Dec 16 12:51:45 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:45 INF [WebRTC] [session 8c0f34df] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:51:51 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:51 INF [WebRTC] [session 4e9bfbb6] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:51:51 mojave-fpv mediamtx[5627]: ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Could not read from resource.
+Dec 16 12:51:51 mojave-fpv mediamtx[5627]: ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Failed to allocate a buffer
+Dec 16 12:51:51 mojave-fpv mediamtx[5627]: ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Internal data stream error.
+Dec 16 12:51:51 mojave-fpv mediamtx[5615]: [usbcam] cam2: camera was unplugged
+Dec 16 12:51:51 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:51 INF [path cam2] runOnDemand command exited: command exited with code 1
+Dec 16 12:51:57 mojave-fpv mediamtx[5685]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode hw, flip v
+Dec 16 12:51:58 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:58 INF [path cam2] stream is available and online, 1 track (H264)
+Dec 16 12:51:58 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:58 INF [RTSP] [session d770b248] is publishing to path 'cam2'
+Dec 16 12:51:58 mojave-fpv mediamtx[5575]: 2026/12/16 12:51:58 INF [WebRTC] [session e4dfb96b] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:05 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:05 INF [WebRTC] [session 0116c36c] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:12 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:12 INF [WebRTC] [session 6729861f] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:14 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:14 INF [WebRTC] [session 7cb52394] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:27 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:27 INF [WebRTC] [session cf344818] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:31 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:31 INF [WebRTC] [session 80595429] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:32 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:32 INF [WebRTC] [session 554955d2] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:36 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:36 INF [WebRTC] [session 8cd99e25] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:42 mojave-fpv mediamtx[5695]: ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Could not read from resource.
+Dec 16 12:52:42 mojave-fpv mediamtx[5695]: ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Failed to allocate a buffer
+Dec 16 12:52:42 mojave-fpv mediamtx[5695]: ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Internal data stream error.
+Dec 16 12:52:42 mojave-fpv mediamtx[5695]: ERROR: from element /GstPipeline:pipeline0/GstRTSPClientSink:rtspclientsink0: Could not write to resource.
+Dec 16 12:52:42 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:42 INF [path cam2] runOnDemand command exited: command exited with code 0
+Dec 16 12:52:48 mojave-fpv mediamtx[5862]: [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode hw, flip v
+Dec 16 12:52:48 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:48 INF [path cam2] stream is available and online, 1 track (H264)
+Dec 16 12:52:48 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:48 INF [RTSP] [session 963a831a] is publishing to path 'cam2'
+Dec 16 12:52:52 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:52 INF [WebRTC] [session d92586e6] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:54 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:54 INF [WebRTC] [session 6bea726c] is reading from path 'cam2', 1 track (H264)
+Dec 16 12:52:56 mojave-fpv mediamtx[5575]: 2026/12/16 12:52:56 INF [WebRTC] [session f9e0e470] is reading from path 'cam2', 1 track (H264)
+--- now ---
+usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0
+usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index1
+   5862      50  0.0 /bin/bash /opt/fpv/usbcam.sh /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280 720 30 3500 cam2 auto v
+   5870      50  0.0 /bin/bash /opt/fpv/usbcam.sh /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280 720 30 3500 cam2 auto v
+   5872      50  3.4 gst-launch-1.0 -q v4l2src device=/dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 do-timestamp=true ! image/jpeg,width=1280,height=
+cam2_enable = 1;cam2_device        = auto      # auto = ;cam2_width = 1280;cam2_height = 720;cam2_fps           = 30;cam2_bitrate_kbps = 3500;cam2_pipeline = auto;cam2_pip_width        = 640;cam2_pip_height       = 480;cam2_pip_fps          = 30;cam2_pip_bitrate_kbps = 500;cam2_vflip = 1;
+46
+KillMode=control-group
+ActiveEnterTimestamp=Wed 2026-12-16 12:51:42 CET
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+    |__ Port 001: Dev 002, If 0, Class=Hub, Driver=hub/4p, 480M
+        |__ Port 001: Dev 008, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 001: Dev 008, If 1, Class=Video, Driver=uvcvideo, 480M
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 5000M
+[100%] done
+
+== exit code 0, 0.2 s ==
