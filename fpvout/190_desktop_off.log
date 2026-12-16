@@ -1,0 +1,27 @@
+== 190_desktop_off on mojave-fpv, 2026-12-16 13:52:02, FPV V1.9.50 ==
+--- before ---
+Mem:             730         343         101          23         362         386
+multi-user.target
+running services: 19
+1 1000 user1 -     1201 manager -    no  -
+2 1000 user1 seat0 1208 user    tty1 yes -
+linger: Linger=yes
+avahi-daemon.service cron.service dbus.service fpv-bridge.service fpv-mediamtx.service fpv-remote.service fpv-stickpage.service getty@tty1.service NetworkManager.service nfs-blkmap.service rpcbind.service ssh.service systemd-journald.service systemd-logind.service systemd-timesyncd.service systemd-udevd.service tailscaled.service user@1000.service wpa_supplicant.service 
+[30%] switching off what only a desktop needs
+lightdm.service cups.service cups.socket cups.path cups-browsed.service colord.service udisks2.service packagekit.service accounts-daemon.service glamor-test.service rp1-test.service rpcbind.service rpcbind.socket nfs-blkmap.service wayvnc.service wayvnc-control.service 
+[55%] no automatic login on the screen of the Pi (that login started the desktop helpers)
+--- after ---
+Mem:             730         343          85          23         378         386
+multi-user.target
+running services: 16
+avahi-daemon.service cron.service dbus.service fpv-bridge.service fpv-mediamtx.service fpv-remote.service fpv-stickpage.service getty@tty1.service NetworkManager.service ssh.service systemd-journald.service systemd-logind.service systemd-timesyncd.service systemd-udevd.service tailscaled.service wpa_supplicant.service 
+(processes of user1: 0)
+--- FPV still fine? ---
+active active active active active active active active 
+enabled enabled enabled enabled enabled enabled enabled 
+cockpit -> 200
+100.74.156.91
+restart of the Pi in 40 s to prove that it starts cleanly like this
+[100%] done
+
+== exit code 0, 76.0 s ==
