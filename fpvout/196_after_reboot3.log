@@ -1,0 +1,28 @@
+== 196_after_reboot3 on mojave-fpv, 2026-12-16 14:31:20, FPV V1.9.50 ==
+2026-12-16 14:25:18
+Mem:             730         374         274          12         146         356
+--- Wi-Fi after this start ---
+eth0             UP             192.168.178.200/24 
+wlan0            UP             192.168.178.169/24 
+Dec 16 14:27:08 Finished fpv-wifi-retry.service - Mojave FPV - connect the Wi-Fi again if it gave up.
+Dec 16 14:28:13 Starting fpv-wifi-retry.service - Mojave FPV - connect the Wi-Fi again if it gave up...
+Dec 16 14:28:13 fpv-wifi-retry.service: Deactivated successfully.
+Dec 16 14:28:13 Finished fpv-wifi-retry.service - Mojave FPV - connect the Wi-Fi again if it gave up.
+Dec 16 14:29:18 Starting fpv-wifi-retry.service - Mojave FPV - connect the Wi-Fi again if it gave up...
+Dec 16 14:29:18 fpv-wifi-retry.service: Deactivated successfully.
+Dec 16 14:29:18 Finished fpv-wifi-retry.service - Mojave FPV - connect the Wi-Fi again if it gave up.
+Dec 16 14:30:23 Starting fpv-wifi-retry.service - Mojave FPV - connect the Wi-Fi again if it gave up...
+Dec 16 14:30:23 fpv-wifi-retry.service: Deactivated successfully.
+Dec 16 14:30:23 Finished fpv-wifi-retry.service - Mojave FPV - connect the Wi-Fi again if it gave up.
+refusals by the router since start: 0
+--- system ---
+running services: 16; processes of user1: 0; desktop helpers: 0
+active active active active active active active active active 
+cockpit -> 200
+main camera: h264,1920,1080
+USB camera at 1-1.4, drops since this start: 0 - reading its picture for 150 s
+drops while the picture was read (150 s): 0
+camera program starts in that time (1 is right): 0
+[100%] done
+
+== exit code 0, 145.8 s ==
