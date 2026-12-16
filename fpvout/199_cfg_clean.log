@@ -1,0 +1,11 @@
+== 199_cfg_clean on mojave-fpv, 2026-12-16 14:45:34, FPV V1.9.51 ==
+before: cam2_brightness_pct = 25;cam2_contrast_pct = 60;cam2_saturation_pct = 40;cam2_sharpness_pct = 100;cam2_gamma_pct = 50;cam2_backlight = 1;
+after:  0 such lines left (0 = camera defaults)
+video_width        = 1920;video_height       = 1080;video_fps          = 30        # Pi ;cam2_enable = 1;cam2_device        = auto      # aut;cam2_width = 1920;cam2_height = 1080;cam2_fps           = 30;cam2_bitrate_kbps = 3500;cam2_pipeline = auto;cam2_pip_width        = 640;cam2_pip_height       = 480;cam2_pip_fps          = 30;cam2_pip_bitrate_kbps = 500;video_ev_x10 = -2;cam2_vflip = 0;
+cam2 auto none -1:-1:-1:-1:-1:0
+1920,1080
+brightness: 0 contrast: 38 saturation: 64 sharpness: 2 gamma: 100 backlight_compensation: 0 
+camera drops since start: 0  (start 2026-12-16 14:39:47)
+[100%] done
+
+== exit code 0, 9.1 s ==
