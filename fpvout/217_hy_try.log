@@ -1,0 +1,9 @@
+== 217_hy_try on mojave-fpv, 2026-12-17 23:53:40, FPV V1.9.61 ==
+A camera only    : exit 0 after 1.11 s  
+B chip decode    : exit 124 after 9.01 s  
+C chip dec+coder : exit 124 after 9.01 s  
+D chip dec, 60buf: exit 124 after 9.01 s  
+active
+[100%] done
+
+== exit code 0, 35.5 s ==
