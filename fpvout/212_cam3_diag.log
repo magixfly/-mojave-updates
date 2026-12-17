@@ -1,0 +1,42 @@
+== 212_cam3_diag on mojave-fpv, 2026-12-17 23:39:35, FPV V1.9.58 ==
+--- cam3 alone 15 s
+cam3: 
+      1 2026/12/17 23:40:06 INF [WebRTC] [session 56abeda3] is reading from path 'cam3', 1 track (H264)
+      1 2026/12/17 23:40:04 INF [WebRTC] [session b6c939b8] is reading from path 'cam3', 1 track (H264)
+      1 2026/12/17 23:40:02 INF [WebRTC] [session d77125a3] is reading from path 'cam3', 1 track (H264)
+      1 2026/12/17 23:39:59 INF [WebRTC] [session 3931ee3b] is reading from path 'cam3', 1 track (H264)
+      1 2026/12/17 23:39:53 INF [WebRTC] [session 390b9b8d] is reading from path 'cam3', 1 track (H264)
+      1 2026/12/17 23:39:48 INF [WebRTC] [session 58b598cb] is reading from path 'cam3', 1 track (H264)
+      1 2026/12/17 23:39:48 INF [RTSP] [session abecb2ad] is reading from path 'cam3', with TCP, 1 track (H264)
+--- cam3 small alone 15 s
+cam3s: 
+      1 [usbcam] cam3s: /dev/v4l/by-id/usb-Microsoft_Microsoft®_LifeCam_HD-3000-video-index0 is still in use
+      1 2026/12/17 23:41:00 INF [RTSP] [conn 127.0.0.1:39292] closed: source of path 'cam3s' has timed out
+      1 2026/12/17 23:41:00 INF [path cam3s] runOnDemand command stopped: timed out
+      1 2026/12/17 23:40:59 INF [path cam3s] runOnDemand command exited: command exited with code 1
+      1 2026/12/17 23:40:40 INF [path cam3s] runOnDemand command started
+--- cam2 + cam3 20 s
+cam2: frame=  580  cam3: 
+      1 2026/12/17 23:41:13 INF [RTSP] [session fbd849c0] is reading from path 'cam3', with TCP, 1 track (H264)
+--- direct read of the LifeCam, 1280x720 MJPG, 5 s
+		VIDIOC_REQBUFS returned -1 (Device or resource busy)
+VIDIOC_S_FMT: failed: Device or resource busy
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+    |__ Port 001: Dev 002, If 0, Class=Hub, Driver=hub/4p, 480M
+        |__ Port 003: Dev 022, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 003: Dev 022, If 1, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 003: Dev 022, If 2, Class=Audio, Driver=snd-usb-audio, 480M
+        |__ Port 003: Dev 022, If 3, Class=Audio, Driver=snd-usb-audio, 480M
+        |__ Port 004: Dev 023, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 004: Dev 023, If 1, Class=Video, Driver=uvcvideo, 480M
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 5000M
+[ 4323.178703] usb 1-1.4: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[ 4323.178726] usb 1-1.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[ 4323.178731] usb 1-1.4: Product: Hy RGB Came
+[ 4323.178736] usb 1-1.4: Manufacturer: SBJS-240520-H
+[ 4323.178740] usb 1-1.4: SerialNumber: 01.00.00
+[ 4323.190820] uvcvideo 1-1.4:1.0: Found UVC 1.00 device Hy RGB Came (1bcf:2ced)
+temp temp=54.5'C
+[100%] done
+
+== exit code 0, 153.9 s ==
