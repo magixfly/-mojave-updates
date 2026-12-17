@@ -1,0 +1,23 @@
+== 211_v1958 on mojave-fpv, 2026-12-17 23:36:35, FPV V1.9.57 ==
+VERSION = "V1.9.58"
+places: ['SBJS-240520-H_Hy_RGB_Cam', 'Microsoft_Microsoft®_Lif']
+/run/fpv-usbcam-cam2.ffmpeg (slow-way notes before)
+[fpv-setup] sound from plughw:CARD=HD3000,DEV=0 on path 'mic', gain 1, 96 kbit/s, noise filter on
+[fpv-setup] USB camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 on path 'cam2' with 1280x720
+[fpv-setup] small version on path 'cam2s' with 640x480, 500 kbit/s
+[fpv-setup] USB camera /dev/v4l/by-id/usb-Microsoft_Microsoft®_LifeCam_HD-3000-video-index0 on path 'cam3' with 1280x720
+[fpv-setup] small version on path 'cam3s' with 640x480, 500 kbit/s
+--- all three cameras at the same time, 40 s ---
+cam: frame= 1253 1280,720
+cam2: frame= 1178 1280,720
+cam3: frame=    0 
+drops in the test: 0  temp temp=56.9'C  throttled=0xe0000  load 3.78
+S  36.4   3.3   0:31.77 gst-lau+
+S  27.3   4.9   9:52.78 tailsca+
+S  18.2   9.4   0:28.48 mediamtx
+S  18.2   3.9   0:17.63 gst-lau+
+      1 [usbcam] cam3: /dev/v4l/by-id/usb-Microsoft_Microsoft®_LifeCam_HD-3000-video-index0 1280x720@30 3500k, mode hw, flip none
+{"paths": ["cam", "mic", "cam2", "cam2s", "cam3", "cam3s"]}
+active active [100%] done
+
+== exit code 0, 92.6 s ==
