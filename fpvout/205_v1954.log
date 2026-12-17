@@ -1,0 +1,19 @@
+== 205_v1954 on mojave-fpv, 2026-12-17 22:59:16, FPV V1.9.53 ==
+VERSION = "V1.9.54"
+before: cam2_brightness_pct = 0
+after:  cam2_brightness_pct = -1
+cam2 auto none -1:-1:-1:-1:-1:0
+cam brightness: YAVG=69.3234
+cam2 brightness: YAVG=111.919
+brightness: 0
+1
+temp temp=83.2'C  throttled=0xe0008  load 2.52 2.81 2.07
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   9986 root      20   0  951964  40696  21448 S 109.1   5.4   0:14.45 gst-lau+
+   9865 root      20   0 1382660  69832  39204 S  27.3   9.3   0:04.12 mediamtx
+     61 root       0 -20       0      0      0 I  18.2   0.0   0:56.67 kworker+
+   1147 root      20   0 1288364  36956  17988 S  18.2   4.9   4:07.10 tailsca+
+   9885 root      20   0  323980  11196   9396 S  18.2   1.5   0:02.08 mtxrpic+
+active active [100%] done
+
+== exit code 0, 18.9 s ==
