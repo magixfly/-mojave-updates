@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.116",
+  "t": [
+   "System page: card GPS test (Radio off 10 min) removed"
+  ]
+ },
+ {
   "v": "V2.115",
   "t": [
    "Configurator bridge: the address is shown as IP:port only (without tcp://)"

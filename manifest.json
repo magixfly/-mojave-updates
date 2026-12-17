@@ -1,8 +1,8 @@
 {
- "fw": "V2.115",
- "fwDatei": "firmware/Core_V2.115.bin",
- "fwGroesse": 2075968,
- "fwMd5": "7b3f11033312c848c70fc7c2ccaf032e",
+ "fw": "V2.116",
+ "fwDatei": "firmware/Core_V2.116.bin",
+ "fwGroesse": 2075744,
+ "fwMd5": "49deb63ebab19af95d3366411e4facd3",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.116",
+   "t": [
+    "System page: card GPS test (Radio off 10 min) removed"
+   ]
+  },
+  {
    "v": "V2.115",
    "t": [
     "Configurator bridge: the address is shown as IP:port only (without tcp://)"
@@ -170,12 +176,6 @@
    "t": [
     "The web page no longer searches for updates by itself when it is opened – only the button Check for updates",
     "GPS settings card only talks to the Core for a few seconds after opening or saving"
-   ]
-  },
-  {
-   "v": "V2.101",
-   "t": [
-    "GPS settings (INAV): values are read up to 3 times and written twice – single answers from the FC got lost"
    ]
   }
  ]
