@@ -1,0 +1,16 @@
+== 218_v1962 on mojave-fpv, 2026-12-17 23:55:19, FPV V1.9.61 ==
+VERSION = "V1.9.62"
+--- all three cameras at the same time, 40 s ---
+cam: frame= 1535
+cam2: frame=    0
+cam3: frame= 1199
+cam3 picture brightness (0 = black): YAVG=115.15
+drops in the test: 0  temp temp=79.8'C  throttled=0xe0000  load 5.27
+S  45.5   4.7   0:32.42 gst-lau+
+S  27.3   5.3  14:51.71 tailsca+
+S  27.3   9.7   0:23.79 mediamtx
+S  27.3   3.8   0:14.75 gst-lau+
+cam3 small alone: 
+active active [100%] done
+
+== exit code 0, 108.4 s ==
