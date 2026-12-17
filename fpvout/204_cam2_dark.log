@@ -1,0 +1,33 @@
+== 204_cam2_dark on mojave-fpv, 2026-12-17 22:58:03, FPV V1.9.53 ==
+== config
+video_width        = 1280;video_height       = 720;video_fps          = 60        # Pi 4 ha;cam2_enable = 1;cam2_device        = auto      # auto = ;cam2_width = 1920;cam2_height = 1080;cam2_fps           = 30;cam2_bitrate_kbps = 3500;cam2_pipeline = auto;cam2_pip_width        = 640;cam2_pip_height       = 480;cam2_pip_fps          = 30;cam2_pip_bitrate_kbps = 500;video_tuning = imx462;video_ev_x10 = -2;video_metering = centre;video_contrast_pct = 100;video_denoise = cdn_hq;video_saturation_pct = 80;video_sharpness_pct = 60;video_wide = 0;cam2_vflip = 0;cam2_brightness_pct = 0;cam2_backlight = 0;
+config changed: 2026-12-17 22:55:48
+== camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0
+
+User Controls
+
+                     brightness 0x00980900 (int)    : min=-64 max=64 step=1 default=0 value=-64 flags=has-min-max
+                       contrast 0x00980901 (int)    : min=0 max=95 step=1 default=38 value=38 flags=has-min-max
+                     saturation 0x00980902 (int)    : min=0 max=100 step=1 default=64 value=64 flags=has-min-max
+                            hue 0x00980903 (int)    : min=-2000 max=2000 step=1 default=0 value=0 flags=has-min-max
+        white_balance_automatic 0x0098090c (bool)   : default=1 value=1
+                          gamma 0x00980910 (int)    : min=100 max=300 step=1 default=100 value=100 flags=has-min-max
+           power_line_frequency 0x00980918 (menu)   : min=0 max=2 default=1 value=1 (50 Hz)
+      white_balance_temperature 0x0098091a (int)    : min=2800 max=6500 step=1 default=4600 value=4600 flags=inactive, has-min-max
+                      sharpness 0x0098091b (int)    : min=1 max=7 step=1 default=2 value=2 flags=has-min-max
+         backlight_compensation 0x0098091c (int)    : min=0 max=1 step=1 default=0 value=0 flags=has-min-max
+
+Camera Controls
+
+                  auto_exposure 0x009a0901 (menu)   : min=0 max=3 default=3 value=3 (Aperture Priority Mode)
+         exposure_time_absolute 0x009a0902 (int)    : min=3 max=2047 step=1 default=166 value=166 flags=inactive, has-min-max
+== running
+cam2 auto none 0:-1:-1:-1:-1:0
+8704 gst-launch-1.0 -q v4l2src device=/dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 do-timestamp=true ! image/jpeg,width=1920,height=1080,framerate=30/1 ! jpegdec ! videoconvert ! video/x-raw,format=I420 ! v4l2h264enc extra-controls=contro
+== brightness of the pictures (0-255)
+cam: YAVG=69.2003 YAVG=69.1904 YAVG=69.2014 YAVG=69.1844 YAVG=69.1757 
+cam2: YAVG=50.6838 YAVG=50.6876 YAVG=50.6505 YAVG=50.6926 YAVG=50.7449 
+drops since start: 1  temp temp=85.2'C  throttled=0xe0008
+[100%] done
+
+== exit code 0, 9.0 s ==
