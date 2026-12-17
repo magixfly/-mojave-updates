@@ -1,8 +1,8 @@
 {
- "fw": "V2.114",
- "fwDatei": "firmware/Core_V2.114.bin",
- "fwGroesse": 2075904,
- "fwMd5": "6abd0da03a31fbb8f90d3a73dd084170",
+ "fw": "V2.115",
+ "fwDatei": "firmware/Core_V2.115.bin",
+ "fwGroesse": 2075968,
+ "fwMd5": "7b3f11033312c848c70fc7c2ccaf032e",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.115",
+   "t": [
+    "Configurator bridge: the address is shown as IP:port only (without tcp://)"
+   ]
+  },
+  {
    "v": "V2.114",
    "t": [
     "New: Configurator bridge – connect the INAV Configurator to the FC over Wi-Fi (System page, card Flight controller; address tcp://IP:5761 with copy button)"
@@ -170,13 +176,6 @@
    "v": "V2.101",
    "t": [
     "GPS settings (INAV): values are read up to 3 times and written twice – single answers from the FC got lost"
-   ]
-  },
-  {
-   "v": "V2.100",
-   "t": [
-    "GPS page: new card GPS settings (INAV) – satellite systems, SBAS, dynamic model, rate, min. satellites; save restarts the FC",
-    "No automatic update search any more (the check every minute disturbed the GPS) – use the check button on the web page"
    ]
   }
  ]

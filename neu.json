@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.115",
+  "t": [
+   "Configurator bridge: the address is shown as IP:port only (without tcp://)"
+  ]
+ },
+ {
   "v": "V2.114",
   "t": [
    "New: Configurator bridge – connect the INAV Configurator to the FC over Wi-Fi (System page, card Flight controller; address tcp://IP:5761 with copy button)"
