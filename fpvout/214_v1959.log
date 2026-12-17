@@ -1,0 +1,13 @@
+== 214_v1959 on mojave-fpv, 2026-12-17 23:44:47, FPV V1.9.58 ==
+VERSION = "V1.9.59"
+--- LifeCam tests (video server stopped for about 40 s)
+A camera only          : exit 0 after 2.01 s  
+B video-chip decode    : exit 124 after 12.0 s  
+C software decode      : exit 0 after 1.93 s  
+D software + chip coder: exit 0 after 1.88 s  
+E chip decode + coder  : exit 124 after 12.0 s  
+E wrote 1500011 bytes
+/tmp/one.jpg: JPEG image data, baseline, precision 8, 1280x720, components 3
+active active [100%] done
+
+== exit code 0, 39.5 s ==
