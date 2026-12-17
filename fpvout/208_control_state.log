@@ -1,0 +1,10 @@
+== 208_control_state on mojave-fpv, 2026-12-17 23:20:10, FPV V1.9.56 ==
+msp_port = /dev/serial0;msp_baud = 115200;control_enable = 1;lq_switch_pct = 50 # E;lq_switch_ms = 500 # .;lq_return_pct = 70 # l;lq_return_ms = 1000 # .;steer_axis = roll # r;steer_reverse = 1;throttle_limit_pct = 30 # m;ground_timeout_ms = 300 # n;control_mode = msp_rx;steer_channel = 4;throttle_channel = 1;failsafe_hold_ms = 1000;
+{'fc_ok': False, 'armed': False, 'mode': 'ELRS', 'reason': 'no answer from FC', 'lq': None, 'v': 'V1.9.56'}
+keys: ['alt', 'amps', 'armed', 'boot', 'control_enable', 'control_mode', 'course', 'fc_ok', 'fix', 'home_bearing', 'home_dist_m', 'home_set', 'lat', 'lon', 'lq', 'lte', 'mah', 'mode', 'net', 'override_sw', 'pi', 'pitch', 'rc', 'rc_out', 'reason', 'rec', 'roll', 'sats', 'speed_kmh', 'steer_channel', 't', 'throttle_channel', 'throttle_limit_pct', 'trip_m', 'v', 'vbat', 'warnings', 'yaw']
+lrwxrwxrwx 1 root root          7 Dec 16 21:53 /dev/serial0 -> ttyAMA0
+crw-rw---- 1 root dialout 204, 64 Dec 17 23:20 /dev/ttyAMA0
+crw-rw---- 1 root dialout   4, 64 Dec 16 21:53 /dev/ttyS0
+[100%] done
+
+== exit code 0, 2.9 s ==
