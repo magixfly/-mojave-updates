@@ -1,0 +1,11 @@
+== 219_sw on mojave-fpv, 2026-12-17 23:58:10, FPV V1.9.62 ==
+before: cam2_pipeline = auto
+after:  cam2_pipeline = sw
+cam: frame= 1010
+cam2: frame= 1199
+cam3: frame= 1177
+drops: 0  temp temp=83.2'C  throttled=0xe0008  load 4.89
+      1 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-23500k, mode sw
+[100%] done
+
+== exit code 0, 54.8 s ==
