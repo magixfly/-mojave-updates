@@ -1,0 +1,20 @@
+== 215_v1960 on mojave-fpv, 2026-12-17 23:46:39, FPV V1.9.59 ==
+VERSION = "V1.9.60"
+--- all three cameras at the same time, 40 s ---
+cam: frame= 1194
+cam2: frame= 1176
+cam3: frame= 1177
+cam3 picture brightness (0 = black): YAVG=113.753
+drops in the test: 0  temp temp=69.1'C  throttled=0xe0000  load 4.65
+S  61.5   4.0   0:23.33 gst-lau+
+S  46.2   4.1   0:23.26 gst-lau+
+S  38.5   5.1  11:52.60 tailsca+
+R  30.8  10.2   0:25.42 mediamtx
+      1 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode sw, flip none
+      1 [usbcam] cam2: the video chip cannot unpack this camera's pictures - using software decoding
+      1 [usbcam] cam3: /dev/v4l/by-id/usb-Microsoft_Microsoft®_LifeCam_HD-3000-video-index0 1280x720@30 3500k, mode sw, flip none
+      1 [usbcam] cam3: the video chip cannot unpack this camera's pictures - using software decoding
+cam3 small alone: 
+active active [100%] done
+
+== exit code 0, 88.8 s ==
