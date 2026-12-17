@@ -1,0 +1,9 @@
+== 206_v1955 on mojave-fpv, 2026-12-17 23:08:16, FPV V1.9.54 ==
+VERSION = "V1.9.55"
+active active 
+pi: {'temp': 76, 'cpu': 12} version V1.9.55
+pi: {'temp': 76, 'cpu': 5} version V1.9.55
+temp temp=75.9'C  throttled=0xe0000  cam2: cam2_width=1280 cam2_height=720 
+[100%] done
+
+== exit code 0, 14.7 s ==
