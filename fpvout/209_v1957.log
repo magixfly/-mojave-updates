@@ -1,0 +1,7 @@
+== 209_v1957 on mojave-fpv, 2026-12-17 23:25:53, FPV V1.9.56 ==
+VERSION = "V1.9.57"
+active active 
+{'v': 'V1.9.57', 'steer_reverse': 1, 'throttle_reverse': 0, 'steer_channel': 4, 'throttle_channel': 1, 'fc_ok': False, 'reason': 'no answer from FC'}
+[100%] done
+
+== exit code 0, 8.4 s ==
