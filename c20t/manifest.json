@@ -1,9 +1,13 @@
 {
- "fw":"4.0.51",
- "file":"firmware/C20T_HeadTracking_V4.0.51.bin",
- "size":1482944,
- "md5":"3a026a513cda7840cd03e9b88deb930e",
+ "fw":"4.0.52",
+ "file":"firmware/C20T_HeadTracking_V4.0.52.bin",
+ "size":1481872,
+ "md5":"8a23cc274d69242fb802956ec8f700ae",
  "notes":[
+  {
+   "v":"4.0.52",
+   "t":"• Restart button next to Save at the bottom of the page\n• Wiring plans: diode D1 in the +5 V wire – USB and battery may then be plugged in together\n• Transmit power setting removed (always full power)"
+  },
   {
    "v":"4.0.51",
    "t":"• System: shows whether the home Wi-Fi / phone hotspot is connected – and if not, why (not found, password refused, router refused, signal too weak)\n• New button Connect now\n• Saved networks are now also tried while a phone is on the own hotspot (once a minute); a try lasts 12 s"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.32",
    "t":"• Fix for holes in the head data (jerky camera): S.Bus frames were thrown away when the processor was briefly busy\n• Fix: camera jumped when the head turned past a certain point"
-  },
-  {
-   "v":"4.0.31",
-   "t":"• Switch input made robust against interference (possible cause of the jerky camera)\n• Fix: camera jumped when the head turned past a certain point\n• Live status shows damaged S.Bus frames"
   }
  ]
 }
