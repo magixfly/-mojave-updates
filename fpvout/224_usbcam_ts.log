@@ -1,0 +1,45 @@
+== 224_usbcam_ts on mojave-fpv, 2026-12-18 17:55:43, FPV V1.9.66 ==
+== cameras
+usb-Microsoft_Microsoft®_LifeCam_HD-3000-video-index0
+usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0
+["/dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0", "/dev/v4l/by-id/usb-Microsoft_Microsoft\u00ae_LifeCam_HD-3000-video-index0"]
+paths: {"paths": ["cam", "mic", "cam2", "cam2s", "cam3", "cam3s"]}
+== network
+lo 127.0.0.1/8;wlan0 192.168.178.169/24;tailscale0 100.74.156.91/32;
+default via 192.168.178.1 dev wlan0 proto dhcp src 192.168.178.169 metric 600 
+100.74.156.91   mojave-fpv      thorsten@  linux    -                                                         
+100.79.194.65   gamerpro        thorsten@  windows  -                                                         
+100.115.89.62   homeassistant   thorsten@  linux    -                                                         
+100.76.27.53    iphone-xii      thorsten@  iOS      active; direct 46.124.193.163:26887, tx 48885832 rx 433528
+100.98.59.36    lito-for-arm64  thorsten@  android  offline, last seen 19d ago                                
+100.101.199.46  nbl             thorsten@  windows  active; direct 192.168.178.176:41641, tx 1092234112 rx 505
+9:webrtcAddress: :8889
+10:webrtcLocalUDPAddress: :8189
+11-
+12-paths:
+13-  # Main camera, video only, lowest delay
+cam 10 s: frame=  176
+cam2 10 s: frame=  301
+cam3 10 s: frame=   50
+== WHEP over the Tailscale address
+cam: 204
+cam2: 204
+cam3: 204
+     12 streaming stopped, reason error (-5)
+     12 poll error 1: Invalid argument (22)
+     12 INF [WebRTC] [session X] closed: terminated
+     12 ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Internal data stream error.
+     12 ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Failed to allocate a buffer
+     12 ERROR: from element /GstPipeline:pipeline0/GstV4l2Src:v4l2src0: Could not read from resource.
+     11 [usbcam] cam2s: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 640x480@30 500k, mode sw, flip none
+      6 INF [WebRTC] [session X] closed: peer connection closed
+      2 [usbcam] cam2s: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is still in use
+      2 [usbcam] cam2: /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 1280x720@30 3500k, mode sw, flip none
+      2 INF [WebRTC] [session X] closed: source of path 'cam2s' has timed out
+      2 INF [WebRTC] [session X] closed: source of path 'cam2' has timed out
+      1 [usbcam] cam2s: camera was unplugged
+      1 [usbcam] cam2: removing a left-over camera program (325674)
+drops: 237  temp temp=81.8'C  throttled=0xe0000  up up 19 hours, 36 minutes
+[100%] done
+
+== exit code 0, 13.5 s ==
