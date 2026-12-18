@@ -1,9 +1,13 @@
 {
- "fw":"4.0.48",
- "file":"firmware/C20T_HeadTracking_V4.0.48.bin",
- "size":1478848,
- "md5":"238231f3deffc1334619da1426ab39b7",
+ "fw":"4.0.49",
+ "file":"firmware/C20T_HeadTracking_V4.0.49.bin",
+ "size":1479296,
+ "md5":"0f47ab307f61d36e48c07a20657d6062",
  "notes":[
+  {
+   "v":"4.0.49",
+   "t":"• Status LED now also works on the ESP32-S3-Zero board (LED on pin 21) – no setting needed\n• Fix: on the ESP32-S3-Zero red and green were swapped (red was shown although everything was fine)"
+  },
   {
    "v":"4.0.48",
    "t":"• Fix: away from home the own hotspot was hardly usable, because the ESP32 kept searching for the saved home Wi-Fi / phone hotspot. It now searches for 9 seconds, then pauses 30 seconds, and does not search at all while a phone is connected to its hotspot\n• System: hint for the iPhone hotspot (Maximize Compatibility, 2.4 GHz)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.29",
    "t":"• Fix: pan was jerky and could jump to the end stop when turning far (since 4.0.24)\n• Experimental O4 text removed - status now only to iNav as craft name\n• Switch: choose what it does"
-  },
-  {
-   "v":"4.0.28",
-   "t":"• Fix: pan was jerky and could jump to the end stop when turning far (since 4.0.24)\n• Switch: choose what it does\n• Status for an iNav OSD as craft name"
   }
  ]
 }
