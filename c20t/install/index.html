@@ -42,6 +42,10 @@
  <li>From then on new versions come over the air: <b>Check now</b> → <b>Update now</b> on that page.</li>
 </ol>
 
+<h2>Locked out? (Wi-Fi off, hotspot gone)</h2>
+<div class="warn"><b>Hold the BOOT button on the ESP32 for 3 seconds while it is running.</b> Wi-Fi and the own hotspot <code>C20T-Gimbal</code> come on (LED white) and stay on until the next restart. Then open <code>http://192.168.4.1</code> and correct the setting under <b>Advanced → System</b> (e.g. “Switch Wi-Fi off after”, “Own hotspot off …”).</div>
+<p class="hint">The hotspot appears only for a second and is gone again, over and over? Then the ESP32 keeps restarting because its 5 V supply is too weak (BEC defective or overloaded, e.g. by a fan on the same BEC).</p>
+
 <h2>Wiring</h2>
 <p class="hint">C-20T gimbal</p><a href="../Wiring_C20T.png"><img src="../Wiring_C20T.png" alt="Wiring C-20T" loading="lazy"></a>
 <p class="hint" style="margin-top:14px">Servos instead of the gimbal</p><a href="../Wiring_Servos.png"><img src="../Wiring_Servos.png" alt="Wiring servos" loading="lazy"></a>
