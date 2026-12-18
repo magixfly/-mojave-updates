@@ -1,9 +1,13 @@
 {
- "fw":"4.0.44",
- "file":"firmware/C20T_HeadTracking_V4.0.44.bin",
- "size":1474720,
- "md5":"bcde3bc2adad6dcaf6c83f3b8299620c",
+ "fw":"4.0.45",
+ "file":"firmware/C20T_HeadTracking_V4.0.45.bin",
+ "size":1477376,
+ "md5":"e3252b3e6fc30019e8bd7c684f69bb6c",
  "notes":[
+  {
+   "v":"4.0.45",
+   "t":"• Rescue: hold the BOOT button on the ESP32 for 3 seconds while it is running – Wi-Fi and the own hotspot come on and stay on until the next restart\n• Commands over the USB cable (status, config, set, rescue)\n• System shows a warning when the last start was caused by a supply voltage that was too low"
+  },
   {
    "v":"4.0.44",
    "t":"• New (System): “Show Wi-Fi networks nearby” – pick the home Wi-Fi or phone hotspot from a list instead of typing the name\n• iPhone: the page no longer zooms in and shifts when a field is tapped\n• Save bar no longer lets the text behind it shine through"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.25",
    "t":"• New: C-20T gimbal service - calibrate gyro, motors off/on, status of the gimbal (Advanced)\n• Looking up or down: camera follows without delay"
-  },
-  {
-   "v":"4.0.24",
-   "t":"• Looking up or down: camera follows without delay and no longer swings sideways (yaw is corrected with roll and pitch)\n• Head gestures only while looking roughly level"
   }
  ]
 }
