@@ -105,13 +105,17 @@ function cells(v){const s=snd(v.mac);if(s.cells)return s.cells;if(!v.v||v.v<5)re
 function onGps(mac,lat,lon,spd,hdg,alt,sats){const v=veh(mac),now=performance.now();v.t=Date.now();v.sats=sats;
  if(!sats||(lat===0&&lon===0)){v.fix=false;return}v.fix=true;
  if(v.lat!==null){const d=hav(v.lat,v.lon,lat,lon);if(d<500){v.dist+=d>0.5?d:0}}
- v.p0=v.p1?dispPos(v,now):[lat,lon];v.p1=[lat,lon];v.dt=Math.max(200,Math.min(1500,now-v.tf||1000));v.tf=now;
+ v.p0=v.p1?dispPos(v,now):[lat,lon];v.p1=[lat,lon];v.tf=now;
  v.lat=lat;v.lon=lon;v.spd=spd;v.hdg=hdg;v.alt=alt;if(v.alt0===null)v.alt0=alt;if(!v.home)v.home=[lat,lon];
  if(spd>v.maxspd&&spd<400)v.maxspd=spd;
  const L=v.trk[v.trk.length-1];if(!L||hav(L[0],L[1],lat,lon)>1.5){v.trk.push([lat,lon]);if(v.trk.length>6000)v.trk.splice(0,1000)}
  rideRec(v);dirty=true}
-function dispPos(v,now){if(!v.p1)return null;if(!v.p0)return v.p1;const k=Math.min(1,(now-v.tf)/v.dt);
- return [v.p0[0]+(v.p1[0]-v.p0[0])*k,v.p0[1]+(v.p1[1]-v.p0[1])*k]}
+// V1.6: smooth even with telemetry only every few seconds - the car keeps going with its last speed and heading
+// (max 6 s), a new fix is reached with a soft 0.8 s glide from where the car is drawn right now.
+function dispPos(v,now){if(!v.p1)return null;const ex=Math.min(6,(now-v.tf)/1000),m=v.spd>=3?v.spd/3.6*ex:0,
+ k=Math.cos(v.p1[0]*Math.PI/180),h=(v.hdg||0)*Math.PI/180,t=[v.p1[0]+m*Math.cos(h)/111320,v.p1[1]+m*Math.sin(h)/(111320*k)];
+ if(!v.p0)return t;const a=Math.min(1,(now-v.tf)/800),e=a*a*(3-2*a);return [v.p0[0]+(t[0]-v.p0[0])*e,v.p0[1]+(t[1]-v.p0[1])*e]}
+function dispHdg(v){const d=(((v.hdg||0)-(v.hdgD==null?v.hdg||0:v.hdgD))+540)%360-180;v.hdgD=((v.hdgD==null?v.hdg||0:v.hdgD)+d*.12+360)%360;return v.hdgD}
 // ------------------------------------------------ CRSF parser (same frames the Pi tracker reads)
 const CRC=new Uint8Array(256);for(let i=0;i<256;i++){let c=i;for(let k=0;k<8;k++)c=c&0x80?((c<<1)^0xD5)&255:(c<<1)&255;CRC[i]=c}
 let RB=new Uint8Array(0);
@@ -206,14 +210,14 @@ function label(x,y,t,col){cx.font=`700 ${Math.round(parseFloat(getComputedStyle(
  const w=cx.measureText(t).width;cx.fillStyle='rgba(0,0,0,.65)';cx.fillRect(x-w/2-5,y,w+10,parseFloat(cx.font.split(' ')[1])+6);
  cx.fillStyle='#'+col;cx.textAlign='center';cx.textBaseline='top';cx.fillText(t,x,y+3)}
 function live(v){return v.fix&&Date.now()-v.t<300000}
-function autoFit(){const P=[];V.forEach(v=>{if(live(v)&&v.lat!==null)P.push([v.lat,v.lon])});if(ME&&ME.lat!=null&&Date.now()-ME.t<10000)P.push([ME.lat,ME.lon]);
+function autoFit(){const P=[],nw=performance.now();V.forEach(v=>{if(live(v)&&v.lat!==null)P.push(v.p1?dispPos(v,nw):[v.lat,v.lon])});   // V1.6: camera follows the smooth positionif(ME&&ME.lat!=null&&Date.now()-ME.t<10000)P.push([ME.lat,ME.lon]);
  if(SHOW)SHOW.pts.forEach(p=>P.push([p[1],p[2]]));
  if(!P.length)return;let a=90,b=180,c=-90,d=-180;P.forEach(p=>{a=Math.min(a,p[0]);c=Math.max(c,p[0]);b=Math.min(b,p[1]);d=Math.max(d,p[1])});
  const tz=(la,lo)=>{let z=18;for(;z>TMIN;z-=.25){const [x1,y1]=wpx(c,b,z),[x2,y2]=wpx(a,d,z);if(x2-x1<W*.72&&y2-y1<H*.72)break}return z};
  const z=P.length===1?17:Math.min(18,tz()),tl=(a+c)/2,tn=(b+d)/2;
  view.lat+=(tl-view.lat)*.12;view.lon+=(tn-view.lon)*.12;view.z+=(z-view.z)*.08}
 let lastF=0;
-function draw(ts){requestAnimationFrame(draw);if(ts-lastF<33)return;lastF=ts;
+function draw(ts){requestAnimationFrame(draw);if(ts-lastF<15)return;lastF=ts;   // V1.6: 60 frames/s
  if(follow)autoFit();
  cx.setTransform(DPR,0,0,DPR,0,0);cx.fillStyle='#111';cx.fillRect(0,0,W,H);drawTiles();
  const s=Math.max(.8,Math.min(1.6,H/420)),now=performance.now();
@@ -224,7 +228,7 @@ function draw(ts){requestAnimationFrame(draw);if(ts-lastF<33)return;lastF=ts;
    cx.beginPath();cx.arc(x,y,9*s,0,7);cx.fillStyle='rgba(0,0,0,.6)';cx.fill();cx.fillStyle='#'+sc.col;cx.fillText('H',x,y+1)}});
  if(ME&&ME.lat!=null){const [x,y]=scr(ME.lat,ME.lon);cx.beginPath();cx.arc(x,y,9*s,0,7);cx.fillStyle='#4db8ff';cx.fill();cx.lineWidth=3*s;cx.strokeStyle='#fff';cx.stroke();label(x,y+12*s,'ME','4db8ff')}
  if(!SHOW)V.forEach(v=>{if(!v.p1)return;const sc=snd(v.mac),p=dispPos(v,now),[x,y]=scr(p[0],p[1]);cx.globalAlpha=Date.now()-v.t>5000?.5:1;
-  (sc.type==='plane'?drawPlane:drawCar)(x,y,v.hdg,sc.col,s);label(x,y+22*s,sc.name+(sc.pilot?' · '+sc.pilot:''),sc.col);cx.globalAlpha=1});
+  (sc.type==='plane'?drawPlane:drawCar)(x,y,dispHdg(v),sc.col,s);label(x,y+22*s,sc.name+(sc.pilot?' · '+sc.pilot:''),sc.col);cx.globalAlpha=1});
  // scale bar
  const mpp=156543.03*Math.cos(view.lat*Math.PI/180)/Math.pow(2,view.z);let m=[1,2,5,10,20,50,100,200,500,1000,2000,5000,10000].find(x=>x/mpp>W*.12)||10000;
  $('scT').textContent=(m>=1000?m/1000+' km':m+' m')+'  ·  z'+view.z.toFixed(1)}

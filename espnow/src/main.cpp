@@ -16,7 +16,7 @@
 #include "car.h"
 #include "ble.h"
 
-#define VERSION "1.5"
+#define VERSION "1.6"
 #define LED_PIN 21
 #define GPS_RX 5      // GPS-TX -> GP5
 #define GPS_TX 6      // GPS-RX <- GP6
