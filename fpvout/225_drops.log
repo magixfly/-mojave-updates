@@ -1,0 +1,26 @@
+== 225_drops on mojave-fpv, 2026-12-18 17:57:32, FPV V1.9.66 ==
+== which device drops (kernel log, whole uptime)
+    237 usb 1-1.4
+    238 usb 1-1.4: Product: Hy RGB Came
+    238 usb 1-1.4: Manufacturer: SBJS-240520-H
+== per hour
+      1 23:00       7 00:00      50 01:00      55 02:00      57 03:00      57 04:00      57 05:00      57 06:00      56 07:00      37 08:00       8 09:00       7 10:00       6 11:00       7 12:00       7 13:00       7 14:00       7 15:00      10 16:00      45 17:00 
+== other kernel messages
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+    |__ Port 001: Dev 002, If 0, Class=Hub, Driver=hub/4p, 480M
+        |__ Port 003: Dev 022, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 003: Dev 022, If 1, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 003: Dev 022, If 2, Class=Audio, Driver=snd-usb-audio, 480M
+        |__ Port 003: Dev 022, If 3, Class=Audio, Driver=snd-usb-audio, 480M
+        |__ Port 004: Dev 066, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 004: Dev 066, If 1, Class=Video, Driver=uvcvideo, 480M
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 5000M
+cam2_width = 1280;cam2_height = 720;cam2_fps = 30;cam2_pipeline = sw;cam2_pip_width = 640;cam2_pip_height = 480;
+temp temp=77.4'C throttled=0xe0000 load 1.13 1.33 1.19
+S   8.3   9.6 136:41.24 mediamtx
+S   8.3   3.8 165:45.91 gst-lau+
+R   8.3   0.6   0:00.03 top
+S   0.0   1.4   0:27.82 systemd
+[100%] done
+
+== exit code 0, 0.5 s ==
