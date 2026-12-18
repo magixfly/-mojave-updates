@@ -1,9 +1,13 @@
 {
- "fw":"4.0.43",
- "file":"firmware/C20T_HeadTracking_V4.0.43.bin",
- "size":1470848,
- "md5":"ac95bd1d4aad874c998d2242ec02bc95",
+ "fw":"4.0.44",
+ "file":"firmware/C20T_HeadTracking_V4.0.44.bin",
+ "size":1474720,
+ "md5":"bcde3bc2adad6dcaf6c83f3b8299620c",
  "notes":[
+  {
+   "v":"4.0.44",
+   "t":"• New (System): “Show Wi-Fi networks nearby” – pick the home Wi-Fi or phone hotspot from a list instead of typing the name\n• iPhone: the page no longer zooms in and shifts when a field is tapped\n• Save bar no longer lets the text behind it shine through"
+  },
   {
    "v":"4.0.43",
    "t":"• iPhone: the page no longer zooms in and shifts sideways when a field is tapped\n• System: Wi-Fi settings in a clearer order, shorter texts\n• More space at the bottom of the page"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.24",
    "t":"• Looking up or down: camera follows without delay and no longer swings sideways (yaw is corrected with roll and pitch)\n• Head gestures only while looking roughly level"
-  },
-  {
-   "v":"4.0.23",
-   "t":"• Fix: after looking straight up the camera could stay frozen\n• Questions (install update, restart ...) appear as a large box in the middle of the page\n• Live display: measured pitch had the wrong sign"
   }
  ]
 }
