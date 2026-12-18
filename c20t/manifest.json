@@ -1,9 +1,13 @@
 {
- "fw":"4.0.46",
- "file":"firmware/C20T_HeadTracking_V4.0.46.bin",
- "size":1478256,
- "md5":"561def0297d21c2e2e2c4c7c1bad7432",
+ "fw":"4.0.47",
+ "file":"firmware/C20T_HeadTracking_V4.0.47.bin",
+ "size":1478272,
+ "md5":"02a7ba0fe34744684992a43100091d4a",
  "notes":[
+  {
+   "v":"4.0.47",
+   "t":"• New (Setup): the zero point is set by itself as soon as head data arrives after power-on – the camera no longer starts crooked\n• After power-on the camera stays fixed until tracking is switched on; switching tracking on sets the zero point again\n• Rescue: hold the BOOT button for 3 seconds = Wi-Fi and hotspot on"
+  },
   {
    "v":"4.0.46",
    "t":"• New (Setup): after power-on the camera stays fixed in the rest position until tracking is switched on\n• New (Setup): switching tracking on also sets the zero point – look straight ahead while doing it\n• Both are on by default and can be switched off under Setup\n• Rescue: hold the BOOT button for 3 seconds = Wi-Fi and hotspot on"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.27",
    "t":"• Fix: pan was jerky and could jump to the end stop when turning far (since 4.0.24)\n• Switch: choose what it does\n• Status for an iNav OSD as craft name"
-  },
-  {
-   "v":"4.0.26",
-   "t":"• Switch: choose what it does (tracking, FPV sensitivity, head gain or FPV/Horizon)\n• Status for an iNav OSD as craft name: mode, sensitivity, zero point set\n• C-20T gimbal service: calibrate gyro, motors off/on"
   }
  ]
 }
