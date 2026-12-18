@@ -1,9 +1,13 @@
 {
- "fw":"4.0.53",
- "file":"firmware/C20T_HeadTracking_V4.0.53.bin",
- "size":1482464,
- "md5":"bcb526fb0bd9ac8629ae29f4af2bf2c1",
+ "fw":"4.0.54",
+ "file":"firmware/C20T_HeadTracking_V4.0.54.bin",
+ "size":1482688,
+ "md5":"31bb44a8220dd489962e242dbd2785a8",
  "notes":[
+  {
+   "v":"4.0.54",
+   "t":"• System: the Wi-Fi passwords (own hotspot, home Wi-Fi, phone hotspot) are now shown in plain text"
+  },
   {
    "v":"4.0.53",
    "t":"• Phone hotspot now has priority over the home Wi-Fi (same as the Mojave Core): if it is on, the ESP32 takes it\n• The ESP32 first looks which saved network is there and then connects directly; an existing connection is not changed"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.34",
    "t":"• Travel limits now as Min / Max per axis, up to the full C-20T range: roll ±60°, pitch −105…+145°, yaw ±160°\n• The page shows the C-20T range next to each axis\n• Limits start at the full range after this update – set smaller values if cables are in the way"
-  },
-  {
-   "v":"4.0.33",
-   "t":"• Jerky camera: holes in the head data from the O4 are now bridged (the movement continues)\n• Fix: camera jumped when the head turned past a certain point"
   }
  ]
 }
