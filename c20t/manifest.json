@@ -1,9 +1,13 @@
 {
- "fw":"4.0.50",
- "file":"firmware/C20T_HeadTracking_V4.0.50.bin",
- "size":1480496,
- "md5":"766fff8201f4ebc1e0da4a56a47a167c",
+ "fw":"4.0.51",
+ "file":"firmware/C20T_HeadTracking_V4.0.51.bin",
+ "size":1482944,
+ "md5":"3a026a513cda7840cd03e9b88deb930e",
  "notes":[
+  {
+   "v":"4.0.51",
+   "t":"• System: shows whether the home Wi-Fi / phone hotspot is connected – and if not, why (not found, password refused, router refused, signal too weak)\n• New button Connect now\n• Saved networks are now also tried while a phone is on the own hotspot (once a minute); a try lasts 12 s"
+  },
   {
    "v":"4.0.50",
    "t":"• System → config.txt: new button Upload file – put a saved config.txt back on the ESP32 from the phone or PC (also onto a new ESP32)\n• Download and Upload file are now next to each other at the top of that section"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.31",
    "t":"• Switch input made robust against interference (possible cause of the jerky camera)\n• Fix: camera jumped when the head turned past a certain point\n• Live status shows damaged S.Bus frames"
-  },
-  {
-   "v":"4.0.30",
-   "t":"• Fix: camera jumped when the head turned past a certain point (found in a recording)\n• Fix: pan was jerky since 4.0.24\n• Status only to iNav as craft name, experimental O4 text removed"
   }
  ]
 }
