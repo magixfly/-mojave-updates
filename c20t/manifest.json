@@ -1,9 +1,13 @@
 {
- "fw":"4.0.52",
- "file":"firmware/C20T_HeadTracking_V4.0.52.bin",
- "size":1481872,
- "md5":"8a23cc274d69242fb802956ec8f700ae",
+ "fw":"4.0.53",
+ "file":"firmware/C20T_HeadTracking_V4.0.53.bin",
+ "size":1482464,
+ "md5":"bcb526fb0bd9ac8629ae29f4af2bf2c1",
  "notes":[
+  {
+   "v":"4.0.53",
+   "t":"• Phone hotspot now has priority over the home Wi-Fi (same as the Mojave Core): if it is on, the ESP32 takes it\n• The ESP32 first looks which saved network is there and then connects directly; an existing connection is not changed"
+  },
   {
    "v":"4.0.52",
    "t":"• Restart button next to Save at the bottom of the page\n• Wiring plans: diode D1 in the +5 V wire – USB and battery may then be plugged in together\n• Transmit power setting removed (always full power)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.33",
    "t":"• Jerky camera: holes in the head data from the O4 are now bridged (the movement continues)\n• Fix: camera jumped when the head turned past a certain point"
-  },
-  {
-   "v":"4.0.32",
-   "t":"• Fix for holes in the head data (jerky camera): S.Bus frames were thrown away when the processor was briefly busy\n• Fix: camera jumped when the head turned past a certain point"
   }
  ]
 }
