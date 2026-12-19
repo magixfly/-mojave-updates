@@ -1,0 +1,31 @@
+== 229_dark on mojave-fpv, 2026-12-19 16:21:45, FPV V1.9.67 ==
+== picture brightness (0 = black, 255 = white)
+cam: YAVG=16.0012 YMAX=58 
+cam2: YAVG=1.00089 YMAX=78 
+cam3: YAVG=2.4055 YMAX=12 
+== iPhone sessions in the last 12 min
+Dec 19 16:10:11 mojave-fpv mediamtx[514296]: 2026/12/19 16:10:11 INF [WebRTC] st
+16:19:01 939b from 100.76.27.53:53528
+16:19:01 f392 from 100.76.27.53:53527
+16:19:11 f392 closed: deadline exceeded while waiting connection
+16:19:12 939b closed: deadline exceeded while waiting connection
+16:19:45 e743 from 100.76.27.53:64803
+16:19:45 e743 peer connection established
+16:19:45 e743 is reading from path 'cam', 1 track (H264)
+16:20:08 e743 closed: peer connection closed
+16:20:09 94eb from 100.76.27.53:64808
+16:20:12 94eb peer connection established
+16:20:12 94eb is reading from path 'cam', 1 track (H264)
+16:20:12 c89b from 100.76.27.53:64809
+16:20:15 c89b peer connection established
+16:20:15 c89b is reading from path 'cam2', 1 track (H264)
+16:20:22 c89b closed: terminated
+16:20:31 3bc8 from 100.76.27.53:64812
+16:20:32 3bc8 peer connection established
+16:20:32 3bc8 is reading from path 'cam2', 1 track (H264)
+16:21:03 94eb closed: peer connection closed
+16:21:04 3bc8 closed: peer connection closed
+temp temp=73.5'C
+[100%] done
+
+== exit code 0, 11.8 s ==
