@@ -1,0 +1,9 @@
+### 422_espver  –  2026-12-19 05:42:11
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+{}
+
+{'src': '-', 'esp': "{'rssi': None, 'pps': 0, 'bad': 0, 'age': 0.7}", 'dlsrc': '', 'hw': "{'esp': True, 'dev': '/dev/ttyACM0', 'fw': '1.6', 'gps_cfg': 1, 'gps_baud': 115200, 'gps_data': True, 'gps_fix': 0, 'gps_sats': 0, 'age': 22}"}
+
+
+### Exit-Code: 0
