@@ -14,6 +14,7 @@
   <label class="ck"><input type="checkbox" id="wSw" onchange="wDraw()"> PWM input (switch)</label>
   <label class="ck"><input type="checkbox" id="wFc" onchange="wDraw()"> iNav OSD</label>
   <label class="ck"><input type="checkbox" id="wD1" onchange="wDraw()"> Diode D1</label>
+  <label class="ck"><input type="checkbox" id="wV6" onchange="wDraw()"> Supply has 6 V</label>
  </p>
  <p style="margin:0 0 8px"><button class="btn" onclick="print()">Print (A4)</button> <button class="btn" onclick="wZoom()">Zoom</button></p>
 </div>
@@ -39,11 +40,15 @@ if(o.sw){box(20,195,280,115,BLU,'PWM input (switch)','Servo signal from the rece
 term(300,262,BLU,'PWM signal → GPIO5',1);term(300,292,BLK,'GND (–)',1);conn(BLU,300,262,'5',350);W(BLK,[[300,292],[320,292],[320,30]])}
 if(o.fc){box(20,335,280,90,TEA,'iNav flight controller','Free UART with MSP (OSD status)',1);
 term(300,405,TEA,'UART RX ← GPIO1',1);conn(TEA,300,405,'1',410)}
-box(20,672,280,116,RED,'5 V supply','BEC or flight controller 5 V');
-term(300,725,RED,'+5 V',1);term(300,760,BLK,'GND',1);W(BLK,[[300,760],[860,760]]);
+box(20,672,280,116,RED,o.v6?'6 V supply':'5 V supply',o.v6?'BEC with 6 V':'BEC or flight controller 5 V');
+term(300,725,RED,o.v6?'+6 V':'+5 V',1);term(300,760,BLK,'GND',1);W(BLK,[[300,760],[860,760]]);
 p=P('5V');used['5V']=RED;if(p.l)W(RED,[[300,725],[390,725],[390,p.y],[470,p.y]]);else W(RED,[[300,725],[760,725],[760,p.y],[730,p.y]]);
-if(o.d1){wires+='<polygon points="333,711 333,739 359,725" fill="'+INK+'"/><rect x="359" y="710" width="6" height="30" fill="'+INK+'"/><text x="349" y="703" class="s" text-anchor="middle" font-weight="700" fill="'+RED+'">D1</text>';
-boxes+='<text x="34" y="738" class="x">D1 = Schottky diode 1N5817 / 1N5819,</text><text x="34" y="753" class="x">ring towards the ESP32. Then USB and</text><text x="34" y="768" class="x">battery may be plugged in together.</text>'}
+const dio=x=>'<polygon points="'+x+',713 '+x+',737 '+(x+20)+',725" fill="'+INK+'"/><rect x="'+(x+20)+'" y="712" width="5" height="26" fill="'+INK+'"/>';
+const note=(a,b,c)=>{boxes+='<text x="34" y="738" class="x">'+a+'</text><text x="34" y="753" class="x">'+b+'</text><text x="34" y="768" class="x">'+c+'</text>'};
+if(o.v6){wires+=dio(318)+dio(352)+'<text x="348" y="703" class="s" text-anchor="middle" font-weight="700" fill="'+RED+'">D1 D2</text>';
+note('D1 + D2 = 2 × diode 1N4007 in series,','rings to the ESP32: 6 V → about 4.6 V.','Then USB may be plugged in as well.')}
+else if(o.d1){wires+=dio(336)+'<text x="349" y="703" class="s" text-anchor="middle" font-weight="700" fill="'+RED+'">D1</text>';
+note('D1 = Schottky diode 1N5817 / 1N5819,','ring towards the ESP32. Then USB and','battery may be plugged in together.')}
 if(!o.out){
 box(900,50,280,195,ORA,'XF C-20T gimbal','8-pin cable (JST-SH 1.0 mm)');
 term(900,125,GRN,'GREEN · UART_Tx → GPIO6');term(900,157,BRN,'BROWN · UART_Rx ← GPIO7');term(900,189,BLK,'BLACK · GND');term(900,221,RED,'RED · + 7.4–26.4 V');
@@ -58,7 +63,7 @@ conn(GRN,900,285,'9',780);W(BLK,[[900,341],[860,341]]);W(RED,[[900,313],[880,313
 if(top){if(o.bec){box(900,380,280,115,RED,'Servo BEC 5–6 V','Own supply for the servos');term(900,450,RED,'+');term(900,478,BLK,'–');
 W(RED,[[880,top],[880,450],[900,450]]);W(BLK,[[900,478],[860,478]])}
 else{W(RED,[[880,top],[880,742],[312,742],[312,725]]);terms+='<circle cx="312" cy="725" r="6" fill="'+RED+'"/>';
-boxes+='<text x="596" y="708" class="x" text-anchor="middle" fill="'+RED+'">servo + straight from the 5 V supply'+(o.d1?', not through D1':'')+' (BEC 2 A or more)</text>'}}
+boxes+='<text x="596" y="708" class="x" text-anchor="middle" fill="'+RED+'">servo + straight from the '+(o.v6?'6':'5')+' V supply'+(o.v6?', before the diodes':o.d1?', not through D1':'')+' (BEC 2 A or more)</text>'}}
 }
 let b='<text x="600" y="148" class="s" text-anchor="middle">Top view · USB-C on top</text><rect x="470" y="180" width="260" height="440" rx="14" fill="'+(o.z?'#1f5fa8':'#1e3354')+'" stroke="#0b1626" stroke-width="2"/><rect x="568" y="158" width="64" height="40" rx="6" fill="#b3b9bf" stroke="#5d6b72" stroke-width="2"/><rect x="556" y="330" width="88" height="110" fill="#cfd5dc" stroke="#7d8a91" stroke-width="2"/><text x="600" y="380" text-anchor="middle" class="l" font-weight="700">ESP32-S3</text><text x="600" y="400" text-anchor="middle" class="s">'+(o.z?'Zero (blue)':'SuperMini')+'</text>';
 [L,R].forEach((lst,k)=>lst.forEach((n,i)=>{const x=k?730:470,y=226+i*44,c=used[n];
@@ -67,7 +72,7 @@ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" font-fami
 }
 let wZ=0;
 function wDraw(){const out=+(document.querySelector('input[name=wOut]:checked')||{value:0}).value;document.querySelectorAll('.wS').forEach(e=>e.style.display=out?'':'none');
- $('#wSvg').innerHTML=wiringSvg({z:wZ,out:out,pan:$('#wPan').checked,tilt:$('#wTilt').checked,bec:$('#wBec').checked,sw:$('#wSw').checked,fc:$('#wFc').checked,d1:$('#wD1').checked});
+ $('#wSvg').innerHTML=wiringSvg({z:wZ,out:out,pan:$('#wPan').checked,tilt:$('#wTilt').checked,bec:$('#wBec').checked,sw:$('#wSw').checked,fc:$('#wFc').checked,d1:$('#wD1').checked,v6:$('#wV6').checked});
  $('#wbM').className='btn'+(wZ?'':' p');$('#wbZ').className='btn'+(wZ?' p':'')}
 function wZoom(){const s=$('#wSvg').style;s.width=s.width?'':'1150px'}
 function wBoard(z){wZ=z;wDraw()}

@@ -1,9 +1,13 @@
 {
- "fw":"4.0.58",
- "file":"firmware/C20T_HeadTracking_V4.0.58.bin",
- "size":1491872,
- "md5":"28bcbac1c32bdd218cf507a49500677d",
+ "fw":"4.0.59",
+ "file":"firmware/C20T_HeadTracking_V4.0.59.bin",
+ "size":1492448,
+ "md5":"836d1068c00028cf5154c32210360876",
  "notes":[
+  {
+   "v":"4.0.59",
+   "t":"• Wiring plan: new option Supply has 6 V – shows two diodes 1N4007 in series in the plus wire (6 V becomes about 4.6 V for the ESP32)"
+  },
   {
    "v":"4.0.58",
    "t":"• Wiring plan: new button Full screen / print – opens the plan on its own page, prints on one A4 sheet\n• On a PC the plan uses the full width of the window"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.39",
    "t":"• Wiring picture now comes from GitHub only (one picture, no extra links) – the firmware is smaller and the page loads faster\n• iNav OSD: the sensitivity is always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
-  },
-  {
-   "v":"4.0.38",
-   "t":"• Fix: the wiring picture sometimes did not load – it now loads again by itself\n• iNav OSD: the sensitivity is always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
   }
  ]
 }
