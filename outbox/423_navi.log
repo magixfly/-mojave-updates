@@ -1,0 +1,27 @@
+### 423_navi  –  2026-12-19 05:43:11
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+ver = V2.56
+crash = V2.56 WATCHDOG after 107 s · loop 14 · tile 0 load 22 dl 0/0 count 1 phone 0 · web /api/status · RAM 101 k PSRAM 3224 k
+mem = RAM 104 k (min 33 k) · PSRAM 3524 k free
+sd = 60906 MB, 49219 MB free · SD 63 GB exFAT 20 MHz
+dlText = loading from internet · 17237 / 17237 · 0.0/s
+core = False
+---
+ver = V2.56
+crash = V2.56 WATCHDOG after 107 s · loop 14 · tile 0 load 22 dl 0/0 count 1 phone 0 · web /api/status · RAM 101 k PSRAM 3224 k
+mem = RAM 104 k (min 33 k) · PSRAM 3524 k free
+sd = 60906 MB, 49219 MB free · SD 63 GB exFAT 20 MHz
+dlText = loading from internet · 17237 / 17237 · 0.0/s
+core = False
+---
+ver = V2.56
+crash = V2.56 WATCHDOG after 186 s · loop 14 · tile 0 load 22 dl 10/10 count 0 phone 0 · web /api/status · RAM 107 k PSRAM 3524 k
+mem = RAM 96 k (min 33 k) · PSRAM 3530 k free
+sd = 60906 MB, 49215 MB free · SD 63 GB exFAT 20 MHz
+dlText = all loaded · 14322 / 14322 · 0.0/s
+core = False
+---
+{"crash":"V2.56 WATCHDOG after 186 s · loop 14 · tile 0 load 22 dl 10/10 count 0 phone 0 · web /api/status · RAM 107 k PSRAM 3524 k","sbLetzt":"Battery empty - 09.12. 08:48, 3.06 V","wlAbbr":"1 (last: reason 203, 27 s ago)","ghost":0,"mem":"RAM 101 k (min 33 k) · PSRAM 3530 k free","ver":"V2.56","board":"LCD2","ls":{"t":"V29 · 20 areas from tracker · up to zoom 19 · counting tiles 2/20","p":0},"orte":"0 known · 0 sent","funk":"not connected","flk":[0,0,0],"wlw":{"w":0,"s":["Optimus Prime","XVII",""]},"ssid":"Optimus Prime","rssi":-56,"ip":"192.168.178.209","core":false,"eg":false,"coreAn":0,"navAkku":3842,"hg":{"z":1,"s":-1,"a":false,"p":11123,"ip":"192.168.178.1"},"pos":"48.18736, 15.61389 (VGPS home)","lat":48.187361,"lon":15.613887,"sd":"60906 MB, 49215 MB free · SD 63 GB exFAT 20 MHz","dlText":"all loaded · 14322 / 14322 · 0.0/s","dlPct":100,"lauf":"0 min 31 s · started by CRASH (watchdog)","neustarts":"none","fz":[0,0,0,0,0],"fc":0,"geb":[{"n":"F. Novy-Gasse, 2353 Guntramsdorf-Katast","lat":48.0615780,"lon":16.3150160,"ok":817,"ges":817,"gem":1,"na":0,"rad":600,"zm":19,"r19":1000},{"n":"Bimbo Binder-Promenade, 3100 St. Pölte","lat":48.2248993,"lon":15.6561995,"ok":1466,"ges":1466,"gem":1,"na":0,"rad":800,"zm":19,"r19":1000},{"n":"Hübnergasse, 3100 St. Pölten-Teufelho","lat":48.1872130,"lon":15.6138590,"ok":827,"ges":827,"gem":1,"na":0,"rad":600,"zm":19,"r19":1000},{"n":"Wurmbstraße, 3100 St. Pölten-Katastra","lat":48.1897290,"lon":15.6187180,"ok":2386,"
+
+### Exit-Code: 0
