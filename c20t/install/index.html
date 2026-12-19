@@ -47,8 +47,15 @@
 <p class="hint">The hotspot appears only for a second and is gone again, over and over? Then the ESP32 keeps restarting because its 5 V supply is too weak (BEC defective or overloaded, e.g. by a fan on the same BEC).</p>
 
 <h2>Wiring</h2>
-<p class="hint">C-20T gimbal</p><a href="../Wiring_C20T.png"><img src="../Wiring_C20T.png" alt="Wiring C-20T" loading="lazy"></a>
-<p class="hint" style="margin-top:14px">Servos instead of the gimbal</p><a href="../Wiring_Servos.png"><img src="../Wiring_Servos.png" alt="Wiring servos" loading="lazy"></a>
+<p class="hint">The two boards have their pins in different places – use the plans of your board. Schottky diode D1 in the +5 V wire: then USB and battery may be plugged in together.</p>
+<h3>ESP32-S3 SuperMini (black board)</h3>
+<p class="hint">C-20T gimbal</p><a href="../Wiring_C20T.png"><img src="../Wiring_C20T.png" alt="C-20T gimbal" loading="lazy"></a>
+<p class="hint" style="margin-top:14px">Servos instead of the gimbal</p><a href="../Wiring_Servos.png"><img src="../Wiring_Servos.png" alt="Servos instead of the gimbal" loading="lazy"></a>
+<p class="hint" style="margin-top:14px">Minimal: only DJI O4, one pan servo and 5 V</p><a href="../Wiring_Minimal.png"><img src="../Wiring_Minimal.png" alt="Minimal: only DJI O4, one pan servo and 5 V" loading="lazy"></a>
+<h3 style="margin-top:22px">ESP32-S3-Zero (blue board)</h3>
+<p class="hint">C-20T gimbal</p><a href="../Wiring_C20T_Zero.png"><img src="../Wiring_C20T_Zero.png" alt="C-20T gimbal" loading="lazy"></a>
+<p class="hint" style="margin-top:14px">Servos instead of the gimbal</p><a href="../Wiring_Servos_Zero.png"><img src="../Wiring_Servos_Zero.png" alt="Servos instead of the gimbal" loading="lazy"></a>
+<p class="hint" style="margin-top:14px">Minimal: only DJI O4, one pan servo and 5 V</p><a href="../Wiring_Minimal_Zero.png"><img src="../Wiring_Minimal_Zero.png" alt="Minimal: only DJI O4, one pan servo and 5 V" loading="lazy"></a>
 </main>
 <script>fetch('manifest.json').then(r=>r.json()).then(m=>document.getElementById('v').textContent=m.version).catch(()=>{})</script>
 </body></html>

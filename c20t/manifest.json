@@ -1,9 +1,13 @@
 {
- "fw":"4.0.54",
- "file":"firmware/C20T_HeadTracking_V4.0.54.bin",
- "size":1482688,
- "md5":"31bb44a8220dd489962e242dbd2785a8",
+ "fw":"4.0.55",
+ "file":"firmware/C20T_HeadTracking_V4.0.55.bin",
+ "size":1484144,
+ "md5":"d39a6f1520c936020faafe5b3a9a2041",
  "notes":[
+  {
+   "v":"4.0.55",
+   "t":"• Wiring: choose your board – ESP32-S3 SuperMini (black) or ESP32-S3-Zero (blue); own plans for the Zero\n• New minimal plan: only DJI O4, one pan servo and 5 V"
+  },
   {
    "v":"4.0.54",
    "t":"• System: the Wi-Fi passwords (own hotspot, home Wi-Fi, phone hotspot) are now shown in plain text"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.35",
    "t":"• New: Pitch change at full yaw – the camera tilts by a set angle while it turns sideways (0° at the centre, full value at the yaw limit). Setup → axis table, 0 = off"
-  },
-  {
-   "v":"4.0.34",
-   "t":"• Travel limits now as Min / Max per axis, up to the full C-20T range: roll ±60°, pitch −105…+145°, yaw ±160°\n• The page shows the C-20T range next to each axis\n• Limits start at the full range after this update – set smaller values if cables are in the way"
   }
  ]
 }
