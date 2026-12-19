@@ -1,0 +1,22 @@
+### 424_navimon  –  2026-12-19 05:46:10
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+['board', 'core', 'coreAn', 'crash', 'dlPct', 'dlText', 'eg', 'fc', 'flk', 'funk', 'fz', 'geb', 'gebGemerkt', 'gebPhase', 'ghost', 'hg', 'ip', 'lat', 'lauf', 'lon', 'ls', 'mem', 'mt', 'navAkku', 'neustarts', 'orte', 'pos', 'rssi', 'sbLetzt', 'sd', 'ssid', 'upd', 'ver', 'wg', 'wlAbbr', 'wlw']
+05:46:10 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 10 s ago) |  |  | 
+05:46:22 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 22 s ago) |  |  | 
+05:46:34 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 34 s ago) |  |  | 
+05:46:46 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 46 s ago) |  |  | 
+05:46:59 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 58 s ago) |  |  | 
+05:47:11 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 70 s ago) |  |  | 
+05:47:23 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 83 s ago) |  |  | 
+05:47:35 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 95 s ago) |  |  | 
+05:47:47 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 107 s ago) |  |  | 
+05:47:59 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 119 s ago) |  |  | 
+05:48:11 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 131 s ago) |  |  | 
+05:48:23 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | all loaded · 17237 / 17237 · 0.0/s |  | 1 (last: reason 203, 143 s ago) |  |  | 
+05:48:36 |  |  | V2.56 WATCHDOG after 134 s · loop 10 · tile 0 load 22 dl 0/0 count 1 p | loading from internet · 17237 / 17237 · 0.0/s |  | 1 (last: reason 203, 155 s ago) |  |  | 
+05:48:48 |  |  | V2.56 WATCHDOG after 164 s · loop 14 · tile 0 load 22 dl 10/10 count 0 | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 4 s ago) |  |  | 
+05:49:00 |  |  | V2.56 WATCHDOG after 164 s · loop 14 · tile 0 load 22 dl 10/10 count 0 | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 16 s ago) |  |  | 
+05:49:12 |  |  | V2.56 WATCHDOG after 164 s · loop 14 · tile 0 load 22 dl 10/10 count 0 | all loaded · 14322 / 14322 · 0.0/s |  | 1 (last: reason 203, 28 s ago) |  |  | 
+
+### Exit-Code: 0
