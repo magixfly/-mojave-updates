@@ -1,0 +1,8 @@
+### 420_flchk  –  2026-12-19 05:38:11
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+crw-rw----+ 1 root plugdev 166, 0 Dec 19 05:38 /dev/ttyACM0
+#!/bin/bash
+cd ~/espbackup; curl -fsSLo fw.bin https://raw.githubusercontent.com/magixfly/-mojave-updates/$1/espnow/firmware/ESPNOW_V1.4_KOMPLETT_ab_0x0.bin && md5sum fw.bin && ~/.local/bin/esptool --port /dev/ttyACM0 --baud 921600 write-flash 0x0 fw.bin 2>&1 | tail -1
+
+### Exit-Code: 0
