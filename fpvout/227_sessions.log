@@ -1,0 +1,54 @@
+== 227_sessions on mojave-fpv, 2026-12-19 16:06:04, FPV V1.9.66 ==
+== WebRTC sessions, last 12 min (time, event)
+16:04:28 f7b8 is reading from path 'cam2', 1 track (H264)
+16:04:28 f7b8 closed: terminated
+16:04:28 9643 from 100.76.27.53:51795
+16:04:29 9643 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:04:29 9643 is reading from path 'cam', 1 track (H264)
+16:04:56 3d06 from 100.76.27.53:51798
+16:04:59 3d06 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:04:59 3d06 is reading from path 'cam', 1 track (H264)
+16:05:00 53bc from 100.76.27.53:51801
+16:05:01 9643 closed: peer connection closed
+16:05:01 53bc peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:01 53bc is reading from path 'cam2', 1 track (H264)
+16:05:01 3d7d from 100.76.27.53:51802
+16:05:01 b939 from 100.76.27.53:51804
+16:05:01 7193 from 100.76.27.53:51805
+16:05:01 3d7d peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:01 3d7d is reading from path 'cam2', 1 track (H264)
+16:05:01 b939 peer connection established, L=fd7a:115c:a1e0::7631:9c5c R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:01 b939 is reading from path 'cam', 1 track (H264)
+16:05:03 7193 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:03 7193 is reading from path 'cam3', 1 track (H264)
+16:05:08 7193 closed: peer connection closed
+16:05:08 3d7d closed: terminated
+16:05:08 b939 closed: terminated
+16:05:08 1568 from 100.76.27.53:51810
+16:05:08 c73a from 100.76.27.53:51811
+16:05:08 c73a peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:08 c73a is reading from path 'cam', 1 track (H264)
+16:05:08 1568 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:08 1568 is reading from path 'cam2', 1 track (H264)
+16:05:09 1568 closed: peer connection closed
+16:05:09 c73a closed: peer connection closed
+16:05:09 ef00 from 100.76.27.53:51812
+16:05:10 ef00 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:10 ef00 is reading from path 'cam2', 1 track (H264)
+16:05:12 ef00 closed: peer connection closed
+16:05:12 0124 from 100.76.27.53:51814
+16:05:12 0124 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:12 0124 is reading from path 'cam', 1 track (H264)
+16:05:16 53bc peer connection established, L=fe80::362e:8984:118f:8693 R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:17 3d06 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:36 53bc peer connection established, L=fe80::362e:8984:118f:8693 R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:37 3d06 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:56 53bc peer connection established, L=fe80::362e:8984:118f:8693 R=prflx fd7a:115c:a1e0::4a01:1bf8
+16:05:57 3d06 peer connection established, L=fe80::da3a:ddff:fe1e:e6bc R=prflx fd7a:115c:a1e0::4a01:1bf8
+== API: sessions now
+no API: Expecting value: line 1 column 1 (char 0)
+lo ::1/128;wlan0 fe80::da3a:ddff:fe1e:e6bc/64;tailscale0 fd7a:115c:a1e0::7631:9c5c/128;tailscale0 fe80::362e:8984:118f:8693/64;
+mtu 1280
+[100%] done
+
+== exit code 0, 0.4 s ==
