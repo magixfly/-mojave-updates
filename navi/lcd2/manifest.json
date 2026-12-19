@@ -1,10 +1,11 @@
 {
-  "fw": "V2.56",
+  "fw": "V2.57",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1391664,
-  "md5": "963c403b568ffd6d5d9f0f7632407878",
+  "groesse": 1371472,
+  "md5": "4aa4a655171abfdeb72062fc71a40e9a",
   "neu": [
+    "V2.57: fix for watchdog restarts every 1-3 min while checking the shared area list (long drive lines) - CPU is given back more often",
     "V2.56: \"Load first\" areas from the PC editor are loaded before everything else; at home the list is checked every minute; newest areas first",
     "V2.54: area list gives the SD/display bus back every 40 ms (watchdog restarts with a slow SD card); SD speed shown on the Navi page",
     "V2.53: settings (Wi-Fi etc.) also kept in the ESP memory - survive without SD card; SD error shown on the Navi page",
