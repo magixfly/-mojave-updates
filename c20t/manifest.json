@@ -1,9 +1,13 @@
 {
- "fw":"4.0.57",
- "file":"firmware/C20T_HeadTracking_V4.0.57.bin",
- "size":1490848,
- "md5":"283b09f0db661870e5571128bbad0dd5",
+ "fw":"4.0.58",
+ "file":"firmware/C20T_HeadTracking_V4.0.58.bin",
+ "size":1491872,
+ "md5":"28bcbac1c32bdd218cf507a49500677d",
  "notes":[
+  {
+   "v":"4.0.58",
+   "t":"• Wiring plan: new button Full screen / print – opens the plan on its own page, prints on one A4 sheet\n• On a PC the plan uses the full width of the window"
+  },
   {
    "v":"4.0.57",
    "t":"• Wiring plan: on a PC it now uses the full width of the window (up to 1200 px) – readable without zooming"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.38",
    "t":"• Fix: the wiring picture sometimes did not load – it now loads again by itself\n• iNav OSD: the sensitivity is always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
-  },
-  {
-   "v":"4.0.37",
-   "t":"• iNav OSD: the sensitivity is now always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
   }
  ]
 }
