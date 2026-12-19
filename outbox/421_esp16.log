@@ -1,0 +1,13 @@
+### 421_esp16  –  2026-12-19 05:40:36
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+fw16.bin: OK
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Wrote 1336352 bytes (827599 compressed) at 0x00000000 in 6.2 seconds (1712.1 kbit/s).
+Hash of data verified.
+Hard resetting via RTS pin...
+Running as unit: run-p1226799-i1226800.service; invocation ID: 07a42830cd7d42cf8a7b0b29118b9ab6
+{"err": "not found"}
+1226800 python3 /home/user1/Bodenstation/server.py
+
+### Exit-Code: 0
