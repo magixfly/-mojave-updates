@@ -1,0 +1,15 @@
+== 228_v1967 on mojave-fpv, 2026-12-19 16:08:40, FPV V1.9.66 ==
+== packet sizes before (RTP over RTSP, 4 s each)
+(no tcpdump)
+11:udpMaxPayloadSize: 1180
+VERSION = "V1.9.67"
+active active 
+cam 8 s: frame=  132
+cam2 8 s: frame=  241
+cam3 8 s: frame=   61
+      1 INF [path cam2] RTP packets are too big (1388 > 1168), remuxing them into smaller ones
+      1 INF [path cam3] RTP packets are too big (1388 > 1168), remuxing them into smaller ones
+== iPhone sessions after the change
+[100%] done
+
+== exit code 0, 136.8 s ==
