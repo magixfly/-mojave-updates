@@ -1,0 +1,35 @@
+== 226_iphone_lte on mojave-fpv, 2026-12-19 16:04:18, FPV V1.9.66 ==
+== tailscale
+100.74.156.91   mojave-fpv      thorsten@  linux    -                                                          
+100.76.27.53    iphone-xii      thorsten@  iOS      active; direct 46.124.202.14:60831, tx 97341288 rx 822376  
+100.101.199.46  nbl             thorsten@  windows  -                                                          
+pong from iphone-xii (100.76.27.53) via 46.124.202.14:60831 in 28ms
+paths: {"paths": ["cam", "mic", "cam2", "cam2s", "cam3", "cam3s"]}
+active active active 
+== cameras
+usb-Microsoft_Microsoft®_LifeCam_HD-3000-video-index0
+usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0
+0 : imx290 [1945x1097 12-bit RGGB] (/base/soc/i2c0mux/i2c@1/imx290@1a)
+cam 8 s: frame=  145
+cam2 8 s: frame=  211
+cam3 8 s: frame=   61
+== requests from the iPhone (100.76.27.53) in the last 30 min
+     18 INF [WebRTC] [session X] closed: peer connection closed
+      9 INF [WebRTC] [session X] is reading from path 'cam', 1 track (H264)
+      8 INF [WebRTC] [session X] is reading from path 'cam2', 1 track (H264)
+      5 INF [WebRTC] [session X] is reading from path 'cam3', 1 track (H264)
+      3 INF [WebRTC] [session X] peer connection established, local candidate: host/udp/fe80::da3a:ddff:fe1e:e6bc/8189, remote candidate: prflx/udp/fd7a:115c:a1e0::4a01:1
+      3 INF [WebRTC] [session X] peer connection established, local candidate: host/udp/fd7a:115c:a1e0::7631:9c5c/8189, remote candidate: prflx/udp/fd7a:115c:a1e0::4a01:1
+      3 INF [WebRTC] [session X] closed: terminated
+      2 INF [WebRTC] [session X] peer connection established, local candidate: host/udp/fe80::da3a:ddff:fe1e:e6bc/8189, remote candidate: prflx/udp/fd7a:115c:a1e0::4a01:1
+      2 INF [WebRTC] [session X] peer connection established, local candidate: host/udp/fd7a:115c:a1e0::7631:9c5c/8189, remote candidate: prflx/udp/fd7a:115c:a1e0::4a01:1
+      1 INF [WebRTC] [session X] peer connection established, local candidate: host/udp/fe80::da3a:ddff:fe1e:e6bc/8189, remote candidate: prflx/udp/fd7a:115c:a1e0::4a01:1
+bridge log lines with the iPhone: 0
+open TCP connections from the iPhone now: 8
+8:webrtc: yes
+9:webrtcAddress: :8889
+10:webrtcLocalUDPAddress: :8189
+drops: 246  temp temp=74.5'C throttled=0xe0000
+[100%] done
+
+== exit code 0, 11.5 s ==
