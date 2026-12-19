@@ -1,9 +1,13 @@
 {
- "fw":"4.0.55",
- "file":"firmware/C20T_HeadTracking_V4.0.55.bin",
- "size":1484144,
- "md5":"d39a6f1520c936020faafe5b3a9a2041",
+ "fw":"4.0.56",
+ "file":"firmware/C20T_HeadTracking_V4.0.56.bin",
+ "size":1490656,
+ "md5":"93ef3d3b228f7e050accfe720c2c0cb1",
  "notes":[
+  {
+   "v":"4.0.56",
+   "t":"• Wiring: one interactive plan instead of several pictures – choose the board (SuperMini / S3-Zero) and what is connected; only those wires are drawn\n• The plan follows the settings of the ESP32 and works without internet\n• New setting BOARD (only for the plan)"
+  },
   {
    "v":"4.0.55",
    "t":"• Wiring: choose your board – ESP32-S3 SuperMini (black) or ESP32-S3-Zero (blue); own plans for the Zero\n• New minimal plan: only DJI O4, one pan servo and 5 V"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.36",
    "t":"• Free assignment: choose what each switch position (up / middle / down, 2× up, 2× down) and each head gesture (tilt left, tilt right, shake, tap) does – tracking, zero point, FPV/Horizon, sensitivity, head gain, Wi-Fi\n• Sensitivity and head gain can now be changed by head gesture too (fixed values, next value, step up/down)\n• Wi-Fi can be switched off and on by switch or gesture, off automatically after a set time (System), or with a button; LED white = on, blue = off\n• Your previous switch and gesture settings are taken over automatically"
-  },
-  {
-   "v":"4.0.35",
-   "t":"• New: Pitch change at full yaw – the camera tilts by a set angle while it turns sideways (0° at the centre, full value at the yaw limit). Setup → axis table, 0 = off"
   }
  ]
 }
