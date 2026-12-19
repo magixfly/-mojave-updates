@@ -1,9 +1,13 @@
 {
- "fw":"4.0.56",
- "file":"firmware/C20T_HeadTracking_V4.0.56.bin",
- "size":1490656,
- "md5":"93ef3d3b228f7e050accfe720c2c0cb1",
+ "fw":"4.0.57",
+ "file":"firmware/C20T_HeadTracking_V4.0.57.bin",
+ "size":1490848,
+ "md5":"283b09f0db661870e5571128bbad0dd5",
  "notes":[
+  {
+   "v":"4.0.57",
+   "t":"• Wiring plan: on a PC it now uses the full width of the window (up to 1200 px) – readable without zooming"
+  },
   {
    "v":"4.0.56",
    "t":"• Wiring: one interactive plan instead of several pictures – choose the board (SuperMini / S3-Zero) and what is connected; only those wires are drawn\n• The plan follows the settings of the ESP32 and works without internet\n• New setting BOARD (only for the plan)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.37",
    "t":"• iNav OSD: the sensitivity is now always shown, also while tracking is off (HT OFF S-10)\n• New button “Save the current values”: keeps sensitivity, head gain and mode that were set by switch or head gesture (section “Values for the actions”)"
-  },
-  {
-   "v":"4.0.36",
-   "t":"• Free assignment: choose what each switch position (up / middle / down, 2× up, 2× down) and each head gesture (tilt left, tilt right, shake, tap) does – tracking, zero point, FPV/Horizon, sensitivity, head gain, Wi-Fi\n• Sensitivity and head gain can now be changed by head gesture too (fixed values, next value, step up/down)\n• Wi-Fi can be switched off and on by switch or gesture, off automatically after a set time (System), or with a button; LED white = on, blue = off\n• Your previous switch and gesture settings are taken over automatically"
   }
  ]
 }
