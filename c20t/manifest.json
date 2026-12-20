@@ -1,9 +1,13 @@
 {
- "fw":"4.0.84",
- "file":"firmware/C20T_HeadTracking_V4.0.84.bin",
- "size":1461712,
- "md5":"c983e562878d5fcfeda9dcfa6e63cd8c",
+ "fw":"4.0.85",
+ "file":"firmware/C20T_HeadTracking_V4.0.85.bin",
+ "size":1461728,
+ "md5":"bd20ae536d96e335110970dd37ca0f39",
  "notes":[
+  {
+   "v":"4.0.85",
+   "t":"• Model list on GitHub shows for every model whether it is for the C-20T gimbal or for servos"
+  },
   {
    "v":"4.0.84",
    "t":"• Download config: the file is now really called config_ht_<model name>.txt (was config.txt)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.64",
    "t":"• Firmware update moved to the top of the page (small line in the header); the card below is gone. New firmware is always looked for automatically\n• The web page loads about 3x faster: it is sent packed, and the browser keeps it until the next firmware\n• System: Wi-Fi power (transmit power) is back – 20 to 2 dBm, works at once\n• System: shows chip temperature, load and free memory of the ESP32\n• config.txt download is named config_ht_<profile>.txt"
-  },
-  {
-   "v":"4.0.62",
-   "t":"• Own icon (HT) in the browser tab and in bookmarks"
   }
  ]
 }

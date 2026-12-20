@@ -3,11 +3,13 @@
   {
    "name": "Funjet",
    "file": "Funjet.txt",
+   "out": "1 servo (pan)",
    "note": "Multiplex FunJet with one pan servo (300 degree servo); everything else like Mojave."
   },
   {
    "name": "Mojave",
    "file": "Mojave.txt",
+   "out": "C-20T gimbal",
    "note": "Reference model: Arrma Mojave with XF C-20T gimbal (settings of 20.12.2026)."
   }
  ]
