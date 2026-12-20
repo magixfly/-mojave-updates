@@ -1,0 +1,14 @@
+== 233_v1970 on mojave-fpv, 2026-12-20 10:43:11, FPV V1.9.69 ==
+VERSION = "V1.9.70"
+active active 
+[signal] beeper GPIO 16 passive piezo 2700 Hz, LED GPIO 26
+[signal] 'bad PWM micros'
+[signal] 'bad PWM micros'
+[signal] 'bad PWM micros'
+== test: a cockpit page connects for 4 s; pin 16 sampled as fast as possible
+before: [] samples/s 606334
+connected, beeps (start s, length s, Hz): [(0.01, 0.113, 2588), (0.29, 0.09, 2625), (0.54, 0.089, 2625)]
+LED pin 26 high in 100 % of the samples
+[100%] done
+
+== exit code 0, 20.3 s ==
