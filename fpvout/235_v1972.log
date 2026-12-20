@@ -1,0 +1,11 @@
+== 235_v1972 on mojave-fpv, 2026-12-20 10:59:13, FPV V1.9.71 ==
+VERSION = "V1.9.72"
+active active 
+/plan -> 200 text/html; charset=utf-8 4882 bytes
+/plan.svg -> 200 image/svg+xml 44339 bytes
+/plan.png -> 200 image/png 470954 bytes
+/ -> 200 text/html 204537 bytes
+link in the cockpit menu: 1
+[100%] done
+
+== exit code 0, 9.8 s ==
