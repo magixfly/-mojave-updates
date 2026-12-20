@@ -1,9 +1,13 @@
 {
- "fw":"4.0.85",
- "file":"firmware/C20T_HeadTracking_V4.0.85.bin",
- "size":1461728,
- "md5":"bd20ae536d96e335110970dd37ca0f39",
+ "fw":"4.0.86",
+ "file":"firmware/C20T_HeadTracking_V4.0.86.bin",
+ "size":1462592,
+ "md5":"abd8cbfbd78dcae7bf0043bd7e15aea1",
  "notes":[
+  {
+   "v":"4.0.86",
+   "t":"• iNav OSD: the pan angle in degrees is sent as pilot name (put the OSD element Pilot Name on the screen; switch under Status in the iNav OSD)"
+  },
   {
    "v":"4.0.85",
    "t":"• Model list on GitHub shows for every model whether it is for the C-20T gimbal or for servos"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.65",
    "t":"• Own hotspot off once the home Wi-Fi / phone hotspot is connected: it now stays off until the next power-on (battery change), also when the connection is lost. Emergency: BOOT button 3 s"
-  },
-  {
-   "v":"4.0.64",
-   "t":"• Firmware update moved to the top of the page (small line in the header); the card below is gone. New firmware is always looked for automatically\n• The web page loads about 3x faster: it is sent packed, and the browser keeps it until the next firmware\n• System: Wi-Fi power (transmit power) is back – 20 to 2 dBm, works at once\n• System: shows chip temperature, load and free memory of the ESP32\n• config.txt download is named config_ht_<profile>.txt"
   }
  ]
 }
