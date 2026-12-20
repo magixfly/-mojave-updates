@@ -1,6 +1,6 @@
-mojave-fpv remote maintenance, FPV V1.9.75
-time      2026-12-20 18:55:56 CET
-uptime    up 2 days, 20 hours, 36 minutes
+mojave-fpv remote maintenance, FPV V1.9.76
+time      2026-12-20 19:06:00 CET
+uptime    up 2 days, 20 hours, 46 minutes
 addresses 192.168.178.169 100.74.156.91 fd7a:115c:a1e0::7631:9c5c
 wifi      Optimus Prime
 tailscale 100.74.156.91
