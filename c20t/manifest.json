@@ -1,9 +1,13 @@
 {
- "fw":"4.0.70",
- "file":"firmware/C20T_HeadTracking_V4.0.70.bin",
+ "fw":"4.0.71",
+ "file":"firmware/C20T_HeadTracking_V4.0.71.bin",
  "size":1458208,
- "md5":"37e88036726822e5d6f46ca3935ac3fe",
+ "md5":"25655c83d2936cecdee7879298a2b201",
  "notes":[
+  {
+   "v":"4.0.71",
+   "t":"• Status LED: red and green were swapped on the blue ESP32-S3-Zero – fixed (green = all there)"
+  },
   {
    "v":"4.0.70",
    "t":"• O4 air unit dot: the O4 is now also recognised while the goggles are off (test – please check: O4 unplugged must show red)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.50",
    "t":"• System → config.txt: new button Upload file – put a saved config.txt back on the ESP32 from the phone or PC (also onto a new ESP32)\n• Download and Upload file are now next to each other at the top of that section"
-  },
-  {
-   "v":"4.0.49",
-   "t":"• Status LED now also works on the ESP32-S3-Zero board (LED on pin 21) – no setting needed\n• Fix: on the ESP32-S3-Zero red and green were swapped (red was shown although everything was fine)"
   }
  ]
 }
