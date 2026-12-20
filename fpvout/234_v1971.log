@@ -1,0 +1,12 @@
+== 234_v1971 on mojave-fpv, 2026-12-20 10:44:28, FPV V1.9.70 ==
+VERSION = "V1.9.71"
+active active 
+== test: a cockpit page connects for 4 s; pin 16 sampled as fast as possible
+before: [] samples/s 630786
+connected, beeps (start s, length s, Hz): [(0.01, 0.126, 2568), (0.26, 0.125, 2622), (0.51, 0.124, 2590)]
+LED pin 26 high in 100 % of the samples
+[100%] done
+after: pin 16 = op -- pd | lo 
+      1 [signal] beeper GPIO 16 passive piezo 2700 Hz, LED GPIO 26
+
+== exit code 0, 27.0 s ==
