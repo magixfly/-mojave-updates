@@ -1,9 +1,13 @@
 {
- "fw":"4.0.79",
- "file":"firmware/C20T_HeadTracking_V4.0.79.bin",
- "size":1462176,
- "md5":"1f3d8bd125d104546caceae83720d272",
+ "fw":"4.0.80",
+ "file":"firmware/C20T_HeadTracking_V4.0.80.bin",
+ "size":1462240,
+ "md5":"8fd1326f88d322b2ef7b66d8ced021f0",
  "notes":[
+  {
+   "v":"4.0.80",
+   "t":"• The button Set measured values is now on the page under Advanced (no longer in the header)"
+  },
   {
    "v":"4.0.79",
    "t":"• The measured values are now the standard on a new ESP32: FPV sensitivity −10 (least camera shake) and Wi-Fi power 11 dBm\n• Header: new button Measured values – sets only these two values, everything else stays"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.58",
    "t":"• Wiring plan: new button Full screen / print – opens the plan on its own page, prints on one A4 sheet\n• On a PC the plan uses the full width of the window"
-  },
-  {
-   "v":"4.0.57",
-   "t":"• Wiring plan: on a PC it now uses the full width of the window (up to 1200 px) – readable without zooming"
   }
  ]
 }
