@@ -1,0 +1,11 @@
+== 231_gpio_tools on mojave-fpv, 2026-12-20 10:33:53, FPV V1.9.68 ==
+lgpio ok
+gpiozero ok
+/usr/bin/pinctrl /usr/bin/gpioset 
+26: ip    pd | lo // GPIO26 = input
+0
+root
+
+[100%] done
+
+== exit code 0, 0.9 s ==
