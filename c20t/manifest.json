@@ -1,9 +1,13 @@
 {
- "fw":"4.0.65",
- "file":"firmware/C20T_HeadTracking_V4.0.65.bin",
- "size":1456352,
- "md5":"42a38b10b00c5b97b8287e5da0b5e3bc",
+ "fw":"4.0.66",
+ "file":"firmware/C20T_HeadTracking_V4.0.66.bin",
+ "size":1456384,
+ "md5":"45b2ceb238bdfc5f9ca9c940a49f48fb",
  "notes":[
+  {
+   "v":"4.0.66",
+   "t":"• Header line also shows what is active: own hotspot rule and Wi-Fi off after … min"
+  },
   {
    "v":"4.0.65",
    "t":"• Own hotspot off once the home Wi-Fi / phone hotspot is connected: it now stays off until the next power-on (battery change), also when the connection is lost. Emergency: BOOT button 3 s"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.45",
    "t":"• Rescue: hold the BOOT button on the ESP32 for 3 seconds while it is running – Wi-Fi and the own hotspot come on and stay on until the next restart\n• Commands over the USB cable (status, config, set, rescue)\n• System shows a warning when the last start was caused by a supply voltage that was too low"
-  },
-  {
-   "v":"4.0.44",
-   "t":"• New (System): “Show Wi-Fi networks nearby” – pick the home Wi-Fi or phone hotspot from a list instead of typing the name\n• iPhone: the page no longer zooms in and shifts when a field is tapped\n• Save bar no longer lets the text behind it shine through"
   }
  ]
 }
