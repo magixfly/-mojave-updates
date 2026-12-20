@@ -1,0 +1,14 @@
+{
+ "models": [
+  {
+   "name": "Standard - 2 servos",
+   "file": "Standard_-_2_servos.txt",
+   "note": "Factory values for two normal servos (pan on GPIO8, tilt on GPIO9) instead of the gimbal."
+  },
+  {
+   "name": "Standard - C-20T gimbal",
+   "file": "Standard_-_C-20T_gimbal.txt",
+   "note": "Factory values for the XF C-20T gimbal: tracking starts off, FPV sensitivity -10, no switch."
+  }
+ ]
+}

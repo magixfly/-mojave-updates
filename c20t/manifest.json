@@ -1,9 +1,13 @@
 {
- "fw":"4.0.81",
- "file":"firmware/C20T_HeadTracking_V4.0.81.bin",
- "size":1465200,
- "md5":"77acaaad2a5fdbe90c2d69178a58eccb",
+ "fw":"4.0.82",
+ "file":"firmware/C20T_HeadTracking_V4.0.82.bin",
+ "size":1460448,
+ "md5":"0f01afdaa7dc3a05a95d1a6ae30546df",
  "notes":[
+  {
+   "v":"4.0.82",
+   "t":"• One model per ESP32: the profile list on the ESP32 is gone. New card Model – ready-made models are loaded from GitHub (this phone or PC needs internet)\n• Download config / Upload config are simple again: one file with everything of this ESP32\n• Models never change Wi-Fi settings, LED colour order or board type"
+  },
   {
    "v":"4.0.81",
    "t":"• Download config now saves everything in one file: the device settings and all models (profiles)\n• Upload config shows what is in the file – tick the device settings and the models you want on this ESP32"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.60",
    "t":"• Header line fixed: shows the real address in the home Wi-Fi and whether the own hotspot is on or off (it always showed 192.168.4.1 and a stray number after the network name)"
-  },
-  {
-   "v":"4.0.59",
-   "t":"• Wiring plan: new option Supply has 6 V – shows two diodes 1N4007 in series in the plus wire (6 V becomes about 4.6 V for the ESP32)"
   }
  ]
 }
