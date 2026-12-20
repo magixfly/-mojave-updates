@@ -1,9 +1,13 @@
 {
- "fw":"4.0.71",
- "file":"firmware/C20T_HeadTracking_V4.0.71.bin",
+ "fw":"4.0.72",
+ "file":"firmware/C20T_HeadTracking_V4.0.72.bin",
  "size":1458208,
- "md5":"25655c83d2936cecdee7879298a2b201",
+ "md5":"ae6c5b3a2d92d13a0679e29fa1c09dd4",
  "notes":[
+  {
+   "v":"4.0.72",
+   "t":"• Status LED: red and green were swapped on the blue ESP32-S3-Zero – fixed (green = all there)\n• Profiles: example name is now Funjet"
+  },
   {
    "v":"4.0.71",
    "t":"• Status LED: red and green were swapped on the blue ESP32-S3-Zero – fixed (green = all there)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.51",
    "t":"• System: shows whether the home Wi-Fi / phone hotspot is connected – and if not, why (not found, password refused, router refused, signal too weak)\n• New button Connect now\n• Saved networks are now also tried while a phone is on the own hotspot (once a minute); a try lasts 12 s"
-  },
-  {
-   "v":"4.0.50",
-   "t":"• System → config.txt: new button Upload file – put a saved config.txt back on the ESP32 from the phone or PC (also onto a new ESP32)\n• Download and Upload file are now next to each other at the top of that section"
   }
  ]
 }
