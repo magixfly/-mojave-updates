@@ -1,9 +1,13 @@
 {
- "fw":"4.0.80",
- "file":"firmware/C20T_HeadTracking_V4.0.80.bin",
- "size":1462240,
- "md5":"8fd1326f88d322b2ef7b66d8ced021f0",
+ "fw":"4.0.81",
+ "file":"firmware/C20T_HeadTracking_V4.0.81.bin",
+ "size":1465200,
+ "md5":"77acaaad2a5fdbe90c2d69178a58eccb",
  "notes":[
+  {
+   "v":"4.0.81",
+   "t":"• Download config now saves everything in one file: the device settings and all models (profiles)\n• Upload config shows what is in the file – tick the device settings and the models you want on this ESP32"
+  },
   {
    "v":"4.0.80",
    "t":"• The button Set measured values is now on the page under Advanced (no longer in the header)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.59",
    "t":"• Wiring plan: new option Supply has 6 V – shows two diodes 1N4007 in series in the plus wire (6 V becomes about 4.6 V for the ESP32)"
-  },
-  {
-   "v":"4.0.58",
-   "t":"• Wiring plan: new button Full screen / print – opens the plan on its own page, prints on one A4 sheet\n• On a PC the plan uses the full width of the window"
   }
  ]
 }

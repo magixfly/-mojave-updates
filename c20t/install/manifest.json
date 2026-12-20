@@ -1,6 +1,6 @@
 {
  "name": "C-20T Head Tracking",
- "version": "4.0.80",
+ "version": "4.0.81",
  "new_install_prompt_erase": true,
  "builds": [
   {
