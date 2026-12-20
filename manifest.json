@@ -1,8 +1,8 @@
 {
- "fw": "V2.117",
- "fwDatei": "firmware/Core_V2.117.bin",
- "fwGroesse": 2076048,
- "fwMd5": "2b98e30d7f090557a48d623b201c024a",
+ "fw": "V2.118",
+ "fwDatei": "firmware/Core_V2.118.bin",
+ "fwGroesse": 2077232,
+ "fwMd5": "62aff03739d836931d8e040d4aad30f7",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.118",
+   "t": [
+    "Wi-Fi: new setting Wi-Fi power (2–20 dBm) – lower power disturbs the head tracker ESP and GPS less"
+   ]
+  },
+  {
    "v": "V2.117",
    "t": [
     "Battery page: entries can be deleted (button Delete, press twice) – deleted entries are no longer shown or counted"
@@ -169,12 +175,6 @@
    "v": "V2.104",
    "t": [
     "Display settings: clearer text – Disable display (nothing is sent to it)"
-   ]
-  },
-  {
-   "v": "V2.103",
-   "t": [
-    "Display off (Status tile) is now completely off: no start screen, no update screen, no battery warning on the display – the display lines stay silent"
    ]
   }
  ]

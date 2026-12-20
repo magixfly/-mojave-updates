@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.118",
+  "t": [
+   "Wi-Fi: new setting Wi-Fi power (2–20 dBm) – lower power disturbs the head tracker ESP and GPS less"
+  ]
+ },
+ {
   "v": "V2.117",
   "t": [
    "Battery page: entries can be deleted (button Delete, press twice) – deleted entries are no longer shown or counted"
