@@ -1,8 +1,8 @@
 {
- "fw": "V2.118",
- "fwDatei": "firmware/Core_V2.118.bin",
- "fwGroesse": 2077232,
- "fwMd5": "62aff03739d836931d8e040d4aad30f7",
+ "fw": "V2.119",
+ "fwDatei": "firmware/Core_V2.119.bin",
+ "fwGroesse": 2079216,
+ "fwMd5": "081b9db7c2b7d690b9e14187d7716ee7",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.119",
+   "t": [
+    "Rescue: hold the BOOT button for 3 s – Core hotspot and Wi-Fi on at full power until power off (described on the System page). Wi-Fi passwords are shown in plain text"
+   ]
+  },
+  {
    "v": "V2.118",
    "t": [
     "Wi-Fi: new setting Wi-Fi power (2–20 dBm) – lower power disturbs the head tracker ESP and GPS less"
@@ -169,12 +175,6 @@
    "v": "V2.105",
    "t": [
     "Display settings: switch is now simply Display on/off (off = nothing is sent to the display)"
-   ]
-  },
-  {
-   "v": "V2.104",
-   "t": [
-    "Display settings: clearer text – Disable display (nothing is sent to it)"
    ]
   }
  ]

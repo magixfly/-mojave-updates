@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.119",
+  "t": [
+   "Rescue: hold the BOOT button for 3 s – Core hotspot and Wi-Fi on at full power until power off (described on the System page). Wi-Fi passwords are shown in plain text"
+  ]
+ },
+ {
   "v": "V2.118",
   "t": [
    "Wi-Fi: new setting Wi-Fi power (2–20 dBm) – lower power disturbs the head tracker ESP and GPS less"
