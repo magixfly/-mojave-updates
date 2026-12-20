@@ -1,0 +1,5 @@
+== 255_check on mojave-fpv, 2026-12-20 21:20:30, FPV V1.9.89 ==
+status pi: None
+t0: {"ok": true, "have": true, "size": 23308150, "t0": 1.0}
+
+== exit code 0, 0.1 s ==
