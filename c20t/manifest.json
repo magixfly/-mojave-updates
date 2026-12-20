@@ -1,9 +1,13 @@
 {
- "fw":"4.0.83",
- "file":"firmware/C20T_HeadTracking_V4.0.83.bin",
- "size":1461472,
- "md5":"3c62b6312564efc8bc35e43f48ca596b",
+ "fw":"4.0.84",
+ "file":"firmware/C20T_HeadTracking_V4.0.84.bin",
+ "size":1461712,
+ "md5":"c983e562878d5fcfeda9dcfa6e63cd8c",
  "notes":[
+  {
+   "v":"4.0.84",
+   "t":"• Download config: the file is now really called config_ht_<model name>.txt (was config.txt)"
+  },
   {
    "v":"4.0.83",
    "t":"• Factory values are now the settings of the reference model (Mojave with C-20T gimbal); the button under Advanced is called Set reference values\n• The own hotspot is always called ht-<model name>\n• Models Mojave and Funjet are on GitHub (card Model)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.62",
    "t":"• Own icon (HT) in the browser tab and in bookmarks"
-  },
-  {
-   "v":"4.0.61",
-   "t":"• Header line: Wi-Fi reception live in dBm and % (as on the Mojave Core)"
   }
  ]
 }
