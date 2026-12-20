@@ -1,14 +1,14 @@
 {
  "models": [
   {
-   "name": "Standard - 2 servos",
-   "file": "Standard_-_2_servos.txt",
-   "note": "Factory values for two normal servos (pan on GPIO8, tilt on GPIO9) instead of the gimbal."
+   "name": "Funjet",
+   "file": "Funjet.txt",
+   "note": "Multiplex FunJet with one pan servo (300 degree servo); everything else like Mojave."
   },
   {
-   "name": "Standard - C-20T gimbal",
-   "file": "Standard_-_C-20T_gimbal.txt",
-   "note": "Factory values for the XF C-20T gimbal: tracking starts off, FPV sensitivity -10, no switch."
+   "name": "Mojave",
+   "file": "Mojave.txt",
+   "note": "Reference model: Arrma Mojave with XF C-20T gimbal (settings of 20.12.2026)."
   }
  ]
 }

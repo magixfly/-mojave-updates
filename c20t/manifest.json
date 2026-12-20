@@ -1,9 +1,13 @@
 {
- "fw":"4.0.82",
- "file":"firmware/C20T_HeadTracking_V4.0.82.bin",
- "size":1460448,
- "md5":"0f01afdaa7dc3a05a95d1a6ae30546df",
+ "fw":"4.0.83",
+ "file":"firmware/C20T_HeadTracking_V4.0.83.bin",
+ "size":1461472,
+ "md5":"3c62b6312564efc8bc35e43f48ca596b",
  "notes":[
+  {
+   "v":"4.0.83",
+   "t":"• Factory values are now the settings of the reference model (Mojave with C-20T gimbal); the button under Advanced is called Set reference values\n• The own hotspot is always called ht-<model name>\n• Models Mojave and Funjet are on GitHub (card Model)"
+  },
   {
    "v":"4.0.82",
    "t":"• One model per ESP32: the profile list on the ESP32 is gone. New card Model – ready-made models are loaded from GitHub (this phone or PC needs internet)\n• Download config / Upload config are simple again: one file with everything of this ESP32\n• Models never change Wi-Fi settings, LED colour order or board type"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.61",
    "t":"• Header line: Wi-Fi reception live in dBm and % (as on the Mojave Core)"
-  },
-  {
-   "v":"4.0.60",
-   "t":"• Header line fixed: shows the real address in the home Wi-Fi and whether the own hotspot is on or off (it always showed 192.168.4.1 and a stray number after the network name)"
   }
  ]
 }
