@@ -1,9 +1,13 @@
 {
- "fw":"4.0.78",
- "file":"firmware/C20T_HeadTracking_V4.0.78.bin",
- "size":1462000,
- "md5":"d93078ee61edc1c5edc5cde497b93e63",
+ "fw":"4.0.79",
+ "file":"firmware/C20T_HeadTracking_V4.0.79.bin",
+ "size":1462176,
+ "md5":"1f3d8bd125d104546caceae83720d272",
  "notes":[
+  {
+   "v":"4.0.79",
+   "t":"• The measured values are now the standard on a new ESP32: FPV sensitivity −10 (least camera shake) and Wi-Fi power 11 dBm\n• Header: new button Measured values – sets only these two values, everything else stays"
+  },
   {
    "v":"4.0.78",
    "t":"• New: guided set-up for tap and tilt (Advanced → Head gestures). Own page with a short guide and a Start button; the ESP32 measures your taps and tilts, the steps are read aloud, and a summary shows the new values to take over"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.57",
    "t":"• Wiring plan: on a PC it now uses the full width of the window (up to 1200 px) – readable without zooming"
-  },
-  {
-   "v":"4.0.56",
-   "t":"• Wiring: one interactive plan instead of several pictures – choose the board (SuperMini / S3-Zero) and what is connected; only those wires are drawn\n• The plan follows the settings of the ESP32 and works without internet\n• New setting BOARD (only for the plan)"
   }
  ]
 }
