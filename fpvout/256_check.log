@@ -1,0 +1,4 @@
+== 256_check on mojave-fpv, 2026-12-20 21:21:37, FPV V1.9.89 ==
+pi: {'temp': 75, 'cpu': 25, 'free_gb': 52.5}
+
+== exit code 0, 1.1 s ==
