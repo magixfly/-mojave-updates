@@ -1,0 +1,13 @@
+== 232_v1969 on mojave-fpv, 2026-12-20 10:36:35, FPV V1.9.68 ==
+12:api: yes 13:apiAddress: 127.0.0.1:9997 
+VERSION = "V1.9.69"
+active active 
+[signal] beeper GPIO 16, LED GPIO 26
+API: 200  pins idle: 16=op -- pd | l 26=op -- pd | l
+== test: a cockpit page connects for 6 s (pin levels sampled)
+before: beeper high in 0 of 45 samples, LED high in 0
+connected: beeps start at [0.03, 0.28, 0.52] s; LED high in 269 of 269 samples
+after leaving: LED goes off at 5.02 s; beeps: []
+[100%] done
+
+== exit code 0, 27.2 s ==
