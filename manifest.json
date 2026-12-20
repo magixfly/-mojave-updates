@@ -1,8 +1,8 @@
 {
- "fw": "V2.116",
- "fwDatei": "firmware/Core_V2.116.bin",
- "fwGroesse": 2075744,
- "fwMd5": "49deb63ebab19af95d3366411e4facd3",
+ "fw": "V2.117",
+ "fwDatei": "firmware/Core_V2.117.bin",
+ "fwGroesse": 2076048,
+ "fwMd5": "2b98e30d7f090557a48d623b201c024a",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.117",
+   "t": [
+    "Battery page: entries can be deleted (button Delete, press twice) – deleted entries are no longer shown or counted"
+   ]
+  },
+  {
    "v": "V2.116",
    "t": [
     "System page: card GPS test (Radio off 10 min) removed"
@@ -169,13 +175,6 @@
    "v": "V2.103",
    "t": [
     "Display off (Status tile) is now completely off: no start screen, no update screen, no battery warning on the display – the display lines stay silent"
-   ]
-  },
-  {
-   "v": "V2.102",
-   "t": [
-    "The web page no longer searches for updates by itself when it is opened – only the button Check for updates",
-    "GPS settings card only talks to the Core for a few seconds after opening or saving"
    ]
   }
  ]

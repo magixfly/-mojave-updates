@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.117",
+  "t": [
+   "Battery page: entries can be deleted (button Delete, press twice) – deleted entries are no longer shown or counted"
+  ]
+ },
+ {
   "v": "V2.116",
   "t": [
    "System page: card GPS test (Radio off 10 min) removed"
