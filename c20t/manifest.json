@@ -1,9 +1,13 @@
 {
- "fw":"4.0.86",
- "file":"firmware/C20T_HeadTracking_V4.0.86.bin",
- "size":1462592,
- "md5":"abd8cbfbd78dcae7bf0043bd7e15aea1",
+ "fw":"4.0.88",
+ "file":"firmware/C20T_HeadTracking_V4.0.88.bin",
+ "size":1462816,
+ "md5":"e9a20cffdfd7660d761c3a21f88ba032",
  "notes":[
+  {
+   "v":"4.0.88",
+   "t":"• iNav OSD: no leftover letters behind the pan angle or the status any more\n• Pan angle right-aligned (PAN +140 / PAN   +4)\n• OSD update rate adjustable, 2 to 20 per second (new: 10, was 4)"
+  },
   {
    "v":"4.0.86",
    "t":"• iNav OSD: the pan angle in degrees is sent as pilot name (put the OSD element Pilot Name on the screen; switch under Status in the iNav OSD)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.66",
    "t":"• Header line also shows what is active: own hotspot rule and Wi-Fi off after … min"
-  },
-  {
-   "v":"4.0.65",
-   "t":"• Own hotspot off once the home Wi-Fi / phone hotspot is connected: it now stays off until the next power-on (battery change), also when the connection is lost. Emergency: BOOT button 3 s"
   }
  ]
 }
