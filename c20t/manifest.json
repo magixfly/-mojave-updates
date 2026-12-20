@@ -1,9 +1,13 @@
 {
- "fw":"4.0.66",
- "file":"firmware/C20T_HeadTracking_V4.0.66.bin",
- "size":1456384,
- "md5":"45b2ceb238bdfc5f9ca9c940a49f48fb",
+ "fw":"4.0.67",
+ "file":"firmware/C20T_HeadTracking_V4.0.67.bin",
+ "size":1456064,
+ "md5":"2459860eccc6a2ecffa50c9109a1efec",
  "notes":[
+  {
+   "v":"4.0.67",
+   "t":"• The header line stays visible at the top while scrolling (and is more compact)\n• Own hotspot: now always off once the ESP32 has joined a Wi-Fi, until the next power-on – the checkbox is gone\n• Header shows what is active: own hotspot rule and Wi-Fi off after … min"
+  },
   {
    "v":"4.0.66",
    "t":"• Header line also shows what is active: own hotspot rule and Wi-Fi off after … min"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.46",
    "t":"• New (Setup): after power-on the camera stays fixed in the rest position until tracking is switched on\n• New (Setup): switching tracking on also sets the zero point – look straight ahead while doing it\n• Both are on by default and can be switched off under Setup\n• Rescue: hold the BOOT button for 3 seconds = Wi-Fi and hotspot on"
-  },
-  {
-   "v":"4.0.45",
-   "t":"• Rescue: hold the BOOT button on the ESP32 for 3 seconds while it is running – Wi-Fi and the own hotspot come on and stay on until the next restart\n• Commands over the USB cable (status, config, set, rescue)\n• System shows a warning when the last start was caused by a supply voltage that was too low"
   }
  ]
 }
