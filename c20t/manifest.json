@@ -1,9 +1,13 @@
 {
- "fw":"4.0.76",
- "file":"firmware/C20T_HeadTracking_V4.0.76.bin",
- "size":1458128,
- "md5":"5203598935458553d2bde8a5dcbb7a4c",
+ "fw":"4.0.77",
+ "file":"firmware/C20T_HeadTracking_V4.0.77.bin",
+ "size":1458112,
+ "md5":"40425ebd74d5866dcf01ebf83e68eac8",
  "notes":[
+  {
+   "v":"4.0.77",
+   "t":"• Shorter main page: Head gestures and Values for the actions are now folded in under Advanced\n• The section config.txt – backup and restore is removed (buttons are at the top)"
+  },
   {
    "v":"4.0.76",
    "t":"• Advanced: the section config.txt – backup and restore is removed; Download config and Upload config are at the top of the page"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.55",
    "t":"• Wiring: choose your board – ESP32-S3 SuperMini (black) or ESP32-S3-Zero (blue); own plans for the Zero\n• New minimal plan: only DJI O4, one pan servo and 5 V"
-  },
-  {
-   "v":"4.0.54",
-   "t":"• System: the Wi-Fi passwords (own hotspot, home Wi-Fi, phone hotspot) are now shown in plain text"
   }
  ]
 }
