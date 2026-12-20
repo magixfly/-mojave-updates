@@ -1,0 +1,13 @@
+== 236_v1973 on mojave-fpv, 2026-12-20 11:07:23, FPV V1.9.72 ==
+VERSION = "V1.9.73"
+active active 
+/plan -> 200 text/html; charset=utf-8 7485 bytes
+/plan.svg -> 200 image/svg+xml 47047 bytes
+/plan.png -> 200 image/png 470626 bytes
+/api/plan -> 200 application/json; charset=utf-8 96 bytes
+link in the cockpit menu: 1
+[100%] done
+as set on this Pi: {"fc": true, "piezo": true, "led": true, "usb": true, "lte": true, "filter": false, "ir": false}
+part switches on the page: 7
+
+== exit code 0, 8.4 s ==
