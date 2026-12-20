@@ -1,0 +1,7 @@
+== 240_v1975 on mojave-fpv, 2026-12-20 18:14:09, FPV V1.9.74 ==
+VERSION = "V1.9.75"
+active active 
+page: PAGE_V = "V1.9.75"  rule: 1
+[100%] done
+
+== exit code 0, 8.7 s ==
