@@ -1,0 +1,9 @@
+== 242_v1977 on mojave-fpv, 2026-12-20 19:41:08, FPV V1.9.76 ==
+VERSION = "V1.9.77"
+active active 
+{'v': 'V1.9.77', 'control_enable': 1, 'control_mode': 'msp_rx', 'fc_ok': False, 'touch_speed_kmh': 7, 'touch_throttle_pct': 20, 'touch_arm_channel': 5, 'touch_brake_pct': None, 'steer_channel': 4, 'throttle_channel': 1}
+settings page: 200 group 'Touch control': False
+cockpit: keys button True | key logic True
+[100%] done
+
+== exit code 0, 11.2 s ==
