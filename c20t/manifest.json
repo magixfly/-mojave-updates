@@ -1,9 +1,13 @@
 {
- "fw":"4.0.68",
- "file":"firmware/C20T_HeadTracking_V4.0.68.bin",
- "size":1456752,
- "md5":"2f182964d5242031348855a2b2b0902f",
+ "fw":"4.0.69",
+ "file":"firmware/C20T_HeadTracking_V4.0.69.bin",
+ "size":1457600,
+ "md5":"11f3413fb8b9a9ef1651308dc43d4794",
  "notes":[
+  {
+   "v":"4.0.69",
+   "t":"• Header: three dots show what is there – Goggles, O4 air unit, Gimbal (green = there, red = missing)\n• Status LED new: green = goggles, O4 and gimbal there · red = gimbal missing · blue = O4 missing · yellow = goggles missing · purple = switch set but no receiver signal"
+  },
   {
    "v":"4.0.68",
    "t":"• System: the own hotspot can now be switched off completely (untick Own hotspot of the ESP32). Emergency: BOOT button 3 s"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.48",
    "t":"• Fix: away from home the own hotspot was hardly usable, because the ESP32 kept searching for the saved home Wi-Fi / phone hotspot. It now searches for 9 seconds, then pauses 30 seconds, and does not search at all while a phone is connected to its hotspot\n• System: hint for the iPhone hotspot (Maximize Compatibility, 2.4 GHz)"
-  },
-  {
-   "v":"4.0.47",
-   "t":"• New (Setup): the zero point is set by itself as soon as head data arrives after power-on – the camera no longer starts crooked\n• After power-on the camera stays fixed until tracking is switched on; switching tracking on sets the zero point again\n• Rescue: hold the BOOT button for 3 seconds = Wi-Fi and hotspot on"
   }
  ]
 }
