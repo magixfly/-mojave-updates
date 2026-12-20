@@ -1,9 +1,13 @@
 {
- "fw":"4.0.64",
- "file":"firmware/C20T_HeadTracking_V4.0.64.bin",
- "size":1456192,
- "md5":"bf687dd7dd27214913500603eee5d50e",
+ "fw":"4.0.65",
+ "file":"firmware/C20T_HeadTracking_V4.0.65.bin",
+ "size":1456352,
+ "md5":"42a38b10b00c5b97b8287e5da0b5e3bc",
  "notes":[
+  {
+   "v":"4.0.65",
+   "t":"• Own hotspot off once the home Wi-Fi / phone hotspot is connected: it now stays off until the next power-on (battery change), also when the connection is lost. Emergency: BOOT button 3 s"
+  },
   {
    "v":"4.0.64",
    "t":"• Firmware update moved to the top of the page (small line in the header); the card below is gone. New firmware is always looked for automatically\n• The web page loads about 3x faster: it is sent packed, and the browser keeps it until the next firmware\n• System: Wi-Fi power (transmit power) is back – 20 to 2 dBm, works at once\n• System: shows chip temperature, load and free memory of the ESP32\n• config.txt download is named config_ht_<profile>.txt"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.44",
    "t":"• New (System): “Show Wi-Fi networks nearby” – pick the home Wi-Fi or phone hotspot from a list instead of typing the name\n• iPhone: the page no longer zooms in and shifts when a field is tapped\n• Save bar no longer lets the text behind it shine through"
-  },
-  {
-   "v":"4.0.43",
-   "t":"• iPhone: the page no longer zooms in and shifts sideways when a field is tapped\n• System: Wi-Fi settings in a clearer order, shorter texts\n• More space at the bottom of the page"
   }
  ]
 }
