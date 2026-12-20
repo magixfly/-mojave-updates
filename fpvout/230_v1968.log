@@ -1,0 +1,9 @@
+== 230_v1968 on mojave-fpv, 2026-12-20 03:24:44, FPV V1.9.67 ==
+[20%] package ok
+[50%] files copied (video keeps running)
+VERSION = "V1.9.68"
+active active active 
+[80%] icon in cockpit page: 1  (1 = ok, port 8080)
+[100%] done
+
+== exit code 0, 9.9 s ==
