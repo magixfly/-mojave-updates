@@ -1,9 +1,13 @@
 {
- "fw":"4.0.61",
- "file":"firmware/C20T_HeadTracking_V4.0.61.bin",
- "size":1492576,
- "md5":"6c412db78af10ec045f9034087aae815",
+ "fw":"4.0.62",
+ "file":"firmware/C20T_HeadTracking_V4.0.62.bin",
+ "size":1493200,
+ "md5":"cf6349ebe3b040443934e1e9cfbb88cc",
  "notes":[
+  {
+   "v":"4.0.62",
+   "t":"• Own icon (HT) in the browser tab and in bookmarks"
+  },
   {
    "v":"4.0.61",
    "t":"• Header line: Wi-Fi reception live in dBm and % (as on the Mojave Core)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.42",
    "t":"• Web page: more space at the bottom, so the last lines are no longer hidden behind the Save bar"
-  },
-  {
-   "v":"4.0.41",
-   "t":"• Wiring: both pictures are shown (C-20T gimbal and servos), loaded from GitHub\n• New (System): own hotspot off while connected to the home Wi-Fi / phone hotspot; Wi-Fi transmit power adjustable; reception from the router is shown\n• iNav OSD: the sensitivity is always shown · new button “Save the current values”"
   }
  ]
 }
