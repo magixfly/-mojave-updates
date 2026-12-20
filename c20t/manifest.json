@@ -1,9 +1,13 @@
 {
- "fw":"4.0.60",
- "file":"firmware/C20T_HeadTracking_V4.0.60.bin",
- "size":1492496,
- "md5":"200da712567af10ff6f4a45777837ea3",
+ "fw":"4.0.61",
+ "file":"firmware/C20T_HeadTracking_V4.0.61.bin",
+ "size":1492576,
+ "md5":"6c412db78af10ec045f9034087aae815",
  "notes":[
+  {
+   "v":"4.0.61",
+   "t":"• Header line: Wi-Fi reception live in dBm and % (as on the Mojave Core)"
+  },
   {
    "v":"4.0.60",
    "t":"• Header line fixed: shows the real address in the home Wi-Fi and whether the own hotspot is on or off (it always showed 192.168.4.1 and a stray number after the network name)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.41",
    "t":"• Wiring: both pictures are shown (C-20T gimbal and servos), loaded from GitHub\n• New (System): own hotspot off while connected to the home Wi-Fi / phone hotspot; Wi-Fi transmit power adjustable; reception from the router is shown\n• iNav OSD: the sensitivity is always shown · new button “Save the current values”"
-  },
-  {
-   "v":"4.0.40",
-   "t":"• New (System): own hotspot off while connected to the home Wi-Fi / phone hotspot – less radio traffic next to another ESP32\n• New (System): Wi-Fi transmit power adjustable; the reception from the router is shown\n• Wiring picture now comes from GitHub only (one picture, no extra links)\n• iNav OSD: the sensitivity is always shown · new button “Save the current values”"
   }
  ]
 }
