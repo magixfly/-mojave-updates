@@ -1,9 +1,13 @@
 {
- "fw":"4.0.69",
- "file":"firmware/C20T_HeadTracking_V4.0.69.bin",
- "size":1457600,
- "md5":"11f3413fb8b9a9ef1651308dc43d4794",
+ "fw":"4.0.70",
+ "file":"firmware/C20T_HeadTracking_V4.0.70.bin",
+ "size":1458208,
+ "md5":"37e88036726822e5d6f46ca3935ac3fe",
  "notes":[
+  {
+   "v":"4.0.70",
+   "t":"• O4 air unit dot: the O4 is now also recognised while the goggles are off (test – please check: O4 unplugged must show red)"
+  },
   {
    "v":"4.0.69",
    "t":"• Header: three dots show what is there – Goggles, O4 air unit, Gimbal (green = there, red = missing)\n• Status LED new: green = goggles, O4 and gimbal there · red = gimbal missing · blue = O4 missing · yellow = goggles missing · purple = switch set but no receiver signal"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.49",
    "t":"• Status LED now also works on the ESP32-S3-Zero board (LED on pin 21) – no setting needed\n• Fix: on the ESP32-S3-Zero red and green were swapped (red was shown although everything was fine)"
-  },
-  {
-   "v":"4.0.48",
-   "t":"• Fix: away from home the own hotspot was hardly usable, because the ESP32 kept searching for the saved home Wi-Fi / phone hotspot. It now searches for 9 seconds, then pauses 30 seconds, and does not search at all while a phone is connected to its hotspot\n• System: hint for the iPhone hotspot (Maximize Compatibility, 2.4 GHz)"
   }
  ]
 }
