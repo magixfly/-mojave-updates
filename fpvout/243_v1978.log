@@ -1,0 +1,11 @@
+== 243_v1978 on mojave-fpv, 2026-12-20 19:51:50, FPV V1.9.77 ==
+VERSION = "V1.9.78"
+active active 
+{'v': 'V1.9.78', 'control_enable': 1, 'control_mode': 'msp_rx', 'fc_ok': False, 'touch_speed_kmh': 7, 'touch_throttle_pct': 20, 'touch_arm_channel': 5, 'steer_channel': 4, 'throttle_channel': 1}
+settings page: 200 group 'Touch control': False
+cockpit: keys button True | new brake rule True | space = stop True
+[100%] done
+on the Pi with its settings - full right + full back: keys brake 1250 | keys reverse 1400 | steering 1800 (transmitter: 1000 1350 )
+{'touch_speed_kmh': 7, 'touch_throttle_pct': 20, 'touch_brake_pct': 50, 'touch_steer_pct': 60, 'touch_steer_speed': 0, 'steer_reverse': 1, 'touch_steer_reverse': 0}
+
+== exit code 0, 11.1 s ==
