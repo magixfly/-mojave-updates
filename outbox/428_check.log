@@ -1,0 +1,17 @@
+### 428_check  –  2026-12-21 10:44:11
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+== tracker
+ver 3.57 hw {'esp': True, 'dev': '/dev/ttyACM0', 'fw': '1.6', 'gps_cfg': 1, 'gps_baud': 57600, 'gps_data': False, 'gps_fix': 0, 'gps_sats': 0, 'age': 9}
+
+== zentrale
+{"url": "http://192.168.178.176:8091"}
+zentrale=http://192.168.178.176:8091   # V3.51: address of the PC map centre (KartenZentrale), set by the PC itself, e.g. http://192.168.178.20:8091
+192.168.178.176: {"listver":30,"ok":true,"url":"http://192.168.178.176:8091","ver":"1.7"}
+
+192.168.178.243: 
+== uptime
+ 10:44:15 up 4 min,  2 users,  load average: 3.13, 2.46, 1.10
+/dev/mmcblk0p2   58G   27G   29G  49% /
+
+### Exit-Code: 0
