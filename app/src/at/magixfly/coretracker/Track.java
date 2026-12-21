@@ -75,6 +75,7 @@ class Track {
 
     /** uploads finished GPX files that are not on GitHub yet (marker file name.up) */
     static synchronized void upload(final Context c) {
+        if (true) return;   /* V2.76: drives stay on the Box only (no GitHub upload) */
         if (up != null && up.isAlive()) return;
         up = new Thread() { public void run() {
             for (File f : dir(c).listFiles()) {

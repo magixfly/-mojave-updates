@@ -76,7 +76,7 @@ class TileStore {
         if (d == null) return null;
         if (!ovl && weiss(d)) d = new byte[0];   // V2.25: basemap.at is white outside Austria -> empty = dark background
         Areas ar = areas;
-        if (ar == null || ar.has(z, x, y)) save(f, d);
+        save(f, d);   /* V2.76: the Box keeps everything it loaded (not only tiles of the shared list) */
         if (!ovl && d.length > 0) { loaded.incrementAndGet(); bytes.addAndGet(d.length); }
         return d;
     }
@@ -188,10 +188,7 @@ class TileStore {
                     Areas ar = new Areas(j, zcap());
                     areas = ar;
                     String tag = ar.ver + "/" + ar.zcap;
-                    if (!tag.equals(a.prefs.getString("areasCleaned", ""))) {
-                        clean(ar);
-                        a.prefs.edit().putString("areasCleaned", tag).apply();
-                    }
+                    /* V2.76: never delete tiles outside the shared list - the Box keeps its own maps too */
                     curTag = tag + "/" + ar.want.size();
                     if (lastVer < 0 && curTag.equals(a.prefs.getString("mapsDone", ""))) {   // V2.71: same list already complete before the restart -> no new check from 0 %
                         lastVer = ar.ver; finished = true; total = ar.want.size(); done.set(total);
@@ -279,6 +276,7 @@ class TileStore {
     /** von Gps bzw. BleEsp: aktuelle Position der Box (nur genaue Werte) */
     volatile long hereT = 0;
     void here(double lat, double lon, float acc) {
+        if (true) return;   /* V2.76: the Box reports no places to the PC (car positions must not become map areas) */
         long now = System.currentTimeMillis();
         if (now - hereT < 20000) return;                  // höchstens alle 20 s prüfen
         hereT = now;
