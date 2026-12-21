@@ -1,10 +1,11 @@
 {
-  "fw": "V2.66",
+  "fw": "V2.67",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1374704,
-  "md5": "5d84cd2f2bb2adad9e5b8d2a7bd663e5",
+  "groesse": 1374800,
+  "md5": "605bbab1fe451044c9b7a3a7d1698bf8",
   "neu": [
+    "V2.67: dot orange only while map tiles are really downloaded; checking the area list = green",
     "V2.66: kB/s and life dot bigger",
     "V2.65: while connected to the MT12 the display shows 'MT12' instead of the IP address",
     "V2.64: dot blue + 'MT12' while the Navi listens only to the MT12 (Wi-Fi left); Navi also checks the router every 20 s - not reachable 3x -> logged as NET DEAD and restart",
