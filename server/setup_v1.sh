@@ -39,7 +39,7 @@ R1="-t nat -%s PREROUTING -i $OUT -p udp --dport 8189 -j DNAT --to-destination $
 R2="-t nat -%s POSTROUTING -o wg0 -p udp -d $PI --dport 8189 -j MASQUERADE"
 R3="-%s FORWARD -i $OUT -o wg0 -p udp -d $PI --dport 8189 -j ACCEPT"
 R4="-%s FORWARD -i wg0 -o $OUT -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT"
-up=""; down=""; for r in "$R1" "$R2" "$R3" "$R4"; do up="$up iptables $(printf "$r" A);"; down="$down iptables $(printf "$r" D);"; done
+up=""; down=""; for r in "$R1" "$R2" "$R3" "$R4"; do up="$up iptables $(printf -- "$r" A);"; down="$down iptables $(printf -- "$r" D);"; done
 cat > /etc/wireguard/wg0.conf <<EOF
 [Interface]
 Address = $ME/24
