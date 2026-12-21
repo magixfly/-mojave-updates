@@ -477,18 +477,21 @@ function spwTick(p,kmh,hdg){if(!p)return;
  if(over&&(!spwOver||Date.now()-spwLast>12000)){ton();spwLast=Date.now();var sp=$('spd');sp.classList.remove('pump');void sp.offsetWidth;sp.classList.add('pump');}spwOver=!!over;}
 var fahrt=false;   // 2.23: GPS noise while parked (e.g. 4 km/h) -> 0; driving starts above 7 km/h, ends below 4 km/h
 /* 2.46: driven track as a line; tap the blue dot = line on / off; length in the menu */
-var TRKL=[1,2,5,10,25,50,100,0],trkOn=ls('trk','1')=='1',trkLen=+ls('trkL','5'),trkP=[];
+var trkLT=0,TRKL=[1,2,5,10,25,50,100,0],trkOn=ls('trk','1')=='1',trkLen=+ls('trkL','5'),trkP=[];
 try{trkP=JSON.parse(ls('trkP','[]'))||[];}catch(e){trkP=[];}
 var trkC=L.polyline([],{smoothFactor:2,color:'#000',opacity:.55,weight:10,interactive:false,lineCap:'round',lineJoin:'round'}),trkL=L.polyline([],{smoothFactor:2,color:'#3b9cff',opacity:.95,weight:5,interactive:false,lineCap:'round',lineJoin:'round'}),trkN=0;
-function trkCut(){if(trkLen>0){var d=0,i=trkP.length-1;for(;i>0;i--){d+=L.latLng(trkP[i]).distanceTo(L.latLng(trkP[i-1]));if(d>trkLen*1000)break;}if(i>0)trkP=trkP.slice(i);}if(trkP.length>20000)trkP=trkP.slice(-20000);}
-function trkDraw(){trkC.setLatLngs(trkP);trkL.setLatLngs(trkP);}
+/* 2.77: 0 in trkP = gap (GPS missing) -> the line is broken there, no straight jump */
+function trkCut(){if(trkLen>0){var d=0,i=trkP.length-1;for(;i>0;i--){if(trkP[i]&&trkP[i-1])d+=L.latLng(trkP[i]).distanceTo(L.latLng(trkP[i-1]));if(d>trkLen*1000)break;}if(i>0)trkP=trkP.slice(i);}if(trkP.length>20000)trkP=trkP.slice(-20000);while(trkP.length&&!trkP[0])trkP.shift();}
+function trkDraw(){var s=[],c=[];for(var i=0;i<trkP.length;i++){if(trkP[i])c.push(trkP[i]);else if(c.length){s.push(c);c=[];}}if(c.length)s.push(c);trkC.setLatLngs(s);trkL.setLatLngs(s);}
 function trkSave(){lw('trkP',JSON.stringify(trkP));}
 function trkUi(){$('mTrk').textContent='Track: '+(trkOn?'on':'off');$('mTrkL').textContent='Track length: '+(trkLen?trkLen+' km':'all');}
 function setTrk(on,hint){trkOn=on;lw('trk',on?'1':'0');if(on){trkC.addTo(map);trkL.addTo(map);trkDraw();}else{map.removeLayer(trkC);map.removeLayer(trkL);}trkUi();
  if(hint){var h=$('azh');h.textContent='TRACK '+(on?'ON':'OFF');h.classList.add('on');clearTimeout(h._t);h._t=setTimeout(function(){h.classList.remove('on')},1500);}}
 function trkAdd(lat,lon,acc,gps){if(!gps||!fahrt||(acc>0&&acc>30))return;var tn=Date.now(),tl=+ls('trkT','0')||0;if(tl&&tn-tl>600000&&trkP.length){trkP=[];trkDraw();}if(tn-tl>15000)lw('trkT',String(tn));   // 2.75: new drive after 10 min standing -> new line
  var q=[Math.round(lat*1e5)/1e5,Math.round(lon*1e5)/1e5],l=trkP[trkP.length-1];
- if(l&&L.latLng(l).distanceTo(L.latLng(q))<8)return;trkP.push(q);trkCut();if(trkOn)trkDraw();if(++trkN%15==0)trkSave();}
+ if(l&&L.latLng(l).distanceTo(L.latLng(q))<8)return;
+ if(l&&trkLT&&tn-trkLT>20000&&L.latLng(l).distanceTo(L.latLng(q))>150)trkP.push(0);   // 2.77: GPS was missing > 20 s and position jumped -> new line piece
+ trkLT=tn;trkP.push(q);trkCut();if(trkOn)trkDraw();if(++trkN%15==0)trkSave();}
 $('mTrk').onclick=function(){setTrk(!trkOn);};
 function trkLenNext(h){var i=TRKL.indexOf(trkLen);trkLen=TRKL[(i+1)%TRKL.length];lw('trkL',String(trkLen));trkCut();trkDraw();trkSave();trkUi();if(!trkOn)setTrk(true);
  if(h){var e=$('azh');e.textContent='LINE '+(trkLen?trkLen+' KM':'ALL');e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('on')},1500);}}
