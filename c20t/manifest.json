@@ -1,9 +1,13 @@
 {
- "fw":"4.0.89",
- "file":"firmware/C20T_HeadTracking_V4.0.89.bin",
- "size":1462912,
- "md5":"3de55f8c336362f7c494aaa45114435c",
+ "fw":"4.0.90",
+ "file":"firmware/C20T_HeadTracking_V4.0.90.bin",
+ "size":1462848,
+ "md5":"06d82ab7557c08052e1dcb405fb57798",
  "notes":[
+  {
+   "v":"4.0.90",
+   "t":"• Firmware version of the gimbal is shown on the web page only (header, next to the Gimbal dot), no longer in the OSD"
+  },
   {
    "v":"4.0.89",
    "t":"• iNav OSD: the firmware version of the gimbal is shown behind the pan angle (PAN +140 FW:4.0)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.68",
    "t":"• System: the own hotspot can now be switched off completely (untick Own hotspot of the ESP32). Emergency: BOOT button 3 s"
-  },
-  {
-   "v":"4.0.67",
-   "t":"• The header line stays visible at the top while scrolling (and is more compact)\n• Own hotspot: now always off once the ESP32 has joined a Wi-Fi, until the next power-on – the checkbox is gone\n• Header shows what is active: own hotspot rule and Wi-Fi off after … min"
   }
  ]
 }
