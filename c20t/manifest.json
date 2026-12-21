@@ -1,9 +1,13 @@
 {
- "fw":"4.0.100",
- "file":"firmware/C20T_HeadTracking_V4.0.100.bin",
- "size":1468848,
- "md5":"4cac85805f42c5abb91b66300f9fd2cf",
+ "fw":"4.0.101",
+ "file":"firmware/C20T_HeadTracking_V4.0.101.bin",
+ "size":1468880,
+ "md5":"9eaa17fcab610f9691b6279964d6f957",
  "notes":[
+  {
+   "v":"4.0.101",
+   "t":"• Dropout counter: the earlier runs are listed one below the other, numbered Run 1 to Run 5 (1 = the last one)"
+  },
   {
    "v":"4.0.100",
    "t":"• Dropout counter: the numbers of the last 5 runs with the goggles are kept (newest first), also runs without any dropout; switching on without goggles just to read them does not count as a run"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.80",
    "t":"• The button Set measured values is now on the page under Advanced (no longer in the header)"
-  },
-  {
-   "v":"4.0.79",
-   "t":"• The measured values are now the standard on a new ESP32: FPV sensitivity −10 (least camera shake) and Wi-Fi power 11 dBm\n• Header: new button Measured values – sets only these two values, everything else stays"
   }
  ],
  "gimbal":{
