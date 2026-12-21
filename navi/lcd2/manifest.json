@@ -1,10 +1,11 @@
 {
-  "fw": "V2.64",
+  "fw": "V2.65",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1374640,
-  "md5": "731c94515d38e298d463b8caab5c3401",
+  "groesse": 1374704,
+  "md5": "31bfd27de52f2dde3c910310a1fd1030",
   "neu": [
+    "V2.65: while connected to the MT12 the display shows 'MT12' instead of the IP address",
     "V2.64: dot blue + 'MT12' while the Navi listens only to the MT12 (Wi-Fi left); Navi also checks the router every 20 s - not reachable 3x -> logged as NET DEAD and restart",
     "V2.63: area list much faster - no counting of all tiles first; finished areas are remembered by their shape, so a new list version only checks new or changed areas",
     "V2.62: download speed in kB/s next to the life dot (maps, copy from the Core, area list)",
