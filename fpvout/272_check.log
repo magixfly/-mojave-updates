@@ -1,0 +1,8 @@
+== 272_check on mojave-fpv, 2026-12-21 16:59:14, FPV V1.9.100 ==
+tunnel: last handshake 6 s ago
+8 packets transmitted, 8 received, 0% packet loss, time 2105ms rtt min/avg/max/mdev = 12.765/15.695/22.235/2.782 ms 
+web address without login: 401, certificate check 0
+switch path without login: 401
+video port of the server (UDP 8189) is passed to this Pi: sent
+
+== exit code 0, 8.8 s ==
