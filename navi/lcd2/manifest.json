@@ -1,10 +1,11 @@
 {
-  "fw": "V2.63",
+  "fw": "V2.64",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1374192,
-  "md5": "e2ca381555c167f9f4db4d63c8fa03cf",
+  "groesse": 1374640,
+  "md5": "731c94515d38e298d463b8caab5c3401",
   "neu": [
+    "V2.64: dot blue + 'MT12' while the Navi listens only to the MT12 (Wi-Fi left); Navi also checks the router every 20 s - not reachable 3x -> logged as NET DEAD and restart",
     "V2.63: area list much faster - no counting of all tiles first; finished areas are remembered by their shape, so a new list version only checks new or changed areas",
     "V2.62: download speed in kB/s next to the life dot (maps, copy from the Core, area list)",
     "V2.61: life dot at the top of the display (blinks green = fine, orange = loading maps - flashes with every new tile, red = own web page not answering, stops = Navi hangs); loop watchdog 60 s instead of 15 s (no restart when Wi-Fi drops while a page is sent)",
