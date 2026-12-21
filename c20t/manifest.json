@@ -1,9 +1,13 @@
 {
- "fw":"4.0.97",
- "file":"firmware/C20T_HeadTracking_V4.0.97.bin",
- "size":1466992,
- "md5":"c9f56534347ab36c3b3227a74f8271c6",
+ "fw":"4.0.98",
+ "file":"firmware/C20T_HeadTracking_V4.0.98.bin",
+ "size":1468304,
+ "md5":"fdf7d288783482bc39ec88d3b274e115",
  "notes":[
+  {
+   "v":"4.0.98",
+   "t":"• Dropout counter for the head data from the goggles: number of dropouts (0.25 s or longer), how many lasted 1 s or longer, and the longest - shown on the page under Set-up, the last run is kept over a power cycle\n• iNav OSD: G3:3 instead of G3 OK shows the number of dropouts since power-on (can be switched off)\n• Clearer text for the setting Goggles lost"
+  },
   {
    "v":"4.0.97",
    "t":"• The setting HEAD_TIMEOUT_MS is gone from the config file (fixed now); the time for goggles lost is set only on the page"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.77",
    "t":"• Shorter main page: Head gestures and Values for the actions are now folded in under Advanced\n• The section config.txt – backup and restore is removed (buttons are at the top)"
-  },
-  {
-   "v":"4.0.76",
-   "t":"• Advanced: the section config.txt – backup and restore is removed; Download config and Upload config are at the top of the page"
   }
  ],
  "gimbal":{
