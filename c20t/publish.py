@@ -18,6 +18,7 @@ old = json.load(open(mp)) if os.path.exists(mp) else {"notes": []}
 hist = [n for n in old.get("notes", []) if n["v"] != ver]
 m = {"fw": ver, "file": "firmware/" + name, "size": len(data), "md5": hashlib.md5(data).hexdigest(),
      "notes": [{"v": ver, "t": "\n".join("• " + n for n in notes)}] + hist[:20]}
+if "gimbal" in old: m["gimbal"] = old["gimbal"]   # newest firmware of the C-20T gimbal itself (kept by hand): {"fw":40,"date":"…","url":"…"}
 json.dump(m, open(mp, "w"), ensure_ascii=False, indent=1, separators=(",", ":"))  # Geraet erwartet "key":"wert" ohne Leerzeichen
 print(json.dumps(m, ensure_ascii=False, indent=1))
 # Installationsseite (Erstinstallation per USB aus dem Browser)

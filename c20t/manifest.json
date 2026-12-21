@@ -1,9 +1,13 @@
 {
- "fw":"4.0.90",
- "file":"firmware/C20T_HeadTracking_V4.0.90.bin",
- "size":1462848,
- "md5":"06d82ab7557c08052e1dcb405fb57798",
+ "fw":"4.0.91",
+ "file":"firmware/C20T_HeadTracking_V4.0.91.bin",
+ "size":1463120,
+ "md5":"e2d2cd90b97fb91eb20d31ad4008bb8c",
  "notes":[
+  {
+   "v":"4.0.91",
+   "t":"• The page tells you when the manufacturer has a newer firmware for the C-20T gimbal than the one installed, with a link to the download"
+  },
   {
    "v":"4.0.90",
    "t":"• Firmware version of the gimbal is shown on the web page only (header, next to the Gimbal dot), no longer in the OSD"
@@ -83,10 +87,11 @@
   {
    "v":"4.0.69",
    "t":"• Header: three dots show what is there – Goggles, O4 air unit, Gimbal (green = there, red = missing)\n• Status LED new: green = goggles, O4 and gimbal there · red = gimbal missing · blue = O4 missing · yellow = goggles missing · purple = switch set but no receiver signal"
-  },
-  {
-   "v":"4.0.68",
-   "t":"• System: the own hotspot can now be switched off completely (untick Own hotspot of the ESP32). Emergency: BOOT button 3 s"
   }
- ]
+ ],
+ "gimbal":{
+  "fw":40,
+  "date":"2026-08-25",
+  "url":"https://allxf.com/product/c-20t-3-axis-gimbal/"
+ }
 }
