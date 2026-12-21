@@ -1,10 +1,11 @@
 {
-  "fw": "V2.58",
+  "fw": "V2.59",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1372416,
-  "md5": "aae850e7c825872ad961511ae46fc467",
+  "groesse": 1372432,
+  "md5": "78c6e9a736b334d684ed8056242109e5",
   "neu": [
+    "V2.59: with the Core switched off the Navi sends nothing at all while driving (only listens to the MT12) - less interference with the ELRS transmitter",
     "V2.58: no more watchdog restarts from busy background work (area list); Wi-Fi transmit power lowered to 11 dBm (config.txt wlTxDbm, 2-20) so the ELRS transmitter next to the Navi is disturbed less",
     "V2.57: fix for watchdog restarts every 1-3 min while checking the shared area list (long drive lines) - CPU is given back more often",
     "V2.56: \"Load first\" areas from the PC editor are loaded before everything else; at home the list is checked every minute; newest areas first",
