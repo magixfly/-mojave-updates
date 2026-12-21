@@ -1,9 +1,13 @@
 {
- "fw":"4.0.99",
- "file":"firmware/C20T_HeadTracking_V4.0.99.bin",
- "size":1468464,
- "md5":"d9ac9573585398ace1989ad2b567fa36",
+ "fw":"4.0.100",
+ "file":"firmware/C20T_HeadTracking_V4.0.100.bin",
+ "size":1468848,
+ "md5":"4cac85805f42c5abb91b66300f9fd2cf",
  "notes":[
+  {
+   "v":"4.0.100",
+   "t":"• Dropout counter: the numbers of the last 5 runs with the goggles are kept (newest first), also runs without any dropout; switching on without goggles just to read them does not count as a run"
+  },
   {
    "v":"4.0.99",
    "t":"• Dot next to the title: green = the page is getting live data from the ESP32, orange = no answer (also when a request hangs for more than 3 s)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.79",
    "t":"• The measured values are now the standard on a new ESP32: FPV sensitivity −10 (least camera shake) and Wi-Fi power 11 dBm\n• Header: new button Measured values – sets only these two values, everything else stays"
-  },
-  {
-   "v":"4.0.78",
-   "t":"• New: guided set-up for tap and tilt (Advanced → Head gestures). Own page with a short guide and a Start button; the ESP32 measures your taps and tilts, the steps are read aloud, and a summary shows the new values to take over"
   }
  ],
  "gimbal":{
