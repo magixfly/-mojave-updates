@@ -1,0 +1,41 @@
+### 429_boxfind  –  2026-12-21 10:59:09
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+192.168.178.235 ping: no
+  8090: 000
+192.168.178.236 ping: no
+  8090: 000
+100.98.59.36 ping: no
+  8090: 000
+192.168.178.176 dev wlan0 lladdr c8:a3:62:ec:b4:c3 REACHABLE 
+192.168.178.194 dev wlan0 lladdr c4:db:ad:f0:e3:36 REACHABLE 
+192.168.178.120 dev wlan0 lladdr ec:35:86:32:fe:b8 REACHABLE 
+192.168.178.28 dev wlan0 INCOMPLETE 
+192.168.178.229 dev wlan0 INCOMPLETE 
+192.168.178.174 dev wlan0 INCOMPLETE 
+192.168.178.119 dev wlan0 lladdr 00:11:32:4e:d2:c2 REACHABLE 
+192.168.178.137 dev wlan0 lladdr 68:79:c4:d5:a7:fd REACHABLE 
+192.168.178.173 dev wlan0 lladdr 00:1d:63:f3:db:d9 REACHABLE 
+192.168.178.227 dev wlan0 lladdr 10:bf:67:e9:a4:99 REACHABLE 
+192.168.178.172 dev wlan0 lladdr b0:b2:1c:a7:7d:f8 REACHABLE 
+192.168.178.117 dev wlan0 lladdr 84:ba:59:8f:6c:4f REACHABLE 
+192.168.178.226 dev wlan0 lladdr fc:ec:da:05:19:78 REACHABLE 
+192.168.178.134 dev wlan0 lladdr 48:26:4c:a0:18:66 REACHABLE 
+192.168.178.133 dev wlan0 lladdr 50:8b:b9:07:56:ce REACHABLE 
+192.168.178.169 dev wlan0 lladdr d8:3a:dd:1e:e6:bc REACHABLE 
+192.168.178.113 dev wlan0 lladdr c4:db:ad:f1:2c:71 REACHABLE 
+192.168.178.130 dev wlan0 lladdr ec:71:db:f8:6f:de REACHABLE 
+192.168.178.110 dev wlan0 lladdr 50:99:5a:31:da:44 REACHABLE 
+192.168.178.128 dev wlan0 lladdr 00:1a:22:02:c0:53 REACHABLE 
+192.168.178.219 dev wlan0 lladdr ac:9f:c3:0c:8f:56 REACHABLE 
+192.168.178.218 dev wlan0 lladdr f0:a7:31:a9:b4:46 REACHABLE 
+192.168.178.105 dev wlan0 lladdr 04:18:d6:e6:21:0c REACHABLE 
+192.168.178.251 dev wlan0 lladdr c8:0e:14:91:0a:f2 REACHABLE 
+192.168.178.213 dev wlan0 lladdr 80:45:6b:24:6a:4c REACHABLE 
+192.168.178.103 dev wlan0 lladdr c4:dd:57:3e:6d:f4 REACHABLE 
+192.168.178.157 dev wlan0 lladdr b0:4a:39:80:ca:6a REACHABLE 
+192.168.178.102 dev wlan0 lladdr 60:8a:10:88:90:70 REACHABLE 
+192.168.178.248 dev wlan0 lladdr f0:f5:bd:96:01:dc REACHABLE 
+192.168.178.156 dev wlan0 lladdr 5c:47:5e:b2:bb:9a REACHABLE 
+
+### Exit-Code: 1
