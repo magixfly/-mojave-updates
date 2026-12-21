@@ -1,0 +1,12 @@
+### 426_navichk  –  2026-12-21 10:42:41
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+ver = V2.65
+lauf = 1 h 14 min · started by restart (update/settings)
+neustarts = none
+crash = V2.60 WATCHDOG after 230 s · loop 10 · tile 0 load 30 dl 1/1 count 1 phone 0 · web /api/status · RAM 82 k PSRAM 3224 k
+dlText = loading from internet · 1641 / 1641 · 0.0/s
+wlAbbr = 
+mem = RAM 50 k (min 23 k) · PSRAM 3194 k free
+
+### Exit-Code: 0
