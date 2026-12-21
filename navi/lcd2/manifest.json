@@ -1,10 +1,11 @@
 {
-  "fw": "V2.62",
+  "fw": "V2.63",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1374208,
-  "md5": "8714ff4a0dd46ffcd9a00aa5efc1aa3d",
+  "groesse": 1374192,
+  "md5": "e2ca381555c167f9f4db4d63c8fa03cf",
   "neu": [
+    "V2.63: area list much faster - no counting of all tiles first; finished areas are remembered by their shape, so a new list version only checks new or changed areas",
     "V2.62: download speed in kB/s next to the life dot (maps, copy from the Core, area list)",
     "V2.61: life dot at the top of the display (blinks green = fine, orange = loading maps - flashes with every new tile, red = own web page not answering, stops = Navi hangs); loop watchdog 60 s instead of 15 s (no restart when Wi-Fi drops while a page is sent)",
     "V2.60: online update works again (V2.58/V2.59 broke off - watchdog during the download); Navi checks its own web page every 20 s and restarts if it is dead (logged as WEB DEAD)",
