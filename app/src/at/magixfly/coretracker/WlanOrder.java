@@ -23,7 +23,7 @@ class WlanOrder {
     static volatile boolean watching = false;
     static volatile String state = "";                       // für die Anzeige in Box Autostart
     static final Map<String, Long> failUntil = new HashMap<String, Long>();
-    static long lastSwitch = 0, lastAp = 0, noConnSince = 0;
+    static long lastSwitch = 0, lastAp = 0, noConnSince = 0, lastHomeTry = 0;
 
     static String[] order(Context c) {
         String s = c.getSharedPreferences("ct", 0).getString("wlanOrder", DEF);
@@ -109,6 +109,39 @@ class WlanOrder {
         return cur.length() > 0;
     }
 
+    /** V2.78: a saved Wi-Fi of the list visible with a usable signal (>= -80 dBm)? */
+    static boolean homeVisible() {
+        try { Map<String, Integer> vis = scan(); Map<String, String> sv = saved();
+            for (Map.Entry<String, Integer> e : vis.entrySet()) if (sv.containsKey(e.getKey()) && e.getValue() != null && e.getValue() >= -80) return true;
+        } catch (Throwable t) { }
+        return false;
+    }
+
+    /** V2.78: devices connected to the Box hotspot (from the ARP table, everything not on wlan0 / mobile data) */
+    static int apClients() {
+        try { String a = sh("cat /proc/net/arp"); int n = 0;
+            for (String l : a.split("\n")) { String[] f = l.trim().split("\\s+");
+                if (f.length < 6 || f[0].equals("IP")) continue;
+                if (!f[2].equals("0x2")) continue;
+                String dev = f[5]; if (dev.equals("wlan0") || dev.startsWith("rmnet") || dev.startsWith("tailscale") || dev.startsWith("tun")) continue;
+                n++; }
+            return n;
+        } catch (Throwable t) { return 1; }
+    }
+
+    /** V2.78: hotspot on, nobody connected -> switch it off for a moment and look for a saved Wi-Fi (home); none -> hotspot on again */
+    static void tryHomeFromAp(Context c) {
+        if (apClients() > 0) { Log.d("CTWL", "hotspot has clients -> stay"); return; }
+        Log.d("CTWL", "hotspot without clients -> look for a known Wi-Fi");
+        sh("cmd wifi stop-softap");
+        SystemClock.sleep(4000);
+        if (HotspotBoot.apOn(c)) { Log.d("CTWL", "hotspot could not be stopped"); return; }
+        sh("cmd wifi set-wifi-enabled enabled");
+        for (int i = 0; i < 4; i++) { SystemClock.sleep(5000); if (homeVisible() && pick(c)) { Log.d("CTWL", "back in Wi-Fi " + current()); return; } }
+        Log.d("CTWL", "no known Wi-Fi -> hotspot again");
+        startAp(c);
+    }
+
     static void startAp(Context c) {
         lastAp = SystemClock.elapsedRealtime();
         state = "kein WLAN → Hotspot";
@@ -119,9 +152,13 @@ class WlanOrder {
 
     /** Beim Start: WLANs der Reihe nach probieren (bis ~1 min), sonst Hotspot. */
     static void boot(Context c) {
-        for (int i = 0; i < 2; i++) {   // V2.70: 2 tries 5 s apart (was 3 x 10 s) - hotspot comes about 40 s earlier
+        /* V2.78: if one of the saved Wi-Fis (e.g. home) is visible, wait up to 60 s for it before starting the hotspot;
+           on the road (none visible) still 2 tries 5 s apart */
+        int tries = 2;
+        for (int i = 0; i < tries; i++) {
             if (HotspotBoot.apOn(c)) return;
             if (pick(c)) return;
+            if (i == 0 && homeVisible()) { tries = 12; Log.d("CTWL", "known Wi-Fi visible -> wait up to 60 s"); }
             SystemClock.sleep(5000);
         }
         if (c.getSharedPreferences("ct", 0).getBoolean("apAuto", true) && !HotspotBoot.apOn(c)) startAp(c);
@@ -137,7 +174,10 @@ class WlanOrder {
                 try {
                     if (!c.getSharedPreferences("ct", 0).getBoolean("wlanAuto", true)) continue;
                     if (WeakWifi.off) { state = "LTE (Wi-Fi weak)"; continue; }   // V2.74: Wi-Fi switched off on purpose
-                    if (HotspotBoot.apOn(c)) { noConnSince = 0; state = "Hotspot an"; continue; }
+                    if (HotspotBoot.apOn(c)) { noConnSince = 0; state = "Hotspot an";
+                        long n2 = SystemClock.elapsedRealtime();
+                        if (n2 - lastAp > 3 * 60 * 1000L && n2 - lastHomeTry > 10 * 60 * 1000L) { lastHomeTry = n2; tryHomeFromAp(c); }   // V2.78
+                        continue; }
                     long now = SystemClock.elapsedRealtime();
                     String cur = current();
                     String[] ord = order(c);

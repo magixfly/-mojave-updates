@@ -54,7 +54,11 @@ class WeakWifi {
             android.net.ConnectivityManager cm = (android.net.ConnectivityManager) c.getSystemService(Context.CONNECTIVITY_SERVICE);
             for (android.net.Network nw : cm.getAllNetworks()) {
                 android.net.NetworkCapabilities nc = cm.getNetworkCapabilities(nw);
-                if (nc != null && nc.hasTransport(android.net.NetworkCapabilities.TRANSPORT_CELLULAR) && nc.hasCapability(android.net.NetworkCapabilities.NET_CAPABILITY_INTERNET)) return true;
+                if (nc != null && nc.hasTransport(android.net.NetworkCapabilities.TRANSPORT_CELLULAR) && nc.hasCapability(android.net.NetworkCapabilities.NET_CAPABILITY_INTERNET)) {
+                    /* V2.78: only if the LTE signal is really usable (level 2 of 4 or better) - in the basement LTE is worse than weak Wi-Fi */
+                    try { android.telephony.TelephonyManager tm = (android.telephony.TelephonyManager) c.getSystemService(Context.TELEPHONY_SERVICE);
+                        Object ss = tm.getClass().getMethod("getSignalStrength").invoke(tm); if (ss != null && (Integer) ss.getClass().getMethod("getLevel").invoke(ss) < 2) return false; } catch (Throwable t) { }
+                    return true; }
             }
         } catch (Throwable t) { }
         return false;
