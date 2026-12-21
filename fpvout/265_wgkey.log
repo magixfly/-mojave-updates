@@ -1,0 +1,24 @@
+== 265_wgkey on mojave-fpv, 2026-12-21 16:01:06, FPV V1.9.96 ==
+kernel: 6.18.60+rpt-rpi-v8  wireguard module: 1
+/usr/bin/wg
+/usr/bin/wg-quick
+pi public key: m4ms5cHSIuR3cKZAPyUmOj0bHsJmjBi92oTv1ETZzTs=
+  total 4
+  -rw------- 1 root root 45 Dec 21 16:01 fpv.key
+40:def have_webrtcdsp():
+41:    """Is the noise filter (GStreamer element webrtcdsp, package gstreamer1.0-plugins-bad) installed?"""
+46:                            "audio/x-raw,rate=48000,channels=1,format=S16LE", "!", "webrtcdsp", "echo-cancel=false",
+57:    if have_webrtcdsp():
+59:        return ("webrtcdsp echo-cancel=false high-pass-filter=true noise-suppression=true "
+175:        "webrtc: yes",
+176:        "webrtcAddress: :8889",
+177:        "webrtcLocalUDPAddress: :8189",
+225:                         + ("noise filter on" if flt.startswith("webrtcdsp") else "rumble filter only (noise filter not installed)" if flt else "no filter")
+udp listen *:8000
+udp listen *:8189
+tcp listen 127.0.0.1:9997
+tcp listen 0.0.0.0:8080
+tcp listen 0.0.0.0:8081
+tcp listen *:8889
+
+== exit code 0, 0.1 s ==
