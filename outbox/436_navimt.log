@@ -1,0 +1,11 @@
+### 436_navimt  –  2026-12-21 11:57:11
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+11:57:12 pk g fm 'WAIT' armed False aktiv False alt 3 lq -1 gps False ch 6 | channel-1 checks 48 · frames on ch 1: 4368 (ours 4368) · other MSP 0 (fn 0x0000) · not MSP
+11:57:23 pk r fm 'WAIT' armed False aktiv False alt 13 lq -1 gps False ch 6 | channel-1 checks 48 · frames on ch 1: 4368 (ours 4368) · other MSP 0 (fn 0x0000) · not MSP
+11:57:29 pk r fm 'WAIT' armed False aktiv True alt 1 lq 100 gps True ch 6 | channel-1 checks 49 · frames on ch 1: 4461 (ours 4461) · other MSP 0 (fn 0x0000) · not MSP
+11:57:35 pk r fm 'WAIT' armed False aktiv False alt 7 lq -1 gps False ch 6 | channel-1 checks 49 · frames on ch 1: 4461 (ours 4461) · other MSP 0 (fn 0x0000) · not MSP
+11:57:41 pk g fm 'WAIT' armed False aktiv False alt 14 lq -1 gps False ch 6 | channel-1 checks 49 · frames on ch 1: 4461 (ours 4461) · other MSP 0 (fn 0x0000) · not MSP
+11:57:47 pk g fm 'WAIT' armed False aktiv True alt 2 lq 100 gps True ch 6 | channel-1 checks 50 · frames on ch 1: 4540 (ours 4540) · other MSP 0 (fn 0x0000) · not MSP
+
+### Exit-Code: 0
