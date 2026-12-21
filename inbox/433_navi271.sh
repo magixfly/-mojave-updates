@@ -1,0 +1,10 @@
+#nobox
+N=http://192.168.178.209
+curl -s -m 6 -X POST -d check $N/api/upd; sleep 12
+curl -s -m 6 -X POST -d install $N/api/upd; echo
+for i in $(seq 1 24); do sleep 8; v=$(curl -s -m 5 $N/api/status | python3 -c "import sys,json;d=json.load(sys.stdin);print(d['ver'],d.get('lauf'))" 2>/dev/null); echo "$(date +%T) $v"; case "$v" in V2.71*) break;; esac; done
+sleep 70
+curl -s -m 6 $N/api/status | python3 -c "
+import sys,json
+d=json.load(sys.stdin); m=d.get('mt',{})
+print(d['ver'],'|',d.get('lauf'),'|',d.get('crash')[:60],'| pk',d.get('pk'),'| mt alt',m.get('alt'),'armed',m.get('armed'),'|',m.get('dg2','')[:60])"
