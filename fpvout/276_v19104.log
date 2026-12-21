@@ -1,0 +1,10 @@
+== 276_v19104 on mojave-fpv, 2026-12-21 17:40:43, FPV V1.9.103 ==
+VERSION = "V1.9.104"
+active active 
+page: PAGE_V = "V1.9.104"  home arrow on the picture: 1
+[100%] done
+route: 404 14 bytes
+route file left on the Pi: 0
+route address now: 404   page mentions it: 0
+
+== exit code 0, 15.2 s ==
