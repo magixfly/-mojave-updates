@@ -1,10 +1,11 @@
 {
-  "fw": "V2.60",
+  "fw": "V2.61",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1373392,
-  "md5": "9aa9b1b784851719732ae3734517d508",
+  "groesse": 1373712,
+  "md5": "b9c7af65aa64cd371ca7b376e56befa2",
   "neu": [
+    "V2.61: life dot at the top of the display (blinks green = fine, orange = loading maps - flashes with every new tile, red = own web page not answering, stops = Navi hangs); loop watchdog 60 s instead of 15 s (no restart when Wi-Fi drops while a page is sent)",
     "V2.60: online update works again (V2.58/V2.59 broke off - watchdog during the download); Navi checks its own web page every 20 s and restarts if it is dead (logged as WEB DEAD)",
     "V2.59: with the Core switched off the Navi sends nothing at all while driving (only listens to the MT12) - less interference with the ELRS transmitter",
     "V2.58: no more watchdog restarts from busy background work (area list); Wi-Fi transmit power lowered to 11 dBm (config.txt wlTxDbm, 2-20) so the ELRS transmitter next to the Navi is disturbed less",
