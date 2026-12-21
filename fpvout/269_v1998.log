@@ -1,0 +1,10 @@
+== 269_v1998 on mojave-fpv, 2026-12-21 16:32:36, FPV V1.9.97 ==
+VERSION = "V1.9.98"
+active active 
+page: PAGE_V = "V1.9.98"  home arrow on the picture: 1
+[100%] done
+route: 200 79237 bytes
+clip api: {"have": true, "size": 23308150, "t0": 1.0}
+through the server without login: 401
+
+== exit code 0, 12.5 s ==
