@@ -1,9 +1,9 @@
-Stand: 2026-12-21 14:01:49
+Stand: 2026-12-21 14:16:40
 App: 2.77
-IP: 192.168.79.222
+IP: 192.168.193.250
 WLAN: Hotspot an
 wlan1 - TetheredState - lastError = 0
 Failed to write while dumping service tethering: Broken pipe
 
 ### Exit-Code: 0
-Fernwartung: Fehler: Unable to resolve host "api.github.com": No address associated with hostname
+Fernwartung: zuletzt 162_wlcheck.sh
