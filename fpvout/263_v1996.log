@@ -1,0 +1,10 @@
+== 263_v1996 on mojave-fpv, 2026-12-21 13:58:51, FPV V1.9.95 ==
+VERSION = "V1.9.96"
+active active 
+page: PAGE_V = "V1.9.96"  home arrow on the picture: 1
+[100%] done
+route: 200 79237 bytes
+clip api: {"have": true, "size": 23308150, "t0": 1.0}
+role (asked on the Pi itself): {"role": "driver", "outside": false}
+
+== exit code 0, 13.0 s ==
