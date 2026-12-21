@@ -1,10 +1,11 @@
 {
-  "fw": "V2.74",
+  "fw": "V2.75",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1372080,
-  "md5": "c1e94370458dfcbd28e0820ea61e2770",
+  "groesse": 1372576,
+  "md5": "4e6c1761d89c45a63de75c6034c03ca8",
   "neu": [
+    "V2.75: fix RAM running out on big areas (NET DEAD restarts every ~45 min); big steps of the area list continue after a restart at the saved column",
     "V2.74: looks for the MT12 only when not connected to a Wi-Fi (no more short Wi-Fi breaks); includes V2.73 (WAIT = not armed)",
     "V2.73: fix V2.72 - 'WAIT' (no GPS fix) no longer counts as armed; it stayed on the MT12 also when disarmed",
     "V2.72: setting 'MT12 mode': when armed (arm switch on, also 'WAIT' without GPS fix) or as soon as the MT12 is on; config.txt mtVerbinden",
