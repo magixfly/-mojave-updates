@@ -1,10 +1,11 @@
 {
-  "fw": "V2.57",
+  "fw": "V2.58",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1371472,
-  "md5": "4aa4a655171abfdeb72062fc71a40e9a",
+  "groesse": 1372416,
+  "md5": "aae850e7c825872ad961511ae46fc467",
   "neu": [
+    "V2.58: no more watchdog restarts from busy background work (area list); Wi-Fi transmit power lowered to 11 dBm (config.txt wlTxDbm, 2-20) so the ELRS transmitter next to the Navi is disturbed less",
     "V2.57: fix for watchdog restarts every 1-3 min while checking the shared area list (long drive lines) - CPU is given back more often",
     "V2.56: \"Load first\" areas from the PC editor are loaded before everything else; at home the list is checked every minute; newest areas first",
     "V2.54: area list gives the SD/display bus back every 40 ms (watchdog restarts with a slow SD card); SD speed shown on the Navi page",
