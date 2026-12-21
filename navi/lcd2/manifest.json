@@ -1,10 +1,11 @@
 {
-  "fw": "V2.67",
+  "fw": "V2.68",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1374800,
-  "md5": "605bbab1fe451044c9b7a3a7d1698bf8",
+  "groesse": 1375488,
+  "md5": "f3cb12d04f73b3de86f6857ea8e088c3",
   "neu": [
+    "V2.68: status dot also on the Navi page next to the version (green fine, orange downloading, blue MT12, red not reachable, grey no connection)",
     "V2.67: dot orange only while map tiles are really downloaded; checking the area list = green",
     "V2.66: kB/s and life dot bigger",
     "V2.65: while connected to the MT12 the display shows 'MT12' instead of the IP address",
