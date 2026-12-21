@@ -1,0 +1,10 @@
+== 264_ping on mojave-fpv, 2026-12-21 15:48:35, FPV V1.9.96 ==
+wlan0 UP
+default via wlan0 metric 600
+--- over wlan0
+Vienna-Interxion(Alwyzon): loss 0 %, min 11.087, avg 21.941, max 45.668 ms
+Nuremberg(Hetzner): loss 0 %, min 43.384, avg 59.860, max 83.223 ms
+Falkenstein(Hetzner): loss 0 %, min 31.313, avg 64.357, max 111.520 ms
+Frankfurt(1.1.1.1-anycast): loss 0 %, min 14.820, avg 56.438, max 147.733 ms
+
+== exit code 0, 13.8 s ==
