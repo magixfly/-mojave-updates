@@ -2,10 +2,10 @@
  "fw": "V2.76",
  "board": "ESP32-S3-Touch-LCD-2",
  "datei": "Navi_update.bin",
- "groesse": 1373008,
- "md5": "93e587c2149552fd8882bbc3f2e50e60",
+ "groesse": 1373024,
+ "md5": "b861ef898f88b601eb63f3467e8151fd",
  "neu": [
-  "V2.76: text next to the status dot on the web page (ready / loading maps · kB/s / MT12 connected / no network)",
+  "V2.76: text next to the status dot (ready / loading maps · kB/s / MT12 connected / no network); \"Load here first\" works also without position",
   "V2.75: fix RAM running out on big areas (NET DEAD restarts every ~45 min); big steps of the area list continue after a restart at the saved column",
   "V2.74: looks for the MT12 only when not connected to a Wi-Fi (no more short Wi-Fi breaks); includes V2.73 (WAIT = not armed)",
   "V2.73: fix V2.72 - 'WAIT' (no GPS fix) no longer counts as armed; it stayed on the MT12 also when disarmed",
