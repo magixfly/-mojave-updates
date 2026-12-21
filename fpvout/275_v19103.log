@@ -1,0 +1,13 @@
+== 275_v19103 on mojave-fpv, 2026-12-21 17:38:14, FPV V1.9.102 ==
+VERSION = "V1.9.103"
+active active 
+page: PAGE_V = "V1.9.103"  home arrow on the picture: 1
+[100%] done
+route: 200 79237 bytes
+  on the Pi before: 11 /var/lib/fpv/demo_clip.json
+  on the Pi before: 23308150 /var/lib/fpv/demo_clip.mp4
+demo video files left on the Pi: 0
+video address now: 404   api: 404   demo route: 200
+page mentions the demo video: 0
+
+== exit code 0, 15.2 s ==
