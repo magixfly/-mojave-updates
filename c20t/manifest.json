@@ -1,9 +1,13 @@
 {
- "fw":"4.0.96",
- "file":"firmware/C20T_HeadTracking_V4.0.96.bin",
- "size":1467184,
- "md5":"0cb5998ce86bbf89b256ca7ab9b87a68",
+ "fw":"4.0.97",
+ "file":"firmware/C20T_HeadTracking_V4.0.97.bin",
+ "size":1466992,
+ "md5":"c9f56534347ab36c3b3227a74f8271c6",
  "notes":[
+  {
+   "v":"4.0.97",
+   "t":"• The setting HEAD_TIMEOUT_MS is gone from the config file (fixed now); the time for goggles lost is set only on the page"
+  },
   {
    "v":"4.0.96",
    "t":"• Goggles lost: the camera now holds its position for 1 s (adjustable), only then it goes to the rest position and tracking stays off until you switch it on again - no more short swing to the front at gaps under 1 s\n• iNav OSD: G3 instead of GOG (G3 OK / NO G3)\n• iNav OSD, pilot name: choose on the page whether it shows the pan angle, the connections, or both"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.76",
    "t":"• Advanced: the section config.txt – backup and restore is removed; Download config and Upload config are at the top of the page"
-  },
-  {
-   "v":"4.0.75",
-   "t":"• Wi-Fi power: 11 dBm is now the standard – measured, the page and downloads are 4–5 times faster than at 20 dBm\n• Header: Restart and Factory reset at the top of the page; during a firmware download all dots are red (paused)\n• Advanced: System is now called Wi-Fi\n• Factory reset keeps the network name, board type and LED colour order"
   }
  ],
  "gimbal":{
