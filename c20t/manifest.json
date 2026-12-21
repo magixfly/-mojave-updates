@@ -1,9 +1,13 @@
 {
- "fw":"4.0.91",
- "file":"firmware/C20T_HeadTracking_V4.0.91.bin",
- "size":1463120,
- "md5":"e2d2cd90b97fb91eb20d31ad4008bb8c",
+ "fw":"4.0.92",
+ "file":"firmware/C20T_HeadTracking_V4.0.92.bin",
+ "size":1464400,
+ "md5":"a137d88b34d3b6d07d9f89deb9b29ca3",
  "notes":[
+  {
+   "v":"4.0.92",
+   "t":"• The ESP32 remembers why and when it switched its Wi-Fi off the last time (timer, switch/gesture or button) and shows it under Advanced - Wi-Fi, also after a power cycle"
+  },
   {
    "v":"4.0.91",
    "t":"• The page tells you when the manufacturer has a newer firmware for the C-20T gimbal than the one installed, with a link to the download"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.70",
    "t":"• O4 air unit dot: the O4 is now also recognised while the goggles are off (test – please check: O4 unplugged must show red)"
-  },
-  {
-   "v":"4.0.69",
-   "t":"• Header: three dots show what is there – Goggles, O4 air unit, Gimbal (green = there, red = missing)\n• Status LED new: green = goggles, O4 and gimbal there · red = gimbal missing · blue = O4 missing · yellow = goggles missing · purple = switch set but no receiver signal"
   }
  ],
  "gimbal":{
