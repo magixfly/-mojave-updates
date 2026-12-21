@@ -1,9 +1,13 @@
 {
- "fw":"4.0.93",
- "file":"firmware/C20T_HeadTracking_V4.0.93.bin",
- "size":1466320,
- "md5":"8d5e20fac2bb99bedb7d06466668fbaf",
+ "fw":"4.0.94",
+ "file":"firmware/C20T_HeadTracking_V4.0.94.bin",
+ "size":1466848,
+ "md5":"6c4a31453048f9e155d9d47fbae285cf",
  "notes":[
+  {
+   "v":"4.0.94",
+   "t":"• Goggles lost for 2 s or longer: tracking is switched off and stays off when the goggles return, until you switch it on again by switch or gesture (time adjustable, 0 = comes back by itself)\n• iNav OSD, pilot name: behind the pan angle GOG OK, or the fault NO GOG / NO O4 / NO GIM"
+  },
   {
    "v":"4.0.93",
    "t":"• Wi-Fi log under Advanced - Wi-Fi: every start, connection, lost connection and Wi-Fi off with the reason and the free memory; kept over a power cycle\n• The reason for the last Wi-Fi off is shown in the Wi-Fi section"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.72",
    "t":"• Status LED: red and green were swapped on the blue ESP32-S3-Zero – fixed (green = all there)\n• Profiles: example name is now Funjet"
-  },
-  {
-   "v":"4.0.71",
-   "t":"• Status LED: red and green were swapped on the blue ESP32-S3-Zero – fixed (green = all there)"
   }
  ],
  "gimbal":{
