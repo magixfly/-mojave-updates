@@ -1,10 +1,11 @@
 {
- "fw": "V2.78",
+ "fw": "V2.79",
  "board": "ESP32-S3-Touch-LCD-2",
  "datei": "Navi_update.bin",
- "groesse": 1373600,
- "md5": "ddcf3404c8b56b761e2170d633b5ab6b",
+ "groesse": 1374720,
+ "md5": "7d0ccd25d0b5561598e61b4f85da0c69",
  "neu": [
+  "V2.79: list of not available tiles (n/a) in PSRAM - RAM ran out again at zoom 19 (NET DEAD); area list shows progress inside a step (column x of y, there / to load / n/a) and free RAM",
   "V2.78: HDOP next to the satellites (EGPS 15 H1.4, orange above 2.5) - listens to the answer iNav gives RCDASH on the MT12",
   "V2.77: no \"MT12\" text at the top of the display any more (covered LQ/voltage) - blue dot only, MT12 stays bottom right",
   "V2.76: text next to the status dot; \"Load here first\" works also without position; self-check never restarts during an SD write (SD card hung); web page no longer blocks while the SD is busy",
