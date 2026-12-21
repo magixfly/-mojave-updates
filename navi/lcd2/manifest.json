@@ -1,10 +1,11 @@
 {
-  "fw": "V2.71",
+  "fw": "V2.72",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1371904,
-  "md5": "6001c488bef32a8fd48cbd3e413bde99",
+  "groesse": 1372304,
+  "md5": "608d18eab036fd72d751e4bb5ce9711a",
   "neu": [
+    "V2.72: setting 'MT12 mode': when armed (arm switch on, also 'WAIT' without GPS fix) or as soon as the MT12 is on; config.txt mtVerbinden",
     "V2.71: Navi listens for the MT12 also while in Wi-Fi (every 60 s, every 15 s when the MT12 was seen) - arming is noticed and the Navi switches to the MT12; no empty 'Maps 0 %' bar",
     "V2.70: maps unified - one bar 'Maps'; missing tiles from Core (one by one) -> PC -> tracker -> internet, no more copying all Core folders; 'around position' and places sent to the PC only from the model (MT12/Core), never home/phone/own GPS; finds the PC map centre again via the tracker when its address changed",
     "V2.69: area list continues after a restart/update - steps whose missing tiles were loaded are remembered as done too",
