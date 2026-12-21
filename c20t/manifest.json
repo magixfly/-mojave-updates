@@ -1,9 +1,13 @@
 {
- "fw":"4.0.95",
- "file":"firmware/C20T_HeadTracking_V4.0.95.bin",
- "size":1466848,
- "md5":"2029fc84578f0487a6ae3d19d5b21944",
+ "fw":"4.0.96",
+ "file":"firmware/C20T_HeadTracking_V4.0.96.bin",
+ "size":1467184,
+ "md5":"0cb5998ce86bbf89b256ca7ab9b87a68",
  "notes":[
+  {
+   "v":"4.0.96",
+   "t":"• Goggles lost: the camera now holds its position for 1 s (adjustable), only then it goes to the rest position and tracking stays off until you switch it on again - no more short swing to the front at gaps under 1 s\n• iNav OSD: G3 instead of GOG (G3 OK / NO G3)\n• iNav OSD, pilot name: choose on the page whether it shows the pan angle, the connections, or both"
+  },
   {
    "v":"4.0.95",
    "t":"• Goggles lost for 1 s or longer (was 2 s): camera goes to the rest position and stays there when the goggles return, until you switch tracking on again\n• The actions FPV mode, Horizon mode and FPV <-> Horizon now also switch tracking on again from the rest position\n• iNav OSD, pilot name: behind the pan angle GOG OK, or the fault NO GOG / NO O4 / NO GIM"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.75",
    "t":"• Wi-Fi power: 11 dBm is now the standard – measured, the page and downloads are 4–5 times faster than at 20 dBm\n• Header: Restart and Factory reset at the top of the page; during a firmware download all dots are red (paused)\n• Advanced: System is now called Wi-Fi\n• Factory reset keeps the network name, board type and LED colour order"
-  },
-  {
-   "v":"4.0.73",
-   "t":"• Header: Download config and Upload config are now also at the top of the page\n• The text editor for config.txt is removed (change the file: download, edit, upload)"
   }
  ],
  "gimbal":{
