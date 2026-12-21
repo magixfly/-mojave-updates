@@ -1,0 +1,26 @@
+### 431_ip195  –  2026-12-21 11:04:57
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+192.168.178.195 dev wlan0 lladdr 38:18:4c:36:18:9d DELAY 
+HTTP/1.1 302 Moved Temporarily
+Server: nginx
+Date: Mon, 21 Dec 2026 10:04:54 GMT
+Content-Type: text/html
+Content-Length: 154
+Connection: keep-alive
+Location: http://192.168.178.195:10000/contentshare/WebApp/index.html
+
+<html>
+<head><title>302 Found</title></head>
+<body bgcolor="white">
+<center><h1>302 Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+<title>302 Found
+5555: closed
+8090: closed
+8080: closed
+
+### Exit-Code: 127
