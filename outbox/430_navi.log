@@ -1,0 +1,9 @@
+### 430_navi  –  2026-12-21 11:02:10
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+11:02:10 V2.70 | 15 min 14 s · started by restart (update/settings) | V2.60 WATCHDOG after 230 s · loop 10 · tile 0 load 30 dl 1/1 count 1 phone 0 · web /api/status · RAM 82 k PSRAM 3224 k | loading from internet · 0 / 0 · 0.0/s | V30 · 22 areas · up to zoom 19 · Ride 20.11.2026 (tracker) · zoom 17 | 0 known · 0 sent · 0 places sent to PC | RAM 96 k (min 30 k) · PSRAM 3184 k free |pk g
+11:02:25 V2.70 | 15 min 29 s · started by restart (update/settings) | V2.60 WATCHDOG after 230 s · loop 10 · tile 0 load 30 dl 1/1 count 1 phone 0 · web /api/status · RAM 82 k PSRAM 3224 k | loading from internet · 0 / 0 · 0.0/s | V30 · 22 areas · up to zoom 19 · Ride 20.11.2026 (tracker) · zoom 17 | 0 known · 0 sent · 0 places sent to PC | RAM 96 k (min 30 k) · PSRAM 3192 k free |pk g
+11:02:40 V2.70 | 15 min 45 s · started by restart (update/settings) | V2.60 WATCHDOG after 230 s · loop 10 · tile 0 load 30 dl 1/1 count 1 phone 0 · web /api/status · RAM 82 k PSRAM 3224 k | loading from internet · 0 / 0 · 0.0/s | V30 · 22 areas · up to zoom 19 · Ride 20.11.2026 (tracker) · zoom 17 | 0 known · 0 sent · 0 places sent to PC | RAM 96 k (min 30 k) · PSRAM 3192 k free |pk g
+11:02:55 V2.70 | 16 min 0 s · started by restart (update/settings) | V2.60 WATCHDOG after 230 s · loop 10 · tile 0 load 30 dl 1/1 count 1 phone 0 · web /api/status · RAM 82 k PSRAM 3224 k | loading from internet · 0 / 0 · 0.0/s | V30 · 22 areas · up to zoom 19 · Ride 20.11.2026 (tracker) · zoom 17 | 0 known · 0 sent · 0 places sent to PC | RAM 92 k (min 30 k) · PSRAM 2968 k free |pk g
+
+### Exit-Code: 0
