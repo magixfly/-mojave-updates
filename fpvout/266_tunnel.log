@@ -1,0 +1,15 @@
+== 266_tunnel on mojave-fpv, 2026-12-21 16:16:55, FPV V1.9.96 ==
+[30%] package: VERSION = "V1.9.97"  active active 
+  [#] ip -4 address add 10.77.0.2/32 dev fpvsrv
+  [#] ip link set mtu 1280 up dev fpvsrv
+  [#] ip -4 route add 10.77.0.1/32 dev fpvsrv
+[50%] tunnel: answer from the server = 1, last handshake 0 s ago
+  through the tunnel: rtt min/avg/max/mdev = 12.863/16.171/24.370/3.190 ms
+  way to the internet still: 1.1.1.1 via 192.168.178.1 dev wlan0 src x uid 0 
+  starts with the Pi: enabled
+  ExecStart=/opt/fpv/mediamtx /etc/fpv/mediamtx.yml
+[80%] video server: active, settings file /etc/fpv/mediamtx.yml: 
+  from the Pi to the web address without login: 401 (401 = login asked, as it should be), certificate check 0 (0 = good)
+[100%] done
+
+== exit code 0, 65.5 s ==
