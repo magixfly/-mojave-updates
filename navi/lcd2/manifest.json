@@ -1,10 +1,11 @@
 {
-  "fw": "V2.73",
+  "fw": "V2.74",
   "board": "ESP32-S3-Touch-LCD-2",
   "datei": "Navi_update.bin",
-  "groesse": 1372336,
-  "md5": "9788f5dff376db31f706912cabe91781",
+  "groesse": 1372080,
+  "md5": "c1e94370458dfcbd28e0820ea61e2770",
   "neu": [
+    "V2.74: looks for the MT12 only when not connected to a Wi-Fi (no more short Wi-Fi breaks); includes V2.73 (WAIT = not armed)",
     "V2.73: fix V2.72 - 'WAIT' (no GPS fix) no longer counts as armed; it stayed on the MT12 also when disarmed",
     "V2.72: setting 'MT12 mode': when armed (arm switch on, also 'WAIT' without GPS fix) or as soon as the MT12 is on; config.txt mtVerbinden",
     "V2.71: Navi listens for the MT12 also while in Wi-Fi (every 60 s, every 15 s when the MT12 was seen) - arming is noticed and the Navi switches to the MT12; no empty 'Maps 0 %' bar",
