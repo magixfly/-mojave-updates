@@ -1,0 +1,28 @@
+== 278_v19106 on mojave-fpv, 2026-12-21 17:48:13, FPV V1.9.105 ==
+VERSION = "V1.9.106"
+active active 
+page: PAGE_V = "V1.9.106"  home arrow on the picture: 1
+[100%] done
+route: 404 14 bytes
+page mentions demo: 0
+--- cameras
+paths: {"paths": ["cam", "mic", "cam2", "cam2s", "cam3", "cam3s"]}
+places: ["/dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0", "/dev/v4l/by-id/usb-Microsoft_Microsoft\u00ae_LifeCam_HD-3000-video-index0"]
+Bus 001 Device 003: ID 045e:0810 Microsoft Corp. LifeCam HD-3000
+Bus 001 Device 004: ID 1bcf:2ced Sunplus Innovation Technology Inc. Hy RGB Came
+  /dev/video1 Microsoft® LifeCam HD-3000: Mi
+  /dev/video19 rpi-hevc-dec
+  /dev/video2 Microsoft® LifeCam HD-3000: Mi
+  /dev/video3 Hy RGB Came: Hy RGB Came
+  /dev/video4 Hy RGB Came: Hy RGB Came
+[    2.011242] usb 1-1.3: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[    2.011247] usb 1-1.3: Product: Microsoft® LifeCam HD-3000
+[    2.095217] usb 1-1.4: new high-speed USB device number 4 using xhci_hcd
+[    2.202083] usb 1-1.4: New USB device found, idVendor=1bcf, idProduct=2ced, bcdDevice= 5.20
+[    2.202096] usb 1-1.4: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+[    2.202100] usb 1-1.4: Product: Hy RGB Came
+18-  cam:
+35-  mic:
+46-  cam2:
+
+== exit code 0, 12.4 s ==
