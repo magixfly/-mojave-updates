@@ -1,0 +1,20 @@
+### 441_cpu  –  2026-12-21 13:11:12
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+ 13:11:12 up  2:31,  2 users,  load average: 7.20, 7.33, 8.02
+temp=57.4'C
+throttled=0x0
+    PID %CPU %MEM     ELAPSED COMMAND
+1460660  300  0.0       00:00 ps -eo pid,pcpu,pmem,etime,args --sort=-pcpu
+   1856 51.9  4.2    02:31:26 /usr/lib/chromium/chromium --type=gpu-process --gpu-recent-crash-count=0 --disable-dev-shm-usage --enable-gpu-rasterization --ozon
+   1966 44.3  4.7    02:31:23 /usr/lib/chromium/chromium --type=renderer --crashpad-handler-pid=0 --enable-crash-reporter=,built on Debian GNU/Linux 13 (trixie)
+   1294  9.3  6.5    02:31:34 /usr/lib/chromium/chromium --force-renderer-accessibility --enable-remote-extensions --show-component-extension-options --enable-g
+1458777  7.3  0.0       00:10 bash bridge.sh
+   1080  6.8  2.5    02:31:38 /usr/bin/labwc -m
+   1337  2.7  3.7    02:31:34 python3 /home/user1/Bodenstation/server.py
+     65  2.6  0.0    02:31:52 [kworker/u17:0-brcmf_wq/mmc1:0001:1]
+   1862  2.4  2.6    02:31:26 /usr/lib/chromium/chromium --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=none
+   3091  1.9  0.2    02:30:04 adb -L tcp:5037 fork-server server --reply-fd 4
+1460135  1.2  0.0       00:02 [kworker/u16:1-v3d_bin]
+
+### Exit-Code: 0
