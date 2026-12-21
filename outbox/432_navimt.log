@@ -1,0 +1,8 @@
+### 432_navimt  –  2026-12-21 11:21:10
+### Box: NICHT erreichbar (192.168.178.1:5555)
+
+V2.70 pk o mt {"pk": 6, "alt": 2053, "gps": false, "sats": 0, "lq": -1, "aktiv": false, "fm": "", "armed": false, "uid": "46:E8:8D:5C:B4:65", "fremd": "00:00:00:00:00:00", "ch": 6, "dg": [6, 6, 6, 0], "dg2": "channel-1 checks 0 \u00b7 frames on ch 1: 6 (ours 6) \u00b7 other MSP 0 (fn 0x0000) \u00b7 not MSP 0 (00  | loading from internet · 0 / 0 · 0.0/s 0 | {'t': 'V30 · 22 areas · up to zoom 19 · Ride 20.11.2026 (tracker) · zoom 18', 'p': 45}
+V2.70 pk o mt {"pk": 6, "alt": 2063, "gps": false, "sats": 0, "lq": -1, "aktiv": false, "fm": "", "armed": false, "uid": "46:E8:8D:5C:B4:65", "fremd": "00:00:00:00:00:00", "ch": 6, "dg": [6, 6, 6, 0], "dg2": "channel-1 checks 0 \u00b7 frames on ch 1: 6 (ours 6) \u00b7 other MSP 0 (fn 0x0000) \u00b7 not MSP 0 (00  | loading from internet · 0 / 0 · 0.0/s 0 | {'t': 'V30 · 22 areas · up to zoom 19 · Ride 20.11.2026 (tracker) · zoom 18', 'p': 45}
+V2.70 pk o mt {"pk": 6, "alt": 2073, "gps": false, "sats": 0, "lq": -1, "aktiv": false, "fm": "", "armed": false, "uid": "46:E8:8D:5C:B4:65", "fremd": "00:00:00:00:00:00", "ch": 6, "dg": [6, 6, 6, 0], "dg2": "channel-1 checks 0 \u00b7 frames on ch 1: 6 (ours 6) \u00b7 other MSP 0 (fn 0x0000) \u00b7 not MSP 0 (00  | loading from internet · 0 / 0 · 0.0/s 0 | {'t': 'V30 · 22 areas · up to zoom 19 · Ride 20.11.2026 (tracker) · zoom 18', 'p': 45}
+
+### Exit-Code: 0
