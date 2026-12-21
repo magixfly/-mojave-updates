@@ -1,9 +1,13 @@
 {
- "fw":"4.0.92",
- "file":"firmware/C20T_HeadTracking_V4.0.92.bin",
- "size":1464400,
- "md5":"a137d88b34d3b6d07d9f89deb9b29ca3",
+ "fw":"4.0.93",
+ "file":"firmware/C20T_HeadTracking_V4.0.93.bin",
+ "size":1466320,
+ "md5":"8d5e20fac2bb99bedb7d06466668fbaf",
  "notes":[
+  {
+   "v":"4.0.93",
+   "t":"• Wi-Fi log under Advanced - Wi-Fi: every start, connection, lost connection and Wi-Fi off with the reason and the free memory; kept over a power cycle\n• The reason for the last Wi-Fi off is shown in the Wi-Fi section"
+  },
   {
    "v":"4.0.92",
    "t":"• The ESP32 remembers why and when it switched its Wi-Fi off the last time (timer, switch/gesture or button) and shows it under Advanced - Wi-Fi, also after a power cycle"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.71",
    "t":"• Status LED: red and green were swapped on the blue ESP32-S3-Zero – fixed (green = all there)"
-  },
-  {
-   "v":"4.0.70",
-   "t":"• O4 air unit dot: the O4 is now also recognised while the goggles are off (test – please check: O4 unplugged must show red)"
   }
  ],
  "gimbal":{
