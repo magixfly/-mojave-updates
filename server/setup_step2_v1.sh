@@ -1,5 +1,5 @@
 #!/bin/bash
-# Mojave FPV - lock out an address after wrong passwords at the web login. Start with:  sudo bash ban.sh
+# Mojave FPV - lock out an address after wrong passwords at the web login. Start with:  sudo bash step2.sh
 # 5 wrong passwords within 10 minutes -> that address cannot reach the web pages for 10 minutes.
 # The same guard also watches the remote login to this server (ssh), with the usual rule of Ubuntu.
 set -euo pipefail
@@ -18,6 +18,17 @@ mkdir -p /var/log/caddy; chown caddy:caddy /var/log/caddy
 if ! grep -q "/var/log/caddy/access.log" /etc/caddy/Caddyfile; then
   cp /etc/caddy/Caddyfile /etc/caddy/Caddyfile.before-ban
   awk 'BEGIN{d=0} {print} !d && /^[^#[:space:]].*\{[[:space:]]*$/ {print "\tlog {\n\t\toutput file /var/log/caddy/access.log {\n\t\t\troll_size 5mb\n\t\t\troll_keep 3\n\t\t}\n\t}"; d=1}' /etc/caddy/Caddyfile.before-ban > /etc/caddy/Caddyfile
+fi
+# "switch user": /switch/driver lets only the driver in, /switch/viewer only the viewer - the browser then asks for the other login
+if ! grep -q "/switch/driver" /etc/caddy/Caddyfile; then
+  [ -s /etc/caddy/Caddyfile.before-ban ] || cp /etc/caddy/Caddyfile /etc/caddy/Caddyfile.before-ban
+  python3 - <<'PY'
+import re
+p = "/etc/caddy/Caddyfile"; s = open(p).read()
+h = {u: re.search(r"^\s*%s\s+(\S+)\s*$" % u, s, re.M).group(1) for u in ("driver", "viewer")}
+blk = "".join("\t\t@sw_%s path /switch/%s\n\t\thandle @sw_%s {\n\t\t\troute {\n\t\t\t\tbasicauth {\n\t\t\t\t\t%s %s\n\t\t\t\t}\n\t\t\t\tredir * / 302\n\t\t\t}\n\t\t}\n" % (u, u, u, u, h[u]) for u in ("driver", "viewer"))
+i = s.index("\t\t@video path"); open(p, "w").write(s[:i] + blk + s[i:])
+PY
 fi
 if ! caddy validate --config /etc/caddy/Caddyfile >/dev/null 2>/tmp/caddy.err; then
   echo "    STOP: the web server does not accept the change - taking it back:"; tail -2 /tmp/caddy.err
