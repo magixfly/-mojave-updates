@@ -1,10 +1,11 @@
 {
- "fw": "V2.79",
+ "fw": "V2.80",
  "board": "ESP32-S3-Touch-LCD-2",
  "datei": "Navi_update.bin",
  "groesse": 1374720,
- "md5": "7d0ccd25d0b5561598e61b4f85da0c69",
+ "md5": "5f36b72341bcdb06ba9363050f5644ee",
  "neu": [
+  "V2.80: display shows \"GPS\" instead of \"EGPS\" for the position via MT12",
   "V2.79: list of not available tiles (n/a) in PSRAM - RAM ran out again at zoom 19 (NET DEAD); area list shows progress inside a step (column x of y, there / to load / n/a) and free RAM",
   "V2.78: HDOP next to the satellites (EGPS 15 H1.4, orange above 2.5) - listens to the answer iNav gives RCDASH on the MT12",
   "V2.77: no \"MT12\" text at the top of the display any more (covered LQ/voltage) - blue dot only, MT12 stays bottom right",
