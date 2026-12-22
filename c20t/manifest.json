@@ -1,9 +1,14 @@
 {
- "fw":"4.103",
- "file":"firmware/C20T_HeadTracking_V4.103.bin",
- "size":1466896,
- "md5":"d452e29c6194a8cdff8843829b4033a5",
+ "fw":"4.999.30",
+ "ver":"4.30",
+ "file":"firmware/C20T_HeadTracking_V4.30.bin",
+ "size":1467024,
+ "md5":"0269744d36ebc57ebb0deaab28bf4ae1",
  "notes":[
+  {
+   "v":"4.30",
+   "t":"• Short version numbers: V4.30, then V4.31 and so on (it follows 4.103)"
+  },
   {
    "v":"4.103",
    "t":"• Short version numbers: V4.103 follows 4.0.102\n• Header more compact on phones (tap the status line to see all of it); Restart only at the bottom\n• Switch: the signal value from the radio (µs) and the recognised position are shown under Setup and Switch\n• Unused code removed"
@@ -83,10 +88,6 @@
   {
    "v":"4.0.83",
    "t":"• Factory values are now the settings of the reference model (Mojave with C-20T gimbal); the button under Advanced is called Set reference values\n• The own hotspot is always called ht-<model name>\n• Models Mojave and Funjet are on GitHub (card Model)"
-  },
-  {
-   "v":"4.0.82",
-   "t":"• One model per ESP32: the profile list on the ESP32 is gone. New card Model – ready-made models are loaded from GitHub (this phone or PC needs internet)\n• Download config / Upload config are simple again: one file with everything of this ESP32\n• Models never change Wi-Fi settings, LED colour order or board type"
   }
  ],
  "gimbal":{
