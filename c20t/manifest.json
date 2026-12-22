@@ -1,10 +1,14 @@
 {
- "fw":"4.999.33",
- "ver":"4.33",
- "file":"firmware/C20T_HeadTracking_V4.33.bin",
- "size":1466832,
- "md5":"cc54d0c7ad8e530400b91c5494a53ec1",
+ "fw":"4.999.34",
+ "ver":"4.34",
+ "file":"firmware/C20T_HeadTracking_V4.34.bin",
+ "size":1466080,
+ "md5":"24a265f13a0596cbcd165fb39bd93d29",
  "notes":[
+  {
+   "v":"4.34",
+   "t":"• iNav OSD: everything is now in the craft name (e.g. FPV S-12 P+140), sent with the simple command only. The pilot name is no longer used - setting it made the steering servo hang and the GPS drop out on the Mojave\n• Remove the element Pilot Name from the iNav OSD; the dropout number is on the web page only"
+  },
   {
    "v":"4.33",
    "t":"• iNav OSD: the flight controller no longer answers the texts from the ESP32 - its send pin stays silent (the answers probably disturbed the GPS on the Mojave)"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.88",
    "t":"• iNav OSD: no leftover letters behind the pan angle or the status any more\n• Pan angle right-aligned (PAN +140 / PAN   +4)\n• OSD update rate adjustable, 2 to 20 per second (new: 10, was 4)"
-  },
-  {
-   "v":"4.0.86",
-   "t":"• iNav OSD: the pan angle in degrees is sent as pilot name (put the OSD element Pilot Name on the screen; switch under Status in the iNav OSD)"
   }
  ],
  "gimbal":{
