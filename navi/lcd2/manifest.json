@@ -1,10 +1,11 @@
 {
- "fw": "V2.80",
+ "fw": "V2.81",
  "board": "ESP32-S3-Touch-LCD-2",
  "datei": "Navi_update.bin",
- "groesse": 1374704,
- "md5": "c325f434a7e9e2d4dae57bfb4fbad1ec",
+ "groesse": 1374784,
+ "md5": "f231c1c466d41b8b5e421bb1ff0b8cf4",
  "neu": [
+  "V2.81: shared area list only in the home network - in the phone hotspot only the driven route and the area around the position are loaded (saves mobile data)",
   "V2.80: display shows \"GPS\" instead of \"EGPS\" for the position via MT12",
   "V2.79: list of not available tiles (n/a) in PSRAM - RAM ran out again at zoom 19 (NET DEAD); area list shows progress inside a step (column x of y, there / to load / n/a) and free RAM",
   "V2.78: HDOP next to the satellites (EGPS 15 H1.4, orange above 2.5) - listens to the answer iNav gives RCDASH on the MT12",
