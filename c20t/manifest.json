@@ -1,10 +1,14 @@
 {
- "fw":"4.999.30",
- "ver":"4.30",
- "file":"firmware/C20T_HeadTracking_V4.30.bin",
- "size":1467024,
- "md5":"0269744d36ebc57ebb0deaab28bf4ae1",
+ "fw":"4.999.31",
+ "ver":"4.31",
+ "file":"firmware/C20T_HeadTracking_V4.31.bin",
+ "size":1466800,
+ "md5":"28e1613a53c040a4839b7fdd0419c869",
  "notes":[
+  {
+   "v":"4.31",
+   "t":"• iNav OSD: the texts are sent at most 2 times per second, fixed (the setting Updates per second is gone). With 10 per second the GPS of the flight controller dropped out while the gimbal was moving"
+  },
   {
    "v":"4.30",
    "t":"• Short version numbers: V4.30, then V4.31 and so on (it follows 4.103)"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.84",
    "t":"• Download config: the file is now really called config_ht_<model name>.txt (was config.txt)"
-  },
-  {
-   "v":"4.0.83",
-   "t":"• Factory values are now the settings of the reference model (Mojave with C-20T gimbal); the button under Advanced is called Set reference values\n• The own hotspot is always called ht-<model name>\n• Models Mojave and Funjet are on GitHub (card Model)"
   }
  ],
  "gimbal":{
