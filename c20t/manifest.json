@@ -1,9 +1,13 @@
 {
- "fw":"4.0.102",
- "file":"firmware/C20T_HeadTracking_V4.0.102.bin",
- "size":1469856,
- "md5":"9aaaf88892b726a87d4078754c15a683",
+ "fw":"4.103",
+ "file":"firmware/C20T_HeadTracking_V4.103.bin",
+ "size":1466896,
+ "md5":"d452e29c6194a8cdff8843829b4033a5",
  "notes":[
+  {
+   "v":"4.103",
+   "t":"• Short version numbers: V4.103 follows 4.0.102\n• Header more compact on phones (tap the status line to see all of it); Restart only at the bottom\n• Switch: the signal value from the radio (µs) and the recognised position are shown under Setup and Switch\n• Unused code removed"
+  },
   {
    "v":"4.0.102",
    "t":"• Save: the page said Saving failed although everything was saved - fixed\n• What's new: a long list now scrolls inside the header instead of running off the screen\n• After an update the page loads the new version by itself; after a restart it reads the settings again\n• Page in the background (other tab, screen off): no more requests to the ESP32\n• Zero point by switch also works while the air unit leaves out frames; a short failsafe of the air unit is held like a gap (no swing to the rest position)\n• Online check: after a failed try it waits 5 min instead of trying again and again"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.82",
    "t":"• One model per ESP32: the profile list on the ESP32 is gone. New card Model – ready-made models are loaded from GitHub (this phone or PC needs internet)\n• Download config / Upload config are simple again: one file with everything of this ESP32\n• Models never change Wi-Fi settings, LED colour order or board type"
-  },
-  {
-   "v":"4.0.81",
-   "t":"• Download config now saves everything in one file: the device settings and all models (profiles)\n• Upload config shows what is in the file – tick the device settings and the models you want on this ESP32"
   }
  ],
  "gimbal":{
