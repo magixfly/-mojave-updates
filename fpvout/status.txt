@@ -1,10 +1,10 @@
 mojave-fpv remote maintenance, FPV V1.9.108
-time      2026-12-22 22:59:47 CET
-uptime    up 1 day, 12 hours, 13 minutes
+time      2026-12-22 23:10:10 CET
+uptime    up 1 day, 12 hours, 23 minutes
 addresses 192.168.178.169 100.74.156.91 10.77.0.2 192.168.100.100 fd7a:115c:a1e0::7631:9c5c 2001:4bc9:a044:3e34:d482:4abf:41c3:19db
 wifi      Optimus Prime
 tailscale 100.74.156.91
-temp      75.5 C
+temp      81.3 C
 throttled throttled=0xe0000
 services  video=active bridge=active
 last      -
