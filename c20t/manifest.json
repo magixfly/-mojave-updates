@@ -1,10 +1,14 @@
 {
- "fw":"4.999.32",
- "ver":"4.32",
- "file":"firmware/C20T_HeadTracking_V4.32.bin",
- "size":1466784,
- "md5":"c3cb67cdd16ccae612e5a447a3bc651c",
+ "fw":"4.999.33",
+ "ver":"4.33",
+ "file":"firmware/C20T_HeadTracking_V4.33.bin",
+ "size":1466832,
+ "md5":"cc54d0c7ad8e530400b91c5494a53ec1",
  "notes":[
+  {
+   "v":"4.33",
+   "t":"• iNav OSD: the flight controller no longer answers the texts from the ESP32 - its send pin stays silent (the answers probably disturbed the GPS on the Mojave)"
+  },
   {
    "v":"4.32",
    "t":"• iNav OSD: with pan angle and connections both switched off, the pilot name is cleared - no old values stay on the screen"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.86",
    "t":"• iNav OSD: the pan angle in degrees is sent as pilot name (put the OSD element Pilot Name on the screen; switch under Status in the iNav OSD)"
-  },
-  {
-   "v":"4.0.85",
-   "t":"• Model list on GitHub shows for every model whether it is for the C-20T gimbal or for servos"
   }
  ],
  "gimbal":{
