@@ -1,9 +1,13 @@
 {
- "fw":"4.0.101",
- "file":"firmware/C20T_HeadTracking_V4.0.101.bin",
- "size":1468880,
- "md5":"9eaa17fcab610f9691b6279964d6f957",
+ "fw":"4.0.102",
+ "file":"firmware/C20T_HeadTracking_V4.0.102.bin",
+ "size":1469856,
+ "md5":"9aaaf88892b726a87d4078754c15a683",
  "notes":[
+  {
+   "v":"4.0.102",
+   "t":"• Save: the page said Saving failed although everything was saved - fixed\n• What's new: a long list now scrolls inside the header instead of running off the screen\n• After an update the page loads the new version by itself; after a restart it reads the settings again\n• Page in the background (other tab, screen off): no more requests to the ESP32\n• Zero point by switch also works while the air unit leaves out frames; a short failsafe of the air unit is held like a gap (no swing to the rest position)\n• Online check: after a failed try it waits 5 min instead of trying again and again"
+  },
   {
    "v":"4.0.101",
    "t":"• Dropout counter: the earlier runs are listed one below the other, numbered Run 1 to Run 5 (1 = the last one)"
@@ -83,10 +87,6 @@
   {
    "v":"4.0.81",
    "t":"• Download config now saves everything in one file: the device settings and all models (profiles)\n• Upload config shows what is in the file – tick the device settings and the models you want on this ESP32"
-  },
-  {
-   "v":"4.0.80",
-   "t":"• The button Set measured values is now on the page under Advanced (no longer in the header)"
   }
  ],
  "gimbal":{
