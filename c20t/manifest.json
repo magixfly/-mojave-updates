@@ -1,10 +1,14 @@
 {
- "fw":"4.999.31",
- "ver":"4.31",
- "file":"firmware/C20T_HeadTracking_V4.31.bin",
- "size":1466800,
- "md5":"28e1613a53c040a4839b7fdd0419c869",
+ "fw":"4.999.32",
+ "ver":"4.32",
+ "file":"firmware/C20T_HeadTracking_V4.32.bin",
+ "size":1466784,
+ "md5":"c3cb67cdd16ccae612e5a447a3bc651c",
  "notes":[
+  {
+   "v":"4.32",
+   "t":"• iNav OSD: with pan angle and connections both switched off, the pilot name is cleared - no old values stay on the screen"
+  },
   {
    "v":"4.31",
    "t":"• iNav OSD: the texts are sent at most 2 times per second, fixed (the setting Updates per second is gone). With 10 per second the GPS of the flight controller dropped out while the gimbal was moving"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.85",
    "t":"• Model list on GitHub shows for every model whether it is for the C-20T gimbal or for servos"
-  },
-  {
-   "v":"4.0.84",
-   "t":"• Download config: the file is now really called config_ht_<model name>.txt (was config.txt)"
   }
  ],
  "gimbal":{
