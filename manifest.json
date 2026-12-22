@@ -1,8 +1,8 @@
 {
- "fw": "V2.119",
- "fwDatei": "firmware/Core_V2.119.bin",
- "fwGroesse": 2079216,
- "fwMd5": "081b9db7c2b7d690b9e14187d7716ee7",
+ "fw": "V2.120",
+ "fwDatei": "firmware/Core_V2.120.bin",
+ "fwGroesse": 2083168,
+ "fwMd5": "c143239e210f3d835018f988bd9110f0",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.120",
+   "t": [
+    "Page: lower header on the phone, no browser pop-ups (question bar at the bottom), bigger switches on touch screens, no errors on empty answers, Wi-Fi off needs two presses"
+   ]
+  },
+  {
    "v": "V2.119",
    "t": [
     "Rescue: hold the BOOT button for 3 s – Core hotspot and Wi-Fi on at full power until power off (described on the System page). Wi-Fi passwords are shown in plain text"
@@ -169,12 +175,6 @@
    "v": "V2.106",
    "t": [
     "Display settings: switch Display on/off is now the first entry"
-   ]
-  },
-  {
-   "v": "V2.105",
-   "t": [
-    "Display settings: switch is now simply Display on/off (off = nothing is sent to the display)"
    ]
   }
  ]

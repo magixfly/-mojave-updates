@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.120",
+  "t": [
+   "Page: lower header on the phone, no browser pop-ups (question bar at the bottom), bigger switches on touch screens, no errors on empty answers, Wi-Fi off needs two presses"
+  ]
+ },
+ {
   "v": "V2.119",
   "t": [
    "Rescue: hold the BOOT button for 3 s – Core hotspot and Wi-Fi on at full power until power off (described on the System page). Wi-Fi passwords are shown in plain text"
