@@ -1,10 +1,14 @@
 {
- "fw":"4.999.34",
- "ver":"4.34",
- "file":"firmware/C20T_HeadTracking_V4.34.bin",
- "size":1466080,
- "md5":"24a265f13a0596cbcd165fb39bd93d29",
+ "fw":"4.999.35",
+ "ver":"4.35",
+ "file":"firmware/C20T_HeadTracking_V4.35.bin",
+ "size":1466256,
+ "md5":"e32c29403a2a31d07da4f2d04283d4fc",
  "notes":[
+  {
+   "v":"4.35",
+   "t":"• Check for update finds a new version at once: GitHub no longer hands out its up to 5 minutes old copy of the update list"
+  },
   {
    "v":"4.34",
    "t":"• iNav OSD: everything is now in the craft name (e.g. FPV S-12 P+140), sent with the simple command only. The pilot name is no longer used - setting it made the steering servo hang and the GPS drop out on the Mojave\n• Remove the element Pilot Name from the iNav OSD; the dropout number is on the web page only"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.89",
    "t":"• iNav OSD: the firmware version of the gimbal is shown behind the pan angle (PAN +140 FW:4.0)"
-  },
-  {
-   "v":"4.0.88",
-   "t":"• iNav OSD: no leftover letters behind the pan angle or the status any more\n• Pan angle right-aligned (PAN +140 / PAN   +4)\n• OSD update rate adjustable, 2 to 20 per second (new: 10, was 4)"
   }
  ],
  "gimbal":{
