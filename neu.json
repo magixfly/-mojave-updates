@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.121",
+  "t": [
+   "Autonomous: new bench test (car jacked up, no GPS, throttle max 10 %). Log: FC restart after the Configurator is no longer shown as FC has no power"
+  ]
+ },
+ {
   "v": "V2.120",
   "t": [
    "Page: lower header on the phone, no browser pop-ups (question bar at the bottom), bigger switches on touch screens, no errors on empty answers, Wi-Fi off needs two presses"

@@ -1,8 +1,8 @@
 {
- "fw": "V2.120",
- "fwDatei": "firmware/Core_V2.120.bin",
- "fwGroesse": 2083168,
- "fwMd5": "c143239e210f3d835018f988bd9110f0",
+ "fw": "V2.121",
+ "fwDatei": "firmware/Core_V2.121.bin",
+ "fwGroesse": 2084304,
+ "fwMd5": "4faf79ff2ae358d38203a413f6fa4ec1",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.121",
+   "t": [
+    "Autonomous: new bench test (car jacked up, no GPS, throttle max 10 %). Log: FC restart after the Configurator is no longer shown as FC has no power"
+   ]
+  },
+  {
    "v": "V2.120",
    "t": [
     "Page: lower header on the phone, no browser pop-ups (question bar at the bottom), bigger switches on touch screens, no errors on empty answers, Wi-Fi off needs two presses"
@@ -169,12 +175,6 @@
    "v": "V2.107",
    "t": [
     "FC line protection: no more false FC has no power (the FC went offline for about 1 s when the Core was busy, e.g. saving settings)"
-   ]
-  },
-  {
-   "v": "V2.106",
-   "t": [
-    "Display settings: switch Display on/off is now the first entry"
    ]
   }
  ]
