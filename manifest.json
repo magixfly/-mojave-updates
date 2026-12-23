@@ -1,8 +1,8 @@
 {
- "fw": "V2.140",
- "fwDatei": "firmware/Core_V2.140.bin",
- "fwGroesse": 2132128,
- "fwMd5": "9651a42f99ddbbdb7f3412faa5799e23",
+ "fw": "V2.141",
+ "fwDatei": "firmware/Core_V2.141.bin",
+ "fwGroesse": 2135664,
+ "fwMd5": "0b337d2e1a60835b84d432517c42f42a",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.141",
+   "t": [
+    "Autonomous: braking (stop points, route end, too fast, after an abort), calmer steering at speed"
+   ]
+  },
+  {
    "v": "V2.140",
    "t": [
     "Autonomous: top speed also for routes from the Route Planner"
@@ -169,12 +175,6 @@
    "v": "V2.127",
    "t": [
     "Page: new tab Autonomous (settings, test, follow a ride, LiDAR); the Drift tab keeps only the drift cards"
-   ]
-  },
-  {
-   "v": "V2.126",
-   "t": [
-    "Autonomous: bench test may give up to 20 % throttle (INAV does not pass on the first 10 %)"
    ]
   }
  ]

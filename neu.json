@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.141",
+  "t": [
+   "Autonomous: braking (stop points, route end, too fast, after an abort), calmer steering at speed"
+  ]
+ },
+ {
   "v": "V2.140",
   "t": [
    "Autonomous: top speed also for routes from the Route Planner"
