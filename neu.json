@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.127",
+  "t": [
+   "Page: new tab Autonomous (settings, test, follow a ride, LiDAR); the Drift tab keeps only the drift cards"
+  ]
+ },
+ {
   "v": "V2.126",
   "t": [
    "Autonomous: bench test may give up to 20 % throttle (INAV does not pass on the first 10 %)"

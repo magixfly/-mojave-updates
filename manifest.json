@@ -1,8 +1,8 @@
 {
- "fw": "V2.126",
- "fwDatei": "firmware/Core_V2.126.bin",
- "fwGroesse": 2086112,
- "fwMd5": "afdb857323aa732371b69b0a971b80ec",
+ "fw": "V2.127",
+ "fwDatei": "firmware/Core_V2.127.bin",
+ "fwGroesse": 2086384,
+ "fwMd5": "8c0c319a39509a2727885e9edb51d2a1",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.127",
+   "t": [
+    "Page: new tab Autonomous (settings, test, follow a ride, LiDAR); the Drift tab keeps only the drift cards"
+   ]
+  },
+  {
    "v": "V2.126",
    "t": [
     "Autonomous: bench test may give up to 20 % throttle (INAV does not pass on the first 10 %)"
@@ -169,12 +175,6 @@
    "v": "V2.113",
    "t": [
     "System page: new button Restart FC (press twice, only when disarmed)"
-   ]
-  },
-  {
-   "v": "V2.112",
-   "t": [
-    "OSD preview uses the grid of the INAV video system (e.g. DJIWTF 60 × 22 instead of 53 × 20)"
    ]
   }
  ]
