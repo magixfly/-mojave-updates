@@ -48,7 +48,7 @@ class Updater {
     }
     static boolean check2(MainActivity a) throws Exception {
         int cur = a.getPackageManager().getPackageInfo(a.getPackageName(), 0).versionCode;
-        int neu = Integer.parseInt(get(BASE + "ver.txt").trim()); online = neu;
+        int neu = Integer.parseInt(get(BASE + "ver.txt?t=" + System.currentTimeMillis())   /* 2.79: GitHub keeps files up to 5 min */.trim()); online = neu;
         if (neu <= cur) { st = ""; pct = -1; return false; }
         st = "Downloading " + vn(neu) + " …";
         Log.d("CTAP", "Update " + cur + " -> " + neu);

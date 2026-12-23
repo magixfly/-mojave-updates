@@ -106,11 +106,11 @@ class BoxBridge {
     // ---------------------------------------------------------------- Update ohne Nachfrage (root)
     static void update(Context c) throws Exception {
         int cur = c.getPackageManager().getPackageInfo(c.getPackageName(), 0).versionCode;
-        int neu = Integer.parseInt(new String(get(RAW + "apk/ver.txt"), "UTF-8").trim());
+        int neu = Integer.parseInt(new String(get(RAW + "apk/ver.txt?t=" + System.currentTimeMillis()), "UTF-8").trim());
         if (neu <= cur) return;
         state = "Update " + cur + " → " + neu;
         Log.d("CTBB", state);
-        byte[] apk = get(RAW + "apk/CoreTracker.apk");
+        byte[] apk = get(RAW + "apk/CoreTracker.apk?t=" + System.currentTimeMillis())   /* 2.79: no 5-min-old copy (fixed file name) */;
         java.io.File f = new java.io.File(c.getExternalCacheDir() != null ? c.getExternalCacheDir() : c.getCacheDir(), "ct_update.apk");
         java.io.FileOutputStream fo = new java.io.FileOutputStream(f); fo.write(apk); fo.close();
         f.setReadable(true, false);
