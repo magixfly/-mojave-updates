@@ -1,0 +1,101 @@
+== 281_usbcam on mojave-fpv, 2026-12-23 09:18:44, FPV V1.9.108 ==
+== usb devices
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub
+Bus 001 Device 003: ID 045e:0810 Microsoft Corp. LifeCam HD-3000
+Bus 001 Device 073: ID 1286:4e31 Marvell Semiconductor, Inc. Mobile Composite Device Bus
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+    |__ Port 001: Dev 002, If 0, Class=Hub, Driver=hub/4p, 480M
+        |__ Port 002: Dev 073, If 0, Class=Wireless, Driver=rndis_host, 480M
+        |__ Port 002: Dev 073, If 1, Class=CDC Data, Driver=rndis_host, 480M
+        |__ Port 002: Dev 073, If 2, Class=Vendor Specific Class, Driver=[none],
+        |__ Port 002: Dev 073, If 4, Class=Vendor Specific Class, Driver=[none],
+        |__ Port 002: Dev 073, If 6, Class=Vendor Specific Class, Driver=[none],
+        |__ Port 003: Dev 003, If 0, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 003: Dev 003, If 1, Class=Video, Driver=uvcvideo, 480M
+        |__ Port 003: Dev 003, If 2, Class=Audio, Driver=snd-usb-audio, 480M
+        |__ Port 003: Dev 003, If 3, Class=Audio, Driver=snd-usb-audio, 480M
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 5000M
+== video devices
+bcm2835-codec-decode (platform:bcm2835-codec):
+	/dev/video10
+	/dev/video11
+	/dev/video12
+	/dev/video18
+	/dev/video31
+
+bcm2835-isp (platform:bcm2835-isp):
+	/dev/video13
+	/dev/video14
+	/dev/video15
+	/dev/video16
+	/dev/video20
+	/dev/video21
+	/dev/video22
+	/dev/video23
+	/dev/media0
+	/dev/media3
+
+unicam (platform:fe801000.csi):
+	/dev/video0
+	/dev/media1
+
+rpi-hevc-dec (platform:rpi-hevc-dec):
+	/dev/video19
+	/dev/media2
+
+Microsoft® LifeCam HD-3000: Mi (usb-0000:01:00.0-1.3):
+	/dev/video1
+	/dev/video2
+== config
+cam2_enable = 1;cam2_device = auto # auto = first USB camera, or e.g. /dev/video2;cam2_width = 1280;cam2_height = 720;cam2_fps = 30;cam2_bitrate_kbps = 3500;cam2_pipeline = sw;cam2_pip_width = 640;cam2_pip_height = 480;cam2_pip_fps = 30;cam2_pip_bitrate_kbps = 500;cam2_vflip = 0;cam2_brightness_pct = -1;cam2_backlight = 0;
+
+== mediamtx paths
+cam ready readers 1
+cam2 NOT ready readers 0
+cam2s NOT ready readers 0
+cam3 NOT ready readers 0
+cam3s NOT ready readers 0
+mic ready readers 0
+== services
+fpv-bridge.service    loaded active running Mojave FPV LTE - telemetry and control bridge
+fpv-mediamtx.service  loaded active running Mojave FPV LTE - video server (MediaMTX)
+fpv-remote.service    loaded active running Mojave FPV LTE - remote maintenance over GitHu
+fpv-setup.service     loaded active exited  Mojave FPV LTE - apply fpv-config.txt
+fpv-stickpage.service loaded active running FPV: settings page of the LTE stick, passed th
+fpv-wifi-retry.timer  loaded active waiting Mojave FPV - look every minute whether the Wi-
+== video log (last lines about cam2/cam3)
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+2026/12/23 09:17:26 INF [path cam2] runOnDemand command exited: command exited with code 1
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+2026/12/23 09:17:36 INF [path cam2] runOnDemand command exited: command exited with code 1
+2026/12/23 09:17:41 INF [path cam2] runOnDemand command stopped: timed out
+2026/12/23 09:17:41 INF [WebRTC] [session f0aaf0cf] closed: source of path 'cam2' has timed out
+2026/12/23 09:17:41 INF [WebRTC] [session 19889d74] closed: source of path 'cam2' has timed out
+2026/12/23 09:17:45 INF [path cam2] runOnDemand command started
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+2026/12/23 09:17:50 INF [path cam2] runOnDemand command exited: command exited with code 1
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+2026/12/23 09:18:00 INF [path cam2] runOnDemand command exited: command exited with code 1
+2026/12/23 09:18:05 INF [path cam2] runOnDemand command stopped: timed out
+2026/12/23 09:18:05 INF [WebRTC] [session 539ea2ae] closed: source of path 'cam2' has timed out
+2026/12/23 09:18:08 INF [path cam2] runOnDemand command started
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+2026/12/23 09:18:13 INF [path cam2] runOnDemand command exited: command exited with code 1
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+2026/12/23 09:18:23 INF [path cam2] runOnDemand command exited: command exited with code 1
+2026/12/23 09:18:28 INF [path cam2] runOnDemand command stopped: timed out
+2026/12/23 09:18:28 INF [WebRTC] [session e9bfc19d] closed: source of path 'cam2' has timed out
+2026/12/23 09:18:31 INF [path cam2] runOnDemand command started
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+2026/12/23 09:18:36 INF [path cam2] runOnDemand command exited: command exited with code 1
+[usbcam] cam2: camera /dev/v4l/by-id/usb-SBJS-240520-H_Hy_RGB_Came_01.00.00-video-index0 is not plugged in
+== kernel usb, last 2 h
+== drops whole uptime
+      3 usb 1-1.2
+    240 usb 1-1.4
+temp temp=71.1'C throttled=0xe0000 load 0.27 0.36 0.33
+[100%] done
+
+== exit code 0, 0.3 s ==
