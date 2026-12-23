@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.133",
+  "t": [
+   "Autonomous: gentle pull-away, learning at low speed, throttle never negative"
+  ]
+ },
+ {
   "v": "V2.132",
   "t": [
    "Fix: learning and following never started (GPS fix value)"

@@ -1,8 +1,8 @@
 {
- "fw": "V2.132",
- "fwDatei": "firmware/Core_V2.132.bin",
- "fwGroesse": 2120656,
- "fwMd5": "1f7a6921fce5842b2312e7205dac40e9",
+ "fw": "V2.133",
+ "fwDatei": "firmware/Core_V2.133.bin",
+ "fwGroesse": 2121680,
+ "fwMd5": "c1b14b7a8a482c5ffdd300d10605ce00",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.133",
+   "t": [
+    "Autonomous: gentle pull-away, learning at low speed, throttle never negative"
+   ]
+  },
+  {
    "v": "V2.132",
    "t": [
     "Fix: learning and following never started (GPS fix value)"
@@ -169,12 +175,6 @@
    "v": "V2.119",
    "t": [
     "Rescue: hold the BOOT button for 3 s – Core hotspot and Wi-Fi on at full power until power off (described on the System page). Wi-Fi passwords are shown in plain text"
-   ]
-  },
-  {
-   "v": "V2.118",
-   "t": [
-    "Wi-Fi: new setting Wi-Fi power (2–20 dBm) – lower power disturbs the head tracker ESP and GPS less"
    ]
   }
  ]
