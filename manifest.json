@@ -1,8 +1,8 @@
 {
- "fw": "V2.134",
- "fwDatei": "firmware/Core_V2.134.bin",
- "fwGroesse": 2122176,
- "fwMd5": "3674e324dbfc3925d6f34fba94f3e612",
+ "fw": "V2.135",
+ "fwDatei": "firmware/Core_V2.135.bin",
+ "fwGroesse": 2126816,
+ "fwMd5": "39adabbc8b06d7e5fcf90b728ec631b6",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.135",
+   "t": [
+    "Finer throttle, calmer speed control, learning with smoothed turn rate, ride length and auto flag in the ride list, OSD fix"
+   ]
+  },
+  {
    "v": "V2.134",
    "t": [
     "Learning: steering angle only from gentle corners (below 0.3 g)"
@@ -169,12 +175,6 @@
    "v": "V2.121",
    "t": [
     "Autonomous: new bench test (car jacked up, no GPS, throttle max 10 %). Log: FC restart after the Configurator is no longer shown as FC has no power"
-   ]
-  },
-  {
-   "v": "V2.120",
-   "t": [
-    "Page: lower header on the phone, no browser pop-ups (question bar at the bottom), bigger switches on touch screens, no errors on empty answers, Wi-Fi off needs two presses"
    ]
   }
  ]
