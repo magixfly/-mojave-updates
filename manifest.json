@@ -1,8 +1,8 @@
 {
- "fw": "V2.135",
- "fwDatei": "firmware/Core_V2.135.bin",
- "fwGroesse": 2126816,
- "fwMd5": "39adabbc8b06d7e5fcf90b728ec631b6",
+ "fw": "V2.136",
+ "fwDatei": "firmware/Core_V2.136.bin",
+ "fwGroesse": 2127616,
+ "fwMd5": "e1a315042ca33ff964f46e561a0a08e7",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.136",
+   "t": [
+    "Autonomous: approach phase – the car may start away from the route"
+   ]
+  },
+  {
    "v": "V2.135",
    "t": [
     "Finer throttle, calmer speed control, learning with smoothed turn rate, ride length and auto flag in the ride list, OSD fix"
@@ -169,12 +175,6 @@
    "v": "V2.122",
    "t": [
     "System: new switch Wi-Fi off when armed (switch it off for bench tests, on again before driving)"
-   ]
-  },
-  {
-   "v": "V2.121",
-   "t": [
-    "Autonomous: new bench test (car jacked up, no GPS, throttle max 10 %). Log: FC restart after the Configurator is no longer shown as FC has no power"
    ]
   }
  ]

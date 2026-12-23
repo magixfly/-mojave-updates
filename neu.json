@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.136",
+  "t": [
+   "Autonomous: approach phase – the car may start away from the route"
+  ]
+ },
+ {
   "v": "V2.135",
   "t": [
    "Finer throttle, calmer speed control, learning with smoothed turn rate, ride length and auto flag in the ride list, OSD fix"
