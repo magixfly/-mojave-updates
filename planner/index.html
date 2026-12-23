@@ -73,7 +73,7 @@ td.act{width:112px}td.act button{padding:3px 8px;border-radius:6px}
 .fni{background:#ef4444;border:2px solid #fff;border-radius:3px;width:12px;height:12px}
 .car{width:26px;height:26px}
 .leaflet-container{font:inherit}
-@media(max-width:800px){#search input{width:140px}#legend{display:none}}
+@media(max-width:800px){#search{top:auto;bottom:30px;left:10px;right:58px}#search input{flex:1;width:auto;min-width:0}#legend{display:none}#modebar{max-width:calc(100% - 64px)}}
 @media print{@page{size:A4;margin:12mm}#top,#mapwrap,#cmds,.card,.act,#toast{display:none!important}body{background:#fff;color:#000}th{background:#fff;color:#000}td,th{border-color:#999}tr.sel td{background:#fff}td.note{color:#000}input,select{border:0;background:#fff;color:#000}}
 </style>
 </head>
@@ -105,6 +105,8 @@ td.act{width:112px}td.act button{padding:3px 8px;border-radius:6px}
   <button data-m="fence">Draw fence</button>
   <button data-m="pan">Move map only</button>
   <button id="bFit">Fit</button>
+  <button id="bMe" title="Show where this phone, tablet or PC is">My position</button>
+  <button id="bMeWp" style="display:none">+ WP here</button>
  </div>
  <div id="search"><input id="q" placeholder="Place in Austria, Google Maps link, Plus Code or 48.19, 15.61"><button id="qGo">Go</button></div>
  <div id="hud"><b id="hudV">0</b> km/h · <span id="hudT">0:00</span> · <span id="hudD">0 m</span><div id="hudE" class="hint"></div></div>
@@ -174,7 +176,7 @@ td.act{width:112px}td.act button{padding:3px 8px;border-radius:6px}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 'use strict';
-const VER='1.3';
+const VER='1.4';
 const $=id=>document.getElementById(id);
 const ZENT=(location.port==='8091')?location.origin:'http://localhost:8091';
 const G=9.81, KMH=3.6;
@@ -418,6 +420,22 @@ $('bCoreLoad').onclick=async()=>{const n=$('coreRt').value;if(!n){toast('No rout
 $('bCoreDel').onclick=async()=>{const n=$('coreRt').value;if(!n){toast('No route chosen');return}if(!confirmBox('Delete “'+n+'” on the Core?'))return;const r=await coreFetch('/api/route?n='+encodeURIComponent(n),{method:'DELETE'});toast(r.ok?'Deleted on the Core: '+n:'Not deleted: '+r.text,4000);coreCheck(true)};
 $('bCRide').onclick=async()=>{const p=$('cRides').value;if(!p){toast('No ride chosen');return}bar(30,'Loading ride from the Core');const r=await coreFetch('/dl?p='+encodeURIComponent(p));bar(null);
  try{if(!r.ok)throw new Error(r.text);rides=[parseRide(r.text,p.replace('/fahrten/','').replace(/\//g,'_'))];lastA=analyse(rides);ride=rides[0];showLearn()}catch(e){toast('Cannot load: '+e.message,5000)}};
+
+/* ---------- own position (GPS of the phone, tablet or PC that shows this page) ---------- */
+const me={id:null,mk:null,ring:null,ll:null,acc:0,first:true};
+function meStop(){if(me.id!=null)navigator.geolocation.clearWatch(me.id);me.id=null;[me.mk,me.ring].forEach(l=>l&&map.removeLayer(l));me.mk=me.ring=null;me.ll=null;$('bMe').classList.remove('on');$('bMe').textContent='My position';$('bMeWp').style.display='none'}
+$('bMe').onclick=()=>{
+ if(me.id!=null){if(me.ll&&dist(me.ll,[map.getCenter().lat,map.getCenter().lng])>15){map.setView(me.ll,Math.max(map.getZoom(),19));return}meStop();return}
+ if(!navigator.geolocation){toast('This browser gives no position');return}
+ me.first=true;$('bMe').classList.add('on');toast('Looking for your position…',4000);
+ me.id=navigator.geolocation.watchPosition(p=>{me.ll=[p.coords.latitude,p.coords.longitude];me.acc=p.coords.accuracy||0;
+   if(!me.mk){me.ring=L.circle(me.ll,{radius:me.acc,color:'#38bdf8',weight:1,fillOpacity:.12,interactive:false}).addTo(map);me.mk=L.circleMarker(me.ll,{radius:8,color:'#fff',weight:3,fillColor:'#0ea5e9',fillOpacity:1,interactive:false}).addTo(map)}
+   else{me.mk.setLatLng(me.ll);me.ring.setLatLng(me.ll);me.ring.setRadius(me.acc)}
+   $('bMe').textContent='My position ±'+Math.round(me.acc)+' m';$('bMeWp').style.display='';
+   if(me.first){me.first=false;map.setView(me.ll,Math.max(map.getZoom(),19))}},
+  e=>{if(e.code===1){toast('Position not allowed. Allow “Location” for this page in the browser settings.',7000);meStop()}else if(!me.ll)toast('No position yet - still trying (GPS needs open sky)',5000)},  /* a short dropout must not end the display */
+  {enableHighAccuracy:true,maximumAge:2000,timeout:20000})};
+$('bMeWp').onclick=()=>{if(!me.ll)return;snap();const at=sel>=0?sel+1:M.items.length;M.items.splice(at,0,{cmd:'WP',lat:+me.ll[0].toFixed(7),lon:+me.ll[1].toFixed(7),max:null});fixJumps(at,1);sel=at;changed();toast('Waypoint set at your position (±'+Math.round(me.acc)+' m)')};
 
 /* ---------- search ---------- */
 function llFrom(t){const m=t.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/)||t.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/)||t.match(/[?&](?:q|query|ll|destination|center)=(-?\d+\.\d+)(?:,|%2C)\s*(-?\d+\.\d+)/)||t.match(/^\s*(-?\d{1,2}\.\d+)\s*[,; ]\s*(-?\d{1,3}\.\d+)\s*$/);return m?[+m[1],+m[2]]:null}
