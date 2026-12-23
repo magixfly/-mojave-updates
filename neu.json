@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.130",
+  "t": [
+   "Autonomous: dry run for a car on a stand (steering and route commands real, throttle 0, no GPS)"
+  ]
+ },
+ {
   "v": "V2.129",
   "t": [
    "Routes from the Route Planner (.route.json), new route actions, CORS"

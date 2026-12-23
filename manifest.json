@@ -1,8 +1,8 @@
 {
- "fw": "V2.129",
- "fwDatei": "firmware/Core_V2.129.bin",
- "fwGroesse": 2107360,
- "fwMd5": "b1e7c0df689d40e6c7159f058d8c0055",
+ "fw": "V2.130",
+ "fwDatei": "firmware/Core_V2.130.bin",
+ "fwGroesse": 2112224,
+ "fwMd5": "473982c30100bf83278c626c41aaee7f",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.130",
+   "t": [
+    "Autonomous: dry run for a car on a stand (steering and route commands real, throttle 0, no GPS)"
+   ]
+  },
+  {
    "v": "V2.129",
    "t": [
     "Routes from the Route Planner (.route.json), new route actions, CORS"
@@ -169,12 +175,6 @@
    "v": "V2.116",
    "t": [
     "System page: card GPS test (Radio off 10 min) removed"
-   ]
-  },
-  {
-   "v": "V2.115",
-   "t": [
-    "Configurator bridge: the address is shown as IP:port only (without tcp://)"
    ]
   }
  ]
