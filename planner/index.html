@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Mojave Route Planner</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='3' y='3' width='58' height='58' rx='12' fill='%230e1420' stroke='%233d8bfd' stroke-width='4'/%3E%3Ctext x='32' y='40' font-family='Arial Black,Arial' font-weight='900' font-size='24' text-anchor='middle' fill='%23fff'%3ERP%3C/text%3E%3Crect x='14' y='47' width='36' height='5' rx='2' fill='%23ff8a00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:14px system-ui,Segoe UI,sans-serif;background:#0b0f14;color:#e6edf3}
+#top{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:6px 8px;background:#111820;border-bottom:1px solid #223}
+#top h1{font-size:15px;margin:0 8px 0 0;white-space:nowrap}
+#top h1 b{color:#3d8bfd}
+button,select,input{font:inherit}
+button{background:#1f2d3d;color:#e6edf3;border:1px solid #35506b;border-radius:8px;padding:7px 10px;cursor:pointer}
+button:hover{border-color:#60a5fa}
+button.on{background:#2563eb;border-color:#60a5fa}
+button.red{border-color:#ef4444;color:#fca5a5}
+button:disabled{opacity:.45;cursor:not-allowed}
+input,select{background:#0b0f14;color:#e6edf3;border:1px solid #35506b;border-radius:6px;padding:5px 6px}
+input[type=number]{width:74px}
+input.w{width:122px}
+#name{width:170px}
+.sep{width:1px;height:26px;background:#2a3b4d;margin:0 4px}
+#mapwrap{position:relative;height:56vh;min-height:260px}
+#map{position:absolute;inset:0;background:#05080b}
+#hud{position:absolute;left:10px;bottom:10px;z-index:500;background:#111820e6;border:1px solid #35506b;border-radius:10px;padding:6px 10px;display:none;min-width:230px}
+#hud b{font-size:22px}
+#legend{position:absolute;right:56px;bottom:24px;z-index:500;background:#111820e6;border:1px solid #35506b;border-radius:10px;padding:5px 8px;font-size:12px}
+#legend i{display:inline-block;width:120px;height:8px;border-radius:4px;vertical-align:middle;margin:0 6px;background:linear-gradient(90deg,hsl(210,90%,55%),hsl(140,90%,50%),hsl(60,90%,50%),hsl(0,90%,55%))}
+#modebar{position:absolute;left:10px;top:10px;z-index:500;display:flex;gap:4px;flex-wrap:wrap;max-width:calc(100% - 70px)}
+#modebar button{background:#111820e6}
+#modebar button.on{background:#2563eb}
+#search{position:absolute;right:10px;top:10px;z-index:500;display:flex;gap:4px}
+#search input{width:230px;background:#111820e6}
+#sum{padding:6px 10px;background:#0e141b;border-bottom:1px solid #223;display:flex;flex-wrap:wrap;gap:6px 18px}
+#sum span b{color:#7dd3fc}
+#sum .warn b{color:#fbbf24}
+#cmds{padding:6px 8px;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+#tblwrap{padding:0 8px 8px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:760px}
+th{font-weight:600;text-align:left;color:#9fb3c8;font-size:12px;padding:4px 6px;border-bottom:1px solid #2a3b4d;position:sticky;top:0;background:#0b0f14}
+td{padding:3px 6px;border-bottom:1px solid #18222d;white-space:nowrap;vertical-align:middle}
+tr.sel td{background:#13243a}
+tr.auto td{color:#8aa0b6}
+td.n{color:#9fb3c8;width:34px}
+td .tag{display:inline-block;min-width:66px;padding:2px 7px;border-radius:6px;font-size:12px;font-weight:600;background:#1f2d3d}
+.tag.WP{background:#1d4ed8}.tag.SPEED{background:#0f766e}.tag.WAIT{background:#7c3aed}.tag.DO{background:#b45309}.tag.JUMP{background:#be185d}.tag.RETURN{background:#15803d}.tag.STOP{background:#b91c1c}
+td.note{color:#fbbf24;font-size:12px;white-space:normal}
+td.act{width:112px}td.act button{padding:3px 8px;border-radius:6px}
+.fw{font-size:10px;border:1px solid #fbbf24;color:#fbbf24;border-radius:4px;padding:0 4px;margin-left:4px}
+.card{margin:8px;border:1px solid #223;border-radius:10px;background:#111820}
+.card>h2{font-size:14px;margin:0;padding:9px 12px;cursor:pointer;user-select:none}
+.card>h2:before{content:'▸ ';color:#3d8bfd}
+.card.open>h2:before{content:'▾ '}
+.card>div{display:none;padding:4px 12px 12px}
+.card.open>div{display:block}
+.row{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:6px 0}
+.row label{display:flex;gap:6px;align-items:center}
+.hint{color:#8aa0b6;font-size:12px;margin:4px 0}
+.bar{position:relative;height:22px;border-radius:11px;background:#1f2933;overflow:hidden;margin:6px 8px;display:none}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:#22c55e;width:0}
+.bar span{position:absolute;inset:0;text-align:center;line-height:22px;font-size:12px}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:#1f2d3d;border:1px solid #60a5fa;border-radius:10px;padding:8px 14px;z-index:2000;display:none;max-width:90vw}
+.wpi{background:#2563eb;color:#fff;border:2px solid #fff;border-radius:50%;width:24px;height:24px;line-height:20px;text-align:center;font-size:11px;font-weight:700;box-shadow:0 0 4px #000}
+.wpi.sel{background:#ff8a00}
+.wpi.stop{background:#7c3aed}
+.wpa{background:#7dd3fc;border:1px solid #0b0f14;border-radius:50%;width:10px;height:10px}
+.wpa.sel{background:#ff8a00}
+.homei{background:#15803d;color:#fff;border:2px solid #fff;border-radius:6px;width:26px;height:26px;line-height:22px;text-align:center;font-weight:700}
+.fni{background:#ef4444;border:2px solid #fff;border-radius:3px;width:12px;height:12px}
+.car{width:26px;height:26px}
+.leaflet-container{font:inherit}
+@media(max-width:800px){#search input{width:140px}#legend{display:none}}
+@media print{@page{size:A4;margin:12mm}#top,#mapwrap,#cmds,.card,.act,#toast{display:none!important}body{background:#fff;color:#000}th{background:#fff;color:#000}td,th{border-color:#999}tr.sel td{background:#fff}td.note{color:#000}input,select{border:0;background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div id="top">
+ <h1><b>MOJAVE</b> Route Planner <small id="ver"></small></h1>
+ <input id="name" title="Route name">
+ <button id="bNew">New</button>
+ <button id="bOpen">Open file</button>
+ <button id="bSave">Save file</button>
+ <button id="bCsv" title="Path and speed as a Core ride file (experimental)">Export ride CSV</button>
+ <span class="sep"></span>
+ <button id="bUndo" title="Ctrl+Z">Undo</button>
+ <button id="bRev">Reverse</button>
+ <button id="bSnap" title="Put the line on forest and field paths (OpenStreetMap)">Snap to paths</button>
+ <span class="sep"></span>
+ <button id="bSim">▶ Simulate</button>
+ <select id="simX"><option value="1">1×</option><option value="4" selected>4×</option><option value="16">16×</option></select>
+ <span class="sep"></span>
+ <button id="bWrite" title="Save this route on the Mojave and load it there">Write to Core</button>
+ <button id="bRead" title="Routes stored on the Mojave">Read from Core</button>
+ <input type="file" id="fOpen" accept=".json" style="display:none">
+</div>
+<div id="mapwrap">
+ <div id="map"></div>
+ <div id="modebar">
+  <button data-m="wp" class="on">+ Waypoints</button>
+  <button data-m="home">Set home</button>
+  <button data-m="fence">Draw fence</button>
+  <button data-m="pan">Move map only</button>
+  <button id="bFit">Fit</button>
+ </div>
+ <div id="search"><input id="q" placeholder="Place in Austria, Google Maps link, Plus Code or 48.19, 15.61"><button id="qGo">Go</button></div>
+ <div id="hud"><b id="hudV">0</b> km/h · <span id="hudT">0:00</span> · <span id="hudD">0 m</span><div id="hudE" class="hint"></div></div>
+ <div id="legend">slow<i></i><span id="legMax">fast</span></div>
+</div>
+<div class="bar" id="bar"><i></i><span></span></div>
+<div id="sum"></div>
+<div id="cmds">
+ <span class="hint">Add after selected row:</span>
+ <button data-c="SPEED">+ Speed</button>
+ <button data-c="WAIT">+ Wait</button>
+ <button data-c="DO">+ Switch</button>
+ <button data-c="JUMP">+ Loop</button>
+ <button data-c="RETURN">+ Return home</button>
+ <button data-c="STOP">+ Stop</button>
+ <span class="sep"></span>
+ <button id="bClear" class="red">Delete all</button>
+</div>
+<div id="tblwrap"><table><thead><tr><th>#</th><th></th><th>Command</th><th>Values</th><th>Leg</th><th>Speed here</th><th>Notes</th></tr></thead><tbody id="tb"></tbody></table></div>
+
+<div class="card open" id="cDef"><h2>Default values</h2><div>
+ <div class="row">
+  <label>Speed <input type="number" id="dSpeed" min="1" max="80" step="1"> km/h</label>
+  <label>Waypoint radius <input type="number" id="dRadius" min="0.5" max="20" step="0.5"> m</label>
+  <label>Path width <input type="number" id="dWidth" min="0.5" max="20" step="0.5"> m</label>
+  <label>Abort if off line by <input type="number" id="dAbort" min="1" max="50" step="1"> m</label>
+ </div>
+ <div class="row">
+  <label>Surface <select id="dSurf"><option value="asphalt">Asphalt</option><option value="gravel">Gravel / field road</option><option value="forest">Forest path</option><option value="grass">Grass</option></select></label>
+  <label>Max. side force <input type="number" id="dLatG" min="0.05" max="1.5" step="0.01"> g</label>
+  <label>Accelerate <input type="number" id="dAccel" min="0.2" max="8" step="0.1"> m/s²</label>
+  <label>Brake <input type="number" id="dDecel" min="0.2" max="8" step="0.1"> m/s²</label>
+ </div>
+ <div class="row">
+  <label>Stop below <input type="number" id="dSats" min="4" max="30" step="1"> satellites</label>
+  <label>Stop below link quality <input type="number" id="dLq" min="0" max="100" step="5"> %</label>
+ </div>
+ <div class="hint">Side force (g) is how hard a bend pushes the car outwards. The planner slows down before every bend so this value is never exceeded: speed = √(g × 9.81 × bend radius). Each surface keeps its own value.</div>
+</div></div>
+
+<div class="card" id="cCore"><h2>Mojave Core</h2><div>
+ <div class="row"><label>Address <input id="coreAdr" style="width:150px" placeholder="192.168.178.213"></label><button id="bCoreChk">Check</button><span id="coreInfo" class="hint">not checked yet</span></div>
+ <div class="row"><label>Routes on the Core <select id="coreRt"><option value="">– press Check –</option></select></label><button id="bCoreGet">Open in planner</button><button id="bCoreLoad">Load on Core</button><button id="bCoreDel" class="red">Delete on Core</button></div>
+ <div class="hint">“Write to Core” stores the route on the SD card under /routen/ and loads it, as if you had pressed “Load ride” on the Core page. Starting stays on the Core page (Autonomous → Follow a ride) with all its safety checks. The Core drives the speed of each point in km/h, limited by its own minimum, top speed and throttle limit.</div>
+</div></div>
+
+<div class="card" id="cLearn"><h2>Learn from recorded rides</h2><div>
+ <div class="row"><button id="bRide">Load Core ride (CSV)</button><input type="file" id="fRide" accept=".csv" multiple style="display:none">
+  <label>Core rides <select id="cRides"><option value="">– press Check under Mojave Core –</option></select></label><button id="bCRide">Load</button></div>
+ <div class="row"><label>Box drives <select id="trk"><option value="">– not loaded –</option></select></label><button id="bTrk">Use as route</button></div>
+ <div id="learnOut" class="hint">No ride loaded. A Core ride file holds speed, heading and roll angle. From these the planner works out how much side force the car took without tipping.</div>
+ <div class="row" id="learnBtns" style="display:none">
+  <button id="bApplyG">Apply side force</button>
+  <label>Allowed deviation from the ride <input type="number" id="rTol" value="1.5" min="0.3" max="20" step="0.1"> m</label>
+  <label><input type="checkbox" id="rSpd" checked> keep driven speed</label>
+  <button id="bRideRoute">Use ride as route</button>
+ </div>
+</div></div>
+
+<div class="card" id="cHelp"><h2>How it works</h2><div>
+ <div class="hint">Click the map to add waypoints. Drag a point to move it, click the line to insert one. Rows between waypoints are commands that run when the car reaches the waypoint above them: change speed, wait, switch lights or sounds, loop back, return home, stop.</div>
+ <div class="hint">“Speed here” is worked out by the planner from your speed, the bends and the brake value. The line colour shows it. Rows marked <span class="fw">fw</span> are not in the Core firmware yet.</div>
+ <div class="hint">The route is kept in this browser and can be saved as a file. “Write to Core” sends it to the Mojave (Core V2.129 or newer).</div>
+</div></div>
+<div id="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+'use strict';
+const VER='1.3';
+const $=id=>document.getElementById(id);
+const ZENT=(location.port==='8091')?location.origin:'http://localhost:8091';
+const G=9.81, KMH=3.6;
+/* opened from the internet (https): the browser forbids talking to the Core directly, so the route is handed to a small page on the Core */
+const SECURE=location.protocol==='https:';
+/* switch actions: [id, label, needs new Core firmware, argument] - ids follow the Core's own action names */
+const ACT=[['licht_an','Lights on'],['licht_aus','Lights off'],
+['fern_1','High beam level 1'],['fern_2','High beam level 2'],['fern_3','High beam level 3'],['fern_aus','High beam off'],
+['blau_an','Blue lights on'],['blau_aus','Blue lights off'],['warn_an','Hazard lights on'],['warn_aus','Hazard lights off'],
+['blink_l','Indicator left'],['blink_r','Indicator right'],['blink_aus','Indicators automatic'],
+['o4_an','O4PRO on'],['o4_aus','O4PRO off'],
+['play','Play MP3',0,'file'],['stop','Stop sound'],['lauter','Louder'],['leiser','Quieter'],
+['gimbal','Gimbal pan',1,'deg']];
+const SOUNDS=['effekte/polizei.mp3','effekte/v8_dodge.mp3','effekte/v8_plymouth.mp3','effekte/geh_scheissen.mp3','hupe/cavalry.mp3','hupe/clown.mp3','musik/gosta.mp3'];
+const SURF0={asphalt:0.30,gravel:0.30,forest:0.25,grass:0.25};
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let SURF=Object.assign({},SURF0,store.get('rp_surf',{}));
+let KM_MAH=store.get('rp_mah',0);
+
+function newMission(){return{format:'mojave-route',ver:1,name:'New route',vehicle:'mojave',surface:'gravel',home:null,
+ def:{speed:15,radius:2,width:2,abort:6,latG:SURF.gravel,accel:1.5,decel:2,minSats:10,minLq:50},fence:[],items:[]}}
+let M=store.get('rp_mission',null)||newMission();
+let sel=-1, mode='wp', hist=[], P=null, ride=null;
+
+/* ---------- geometry (metres on a flat local grid) ---------- */
+const rad=d=>d*Math.PI/180;
+function dist(a,b){const x=rad(b[1]-a[1])*Math.cos(rad((a[0]+b[0])/2)),y=rad(b[0]-a[0]);return Math.hypot(x,y)*6371000}
+function xy(p,o){return[rad(p[1]-o[1])*Math.cos(rad(o[0]))*6371000,rad(p[0]-o[0])*6371000]}
+function bearing(a,b){const x=rad(b[1]-a[1])*Math.cos(rad((a[0]+b[0])/2)),y=rad(b[0]-a[0]);return(Math.atan2(x,y)*180/Math.PI+360)%360}
+function lerp(a,b,f){return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}
+function inPoly(p,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[0]>p[0])!==(b[0]>p[0])&&p[1]<(b[1]-a[1])*(p[0]-a[0])/(b[0]-a[0])+a[1])c=!c}return c}
+/* Douglas-Peucker: indices of the points to keep, tolerance in metres */
+function simplify(pts,tol){if(pts.length<3)return pts.map((_,i)=>i);const o=pts[0],q=pts.map(p=>xy(p,o)),keep=new Uint8Array(pts.length);keep[0]=keep[pts.length-1]=1;
+ const st=[[0,pts.length-1]];while(st.length){const[a,b]=st.pop();let m=0,k=-1;const ax=q[a][0],ay=q[a][1],dx=q[b][0]-ax,dy=q[b][1]-ay,L=Math.hypot(dx,dy)||1e-9;
+  for(let i=a+1;i<b;i++){const t=Math.max(0,Math.min(1,((q[i][0]-ax)*dx+(q[i][1]-ay)*dy)/(L*L))),d=Math.hypot(q[i][0]-ax-t*dx,q[i][1]-ay-t*dy);if(d>m){m=d;k=i}}
+  if(m>tol&&k>0){keep[k]=1;st.push([a,k],[k,b])}}
+ const r=[];keep.forEach((v,i)=>{if(v)r.push(i)});return r}
+
+/* ---------- mission -> executed steps -> speed profile ---------- */
+function expand(){const steps=[],it=M.items,cnt={};let pc=0,guard=0,cruise=M.def.speed,pend=[],ended=false;
+ const push=(lat,lon,idx,max,home)=>{steps.push({p:[lat,lon],idx,max,cruise,ev:pend,home:!!home});pend=[]};
+ while(pc<it.length&&guard++<6000){const x=it[pc];
+  if(x.cmd==='WP')push(x.lat,x.lon,pc,x.max,0);
+  else if(x.cmd==='SPEED'){cruise=Math.max(1,+x.kmh||M.def.speed)}
+  else if(x.cmd==='JUMP'){const n=Math.max(0,x.n|0),to=(x.to|0)-1;cnt[pc]=cnt[pc]||0;if(cnt[pc]<n&&to>=0&&to<pc){cnt[pc]++;pc=to;continue}cnt[pc]=0}
+  else if(x.cmd==='RETURN'){if(M.home){push(M.home[0],M.home[1],pc,null,1)}}
+  else if(x.cmd==='STOP'){(steps.length?steps[steps.length-1].ev:pend).push({cmd:'STOP',idx:pc});ended=true;break}
+  else{(steps.length?steps[steps.length-1].ev:pend).push(Object.assign({idx:pc},x))}
+  pc++}
+ if(pend.length&&steps.length)steps[steps.length-1].ev.push(...pend);
+ return{steps,loop:guard>=6000,ended}}
+function profile(){const ex=expand(),s=ex.steps,d=M.def,n=s.length,acc=+d.accel||1.5,dec=+d.decel||2,e=Math.max(0.2,(+d.width||2)/2);
+ const legs=[];let total=0,time=0,vmax=0;
+ for(let i=0;i<n;i++){const st=s[i];st.rcurve=Infinity;st.note='';
+  if(i>0&&i<n-1){const a=xy(s[i-1].p,st.p),b=xy(s[i+1].p,st.p),la=Math.hypot(a[0],a[1]),lb=Math.hypot(b[0],b[1]);
+   if(la>0.05&&lb>0.05){let c=(-a[0]*b[0]-a[1]*b[1])/(la*lb);c=Math.max(-1,Math.min(1,c));const turn=Math.acos(c);st.turn=turn*180/Math.PI;
+    if(turn>rad(1)){const T=Math.min(la,lb)/2,r1=T/Math.tan(turn/2),r2=turn>=Math.PI-0.02?0.3:e/(1/Math.cos(turn/2)-1);st.rcurve=Math.max(0.3,Math.min(r1,r2))}}}
+  const vc=Math.sqrt(d.latG*G*st.rcurve)*KMH;st.vcurve=vc;
+  let v=Math.min(st.cruise,st.max?+st.max:1e9,Math.max(3,vc));
+  if(st.max&&+st.max>vc+0.5&&isFinite(vc)&&!(M.items[st.idx]||{}).auto)st.note='bend allows '+Math.max(3,vc).toFixed(0)+' km/h';
+  st.halt=i===0||i===n-1||st.ev.some(x=>x.cmd==='WAIT'||x.cmd==='STOP');
+  st.v=(st.halt?0:v)/KMH}
+ for(let i=n-2;i>=0;i--){const L=dist(s[i].p,s[i+1].p);s[i].v=Math.min(s[i].v,Math.sqrt(s[i+1].v**2+2*dec*L))}
+ for(let i=1;i<n;i++){const L=dist(s[i-1].p,s[i].p);s[i].v=Math.min(s[i].v,Math.sqrt(s[i-1].v**2+2*acc*L))}
+ for(let i=0;i<n-1;i++){const L=dist(s[i].p,s[i+1].p),v0=s[i].v,v1=s[i+1].v,cr=s[i+1].cruise/KMH;
+  let vp=Math.sqrt((2*acc*dec*L+dec*v0*v0+acc*v1*v1)/(acc+dec));vp=Math.max(Math.min(vp,cr),v0,v1,0.3);
+  const ta=(vp-v0)/acc,da=(v0+vp)/2*ta,td=(vp-v1)/dec,dd=(vp+v1)/2*td,dc=Math.max(0,L-da-dd),tc=dc/vp,t=ta+tc+td;
+  let wait=0;s[i+1].ev.forEach(x=>{if(x.cmd==='WAIT')wait+=Math.max(0,+x.s||0)});
+  legs.push({i,L,v0,v1,vp,ta,tc,td,da,dc,t,wait,t0:time,s0:total});time+=t+wait;total+=L;vmax=Math.max(vmax,vp)}
+ if(M.fence.length>2)s.forEach(st=>{if(!inPoly(st.p,M.fence))st.note=(st.note?st.note+' · ':'')+'outside fence'});
+ s.forEach((st,i)=>{const it=M.items[st.idx]||{},ip=i>0?(M.items[s[i-1].idx]||{}):{};if(i>0&&!it.auto&&!ip.auto&&dist(s[i-1].p,st.p)<d.radius&&!st.home)st.note=(st.note?st.note+' · ':'')+'closer than radius'});
+ return{steps:s,legs,total,time,vmax,loop:ex.loop}}
+/* position on the route at time t (seconds) */
+function at(t){const L=P.legs;if(!L.length)return null;let k=0;while(k<L.length-1&&t>=L[k].t0+L[k].t+L[k].wait)k++;const g=L[k];let u=t-g.t0,acc=+M.def.accel||1.5,dec=+M.def.decel||2,sd,v;
+ if(u<g.ta){v=g.v0+acc*u;sd=g.v0*u+acc*u*u/2}else if(u<g.ta+g.tc){v=g.vp;sd=g.da+g.vp*(u-g.ta)}else if(u<g.t){const w=u-g.ta-g.tc;v=g.vp-dec*w;sd=g.da+g.dc+g.vp*w-dec*w*w/2}else{v=0;sd=g.L}
+ const a=P.steps[g.i].p,b=P.steps[g.i+1].p,f=g.L>0?Math.max(0,Math.min(1,sd/g.L)):1;
+ return{p:lerp(a,b,f),v:Math.max(0,v),s:g.s0+sd,k,waiting:u>=g.t,hd:bearing(a,b),done:k===L.length-1&&u>=g.t+g.wait}}
+
+/* ---------- map ---------- */
+const map=L.map('map',{zoomControl:false,maxZoom:21,doubleClickZoom:false}).setView(store.get('rp_view',[47.7,14.2,8]).slice(0,2),store.get('rp_view',[47.7,14.2,8])[2]);
+map.on('moveend',()=>{const c=map.getCenter();store.set('rp_view',[+c.lat.toFixed(5),+c.lng.toFixed(5),map.getZoom()])});
+L.control.zoom({position:'bottomright'}).addTo(map);
+const lyr={
+ 'Aerial (basemap.at)':L.tileLayer('https://maps.wien.gv.at/basemap/bmaporthofoto30cm/normal/google3857/{z}/{y}/{x}.jpeg',{maxZoom:21,maxNativeZoom:19,attribution:'basemap.at'}),
+
+ 'Street map':L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:21,maxNativeZoom:19,attribution:'© OpenStreetMap'})};
+let lyrPc=null;if(!SECURE){lyrPc=lyr['Aerial (PC cache)']=L.tileLayer(ZENT+'/tile/{z}/{x}/{y}.jpg',{maxZoom:21,maxNativeZoom:19,attribution:'KartenZentrale'})}
+const ovl={'Names and paths':L.tileLayer('https://maps.wien.gv.at/basemap/bmapoverlay/normal/google3857/{z}/{y}/{x}.png',{maxZoom:21,maxNativeZoom:19})};
+lyr[store.get('rp_layer','Aerial (basemap.at)')]?lyr[store.get('rp_layer','Aerial (basemap.at)')].addTo(map):lyr['Aerial (basemap.at)'].addTo(map);
+L.control.layers(lyr,ovl,{position:'topright'}).addTo(map);
+map.on('baselayerchange',e=>store.set('rp_layer',e.name));
+document.querySelector('.leaflet-top.leaflet-right').style.marginTop='44px';
+const gLine=L.layerGroup().addTo(map),gPts=L.layerGroup().addTo(map),gFence=L.layerGroup().addTo(map),gMisc=L.layerGroup().addTo(map);
+let simMk=null;
+
+function col(v,m){const f=m>0?Math.min(1,v/m):0;return`hsl(${210-210*f},90%,55%)`}
+function toast(t,ms){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',ms||2600)}
+function bar(pct,txt){const b=$('bar');if(pct==null){b.style.display='none';return}b.style.display='block';b.querySelector('i').style.width=pct+'%';b.querySelector('span').textContent=txt+' '+Math.round(pct)+' %'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function fmtT(s){s=Math.round(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function fmtD(m){return m>=1000?(m/1000).toFixed(2)+' km':Math.round(m)+' m'}
+
+function snap(){hist.push(JSON.stringify(M));if(hist.length>60)hist.shift()}
+function undo(){if(!hist.length){toast('Nothing to undo');return}M=JSON.parse(hist.pop());sel=-1;refresh()}
+function changed(){store.set('rp_mission',M);refresh()}
+function wpNo(i){let n=0;for(let k=0;k<=i;k++)if(M.items[k].cmd==='WP'&&!M.items[k].auto)n++;return n}
+
+function refresh(){P=profile();drawMap();drawTable();drawSum();fillDef()}
+function drawMap(){gLine.clearLayers();gPts.clearLayers();gFence.clearLayers();
+ const vm=Math.max(P.vmax,1/KMH);$('legMax').textContent=Math.round(vm*KMH)+' km/h';
+ P.legs.forEach(g=>{const a=P.steps[g.i],b=P.steps[g.i+1];
+  L.polyline([a.p,b.p],{color:'#000',weight:8,opacity:.45,interactive:false}).addTo(gLine);
+  const acc=+M.def.accel||1.5,dec=+M.def.decel||2,n=Math.max(1,Math.min(14,Math.round(g.L/4)));
+  const vAt=sd=>sd<g.da?Math.sqrt(g.v0*g.v0+2*acc*sd):sd<g.da+g.dc?g.vp:Math.sqrt(Math.max(0,g.v1*g.v1+2*dec*(g.L-sd)));
+  for(let j=0;j<n;j++){const pl=L.polyline([lerp(a.p,b.p,j/n),lerp(a.p,b.p,(j+1)/n)],{color:col(vAt(g.L*(j+0.5)/n),vm),weight:5,opacity:.95,lineCap:'butt'}).addTo(gLine);
+   pl.on('click',ev=>{L.DomEvent.stop(ev);if(mode==='pan')return;const at=b.idx;snap();M.items.splice(at,0,{cmd:'WP',lat:+ev.latlng.lat.toFixed(7),lon:+ev.latlng.lng.toFixed(7),max:null});fixJumps(at,1);sel=at;changed()})}});
+ M.items.forEach((x,i)=>{if(x.cmd!=='WP')return;const halt=M.items.slice(i+1).findIndex(y=>y.cmd==='WP');const nx=M.items.slice(i+1,halt<0?undefined:i+1+halt);const st=nx.some(y=>y.cmd==='WAIT'||y.cmd==='STOP');
+  const ic=x.auto?L.divIcon({className:'',html:`<div class="wpa${i===sel?' sel':''}"></div>`,iconSize:[10,10],iconAnchor:[5,5]}):L.divIcon({className:'',html:`<div class="wpi${i===sel?' sel':st?' stop':''}">${wpNo(i)}</div>`,iconSize:[24,24],iconAnchor:[12,12]});
+  const mk=L.marker([x.lat,x.lon],{icon:ic,draggable:mode!=='pan',zIndexOffset:x.auto?0:500}).addTo(gPts);
+  mk.on('click',ev=>{L.DomEvent.stop(ev);sel=i;drawMap();drawTable();const r=$('tb').children[i];if(r)r.scrollIntoView({block:'nearest'})});
+  mk.on('dragstart',()=>snap());mk.on('dragend',()=>{const ll=mk.getLatLng();x.lat=+ll.lat.toFixed(7);x.lon=+ll.lng.toFixed(7);if(x.auto)delete x.auto;sel=i;changed()})});
+ if(M.home){const hm=L.marker(M.home,{icon:L.divIcon({className:'',html:'<div class="homei">H</div>',iconSize:[26,26],iconAnchor:[13,13]}),draggable:mode!=='pan',zIndexOffset:400}).addTo(gPts);
+  hm.on('dragstart',()=>snap());hm.on('dragend',()=>{const ll=hm.getLatLng();M.home=[+ll.lat.toFixed(7),+ll.lng.toFixed(7)];changed()})}
+ if(M.fence.length){L.polygon(M.fence,{color:'#ef4444',weight:2,dashArray:'6 5',fillOpacity:.06,interactive:false}).addTo(gFence);
+  M.fence.forEach((p,i)=>{const fm=L.marker(p,{icon:L.divIcon({className:'',html:'<div class="fni"></div>',iconSize:[12,12],iconAnchor:[6,6]}),draggable:mode!=='pan'}).addTo(gFence);
+   fm.on('dragstart',()=>snap());fm.on('dragend',()=>{const ll=fm.getLatLng();M.fence[i]=[+ll.lat.toFixed(7),+ll.lng.toFixed(7)];changed()});
+   fm.on('click',ev=>{L.DomEvent.stop(ev);if(mode==='fence'){snap();M.fence.splice(i,1);changed()}})})}}
+function fixJumps(at,d){M.items.forEach(x=>{if(x.cmd==='JUMP'&&x.to-1>=at)x.to=Math.max(1,x.to+d)})}
+
+function drawTable(){const tb=$('tb');const info={};P.steps.forEach((st,k)=>{if(!(st.idx in info))info[st.idx]={st,k}});
+ const rows=M.items.map((x,i)=>{const f=info[i];let vals='',leg='',spd='',note='';
+  if(x.cmd==='WP'){vals=`<input class="w" type="number" step="0.00001" data-f="lat" value="${x.lat}"> <input class="w" type="number" step="0.00001" data-f="lon" value="${x.lon}"> max <input type="number" min="1" max="80" data-f="max" placeholder="auto" value="${x.max==null?'':x.max}"> km/h`}
+  else if(x.cmd==='SPEED')vals=`<input type="number" min="1" max="80" data-f="kmh" value="${x.kmh}"> km/h from here on`;
+  else if(x.cmd==='WAIT')vals=`<input type="number" min="0" max="3600" data-f="s" value="${x.s}"> s standing`;
+  else if(x.cmd==='DO'){const a=ACT.find(q=>q[0]===x.act)||ACT[0];vals=`<select data-f="act">${ACT.map(q=>`<option value="${q[0]}"${q[0]===x.act?' selected':''}>${q[1]}${q[2]?' (fw)':''}</option>`).join('')}</select>`+
+    (a[3]==='file'?` <input list="snd" data-f="arg" style="width:210px" placeholder="effekte/polizei.mp3" value="${esc(x.arg)}">`:a[3]==='deg'?` <input type="number" min="-180" max="180" data-f="arg" value="${esc(x.arg||0)}"> °`:'')+(a[2]?'<span class="fw">fw</span>':'')}
+  else if(x.cmd==='JUMP')vals=`back to row <input type="number" min="1" data-f="to" value="${x.to}"> · repeat <input type="number" min="0" max="99" data-f="n" value="${x.n}"> ×`;
+  else if(x.cmd==='RETURN'){vals=M.home?'drive to H':'';if(!M.home)note='no home set'}
+  else if(x.cmd==='STOP')vals='route ends here';
+  if(f&&(x.cmd==='WP'||x.cmd==='RETURN')){const k=f.k;leg=k>0?fmtD(dist(P.steps[k-1].p,f.st.p)):'start';spd=(f.st.v*KMH).toFixed(0)+' km/h'+(f.st.turn>15?` · ${f.st.turn.toFixed(0)}° bend`:'');note=f.st.note||note}
+  if(x.cmd==='JUMP'&&(x.to<1||x.to>i))note='row must be above this one';
+  return`<tr data-i="${i}" class="${i===sel?'sel':''}${x.auto?' auto':''}"><td class="n">${i+1}</td><td class="act"><button data-a="up">↑</button> <button data-a="dn">↓</button> <button data-a="rm" class="red">✕</button></td><td><span class="tag ${x.cmd}">${x.cmd==='WP'?(x.auto?'· path':'WP '+wpNo(i)):x.cmd==='DO'?'SWITCH':x.cmd==='JUMP'?'LOOP':x.cmd}</span></td><td>${vals}</td><td>${leg}</td><td>${spd}</td><td class="note">${esc(note)}</td></tr>`});
+ tb.innerHTML=rows.join('')||'<tr><td colspan="7" class="hint" style="padding:14px">No waypoints yet. Click the map to add the first one, or load a recorded ride below.</td></tr>'}
+function drawSum(){const wps=M.items.filter(x=>x.cmd==='WP').length,warn=P.steps.filter(s=>s.note).length;
+ let h=`<span>Distance <b>${fmtD(P.total)}</b></span><span>Time <b>${fmtT(P.time)}</b></span><span>Waypoints <b>${wps}</b></span><span>Top speed <b>${(P.vmax*KMH).toFixed(0)} km/h</b></span><span>Side force limit <b>${(+M.def.latG).toFixed(2)} g</b></span>`;
+ if(KM_MAH>0)h+=`<span>Battery <b>~${Math.round(P.total/1000*KM_MAH)} mAh</b></span>`;
+ if(warn)h+=`<span class="warn">Notes <b>${warn}</b></span>`;if(P.loop)h+='<span class="warn"><b>Loop never ends</b></span>';$('sum').innerHTML=h}
+function fillDef(){const d=M.def;$('name').value=M.name;$('dSpeed').value=d.speed;$('dRadius').value=d.radius;$('dWidth').value=d.width;$('dAbort').value=d.abort;$('dLatG').value=d.latG;$('dAccel').value=d.accel;$('dDecel').value=d.decel;$('dSats').value=d.minSats;$('dLq').value=d.minLq;$('dSurf').value=M.surface}
+
+/* ---------- editing ---------- */
+map.on('click',e=>{const p=[+e.latlng.lat.toFixed(7),+e.latlng.lng.toFixed(7)];
+ if(mode==='wp'){snap();const at=sel>=0?sel+1:M.items.length;M.items.splice(at,0,{cmd:'WP',lat:p[0],lon:p[1],max:null});fixJumps(at,1);sel=at;changed()}
+ else if(mode==='home'){snap();M.home=p;setMode('wp');changed()}
+ else if(mode==='fence'){snap();M.fence.push(p);changed()}});
+function setMode(m){mode=m;document.querySelectorAll('#modebar button[data-m]').forEach(b=>b.classList.toggle('on',b.dataset.m===m));$('map').style.cursor=m==='pan'?'':'crosshair';drawMap();
+ if(m==='fence')toast('Click the corners of the area the car must stay in. Click a red corner to remove it.',5000)}
+document.querySelectorAll('#modebar button[data-m]').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
+$('bFit').onclick=fit;
+function fit(){const pts=M.items.filter(x=>x.cmd==='WP').map(x=>[x.lat,x.lon]);if(M.home)pts.push(M.home);if(pts.length>1)map.fitBounds(pts,{padding:[40,40],maxZoom:19});else if(pts.length)map.setView(pts[0],18)}
+$('tb').addEventListener('click',e=>{const tr=e.target.closest('tr[data-i]');if(!tr)return;const i=+tr.dataset.i,a=e.target.dataset.a;
+ if(a==='rm'){snap();M.items.splice(i,1);fixJumps(i,-1);sel=Math.min(i,M.items.length-1);changed()}
+ else if(a==='up'&&i>0){snap();[M.items[i-1],M.items[i]]=[M.items[i],M.items[i-1]];sel=i-1;changed()}
+ else if(a==='dn'&&i<M.items.length-1){snap();[M.items[i+1],M.items[i]]=[M.items[i],M.items[i+1]];sel=i+1;changed()}
+ else if(!e.target.matches('input,select,button')){sel=i;drawMap();drawTable();const x=M.items[i];if(x.cmd==='WP')map.panTo([x.lat,x.lon])}});
+$('tb').addEventListener('change',e=>{const tr=e.target.closest('tr[data-i]'),f=e.target.dataset.f;if(!tr||!f)return;const x=M.items[+tr.dataset.i];snap();
+ if(f==='act'){x.act=e.target.value;x.arg=''}else if(f==='arg')x.arg=e.target.value;else if(f==='max')x.max=e.target.value===''?null:Math.max(1,+e.target.value);
+ else{const v=parseFloat(e.target.value);if(!isNaN(v))x[f]=v}sel=+tr.dataset.i;changed()});
+document.querySelectorAll('#cmds button[data-c]').forEach(b=>b.onclick=()=>{const c=b.dataset.c,at=sel>=0?sel+1:M.items.length;
+ const x=c==='SPEED'?{cmd:c,kmh:M.def.speed}:c==='WAIT'?{cmd:c,s:5}:c==='DO'?{cmd:c,act:'fern_3',arg:''}:c==='JUMP'?{cmd:c,to:1,n:1}:{cmd:c};
+ if(c==='RETURN'&&!M.home)toast('Set a home point first (button on the map)',4000);snap();M.items.splice(at,0,x);fixJumps(at,1);sel=at;changed()});
+$('bClear').onclick=()=>{if(!M.items.length&&!M.fence.length)return;if(!confirmBox('Delete all waypoints, commands and the fence?'))return;snap();M.items=[];M.fence=[];sel=-1;changed()};
+function confirmBox(t){return window.__noConfirm?true:window.confirm(t)}
+$('bUndo').onclick=undo;document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!e.target.matches('input')){e.preventDefault();undo()}
+ if(e.key==='Delete'&&sel>=0&&!e.target.matches('input,select')){snap();M.items.splice(sel,1);fixJumps(sel,-1);sel=Math.min(sel,M.items.length-1);changed()}});
+$('bRev').onclick=()=>{const w=M.items.filter(x=>x.cmd==='WP');if(w.length<2){toast('Nothing to reverse');return}snap();
+ /* keep each command with the waypoint it follows */
+ const groups=[];let pre=[];M.items.forEach(x=>{if(x.cmd==='WP')groups.push([x]);else if(groups.length)groups[groups.length-1].push(x);else pre.push(x)});
+ M.items=pre.concat(...groups.reverse()).filter(x=>x.cmd!=='JUMP');sel=-1;changed();toast('Route reversed. Loops were removed, please check the commands.',4500)};
+$('name').onchange=e=>{M.name=e.target.value;store.set('rp_mission',M)};
+[['dSpeed','speed'],['dRadius','radius'],['dWidth','width'],['dAbort','abort'],['dLatG','latG'],['dAccel','accel'],['dDecel','decel'],['dSats','minSats'],['dLq','minLq']].forEach(([id,k])=>$(id).onchange=e=>{const v=parseFloat(e.target.value);if(isNaN(v)||v<=0&&k!=='minLq')return;snap();M.def[k]=v;if(k==='latG'){SURF[M.surface]=v;store.set('rp_surf',SURF)}changed()});
+$('dSurf').onchange=e=>{snap();M.surface=e.target.value;M.def.latG=SURF[M.surface]||0.3;changed()};
+document.querySelectorAll('.card>h2').forEach(h=>h.onclick=()=>h.parentNode.classList.toggle('open'));
+
+/* ---------- files ---------- */
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:type||'application/json'}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+function fileName(){return(M.name||'route').replace(/[^\w\- ]+/g,'').trim().replace(/\s+/g,'_')||'route'}
+function exportObj(){const o=JSON.parse(JSON.stringify(M));o.saved=new Date().toISOString();o.planner=VER;
+ o.summary={distance_m:Math.round(P.total),time_s:Math.round(P.time),top_kmh:+(P.vmax*KMH).toFixed(1)};
+ /* what the car actually has to do, in order, with the worked-out speed at every point */
+ o.plan=P.steps.map(s=>({lat:s.p[0],lon:s.p[1],kmh:+(s.v*KMH).toFixed(1),row:s.idx+1,do:s.ev.map(e=>{const c=Object.assign({},e);delete c.idx;return c})}));return o}
+$('bSave').onclick=()=>{download(fileName()+'.route.json',JSON.stringify(exportObj(),null,1));toast('Saved as '+fileName()+'.route.json')};
+$('bOpen').onclick=()=>$('fOpen').click();
+$('fOpen').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(o.format!=='mojave-route'||!Array.isArray(o.items))throw new Error('not a route file');
+  snap();const n=newMission();M={format:'mojave-route',ver:1,name:o.name||f.name,vehicle:o.vehicle||'mojave',surface:o.surface||'gravel',home:o.home||null,def:Object.assign(n.def,o.def||{}),fence:o.fence||[],items:o.items};sel=-1;changed();fit();toast('Loaded '+f.name)}
+ catch(x){toast('Cannot open: '+x.message,5000)}e.target.value=''};
+$('bNew').onclick=()=>{if(M.items.length&&!confirmBox('Start a new route? The current one stays in Undo.'))return;snap();const h=M.home;M=newMission();M.home=h;sel=-1;changed()};
+$('bCsv').onclick=()=>{if(P.legs.length<1){toast('Add at least two waypoints');return}
+ /* same columns as a Core ride, 5 lines per second */
+ const L=['ts,t,lat,lon,kmh,alt,kurs,akkuV,A,mAh,t1,t2,t3,roll,nick,ev,sats,fix,lq,dbm,snr'],t0=Math.floor(Date.now()/1000);let hd=0;
+ for(let t=0;t<=P.time+0.2;t+=0.2){const q=at(t);if(!q)break;hd=q.hd;L.push([t0+Math.floor(t),t.toFixed(1),q.p[0].toFixed(7),q.p[1].toFixed(7),(q.v*KMH).toFixed(1),'0.0',Math.round(hd),'','','','','','','0','0','','','','','',''].join(','))}
+ download(fileName()+'_ride.csv',L.join('\n')+'\n','text/csv');toast('Ride file with '+(L.length-1)+' lines saved')};
+
+/* ---------- Mojave Core (V2.129+: /api/route, /api/routen, /api/folgen, CORS open) ---------- */
+function coreBase(){let a=($('coreAdr').value||'192.168.178.213').trim().replace(/\/+$/,'');if(!/^https?:\/\//.test(a))a='http://'+a;return a}
+function coreName(){return(M.name||'').replace(/[^A-Za-z0-9 _\-]+/g,' ').replace(/\s+/g,' ').trim().slice(0,40)}
+async function coreFetch(path,opt){const c=new AbortController(),t=setTimeout(()=>c.abort(),8000);try{const r=await fetch(coreBase()+path,Object.assign({signal:c.signal},opt||{}));const x=await r.text();return{ok:r.ok,status:r.status,text:x}}catch(e){return{ok:false,status:0,text:'Core not reachable at '+coreBase()}}finally{clearTimeout(t)}}
+async function coreCheck(quiet){store.set('rp_core',$('coreAdr').value.trim());const s=await coreFetch('/api/status');
+ if(!s.ok){$('coreInfo').textContent=s.text;if(!quiet)toast(s.text,4000);return false}
+ let j={};try{j=JSON.parse(s.text)}catch(e){}const fg=j.fg||{};$('coreInfo').textContent='Core '+(j.fw||'?')+(j.armed?' · ARMED':' · disarmed')+' · '+(fg.grund||'');
+ const r=await coreFetch('/api/routen');let L=[];try{L=JSON.parse(r.text).routen||[]}catch(e){}
+ $('coreRt').innerHTML=r.ok?(L.map(x=>`<option value="${esc(x.n)}">${esc(x.n)} · ${(x.s/1024).toFixed(1)} kB</option>`).join('')||'<option value="">no routes on the Core</option>'):'<option value="">needs Core V2.129 or newer</option>';
+ const f=await coreFetch('/api/fahrten');let F=[];try{const q=JSON.parse(f.text);F=Array.isArray(q)?q:(Object.values(q).find(Array.isArray)||[])}catch(e){}
+ $('cRides').innerHTML=F.slice().reverse().map(x=>`<option value="${esc(x.csv)}">${esc((x.csv||'').replace('/fahrten/','').replace('.csv',''))}${x.ort?' · '+esc(x.ort):''}${x.d?' · '+x.d+' m':''}</option>`).join('')||'<option value="">no rides on the Core</option>';return true}
+$('bCoreChk').onclick=()=>coreCheck();
+$('bWrite').onclick=async()=>{if(P.steps.length<2){toast('Add at least two waypoints');return}const n=coreName();if(!n){toast('Give the route a name first (letters, digits, space, _ or -)',4500);$('name').focus();return}
+ const o=exportObj(),cm=o.plan.reduce((a,p)=>a+p.do.length,0);if(cm>150){toast('Too many commands for the Core: '+cm+' (max. 150)',5000);return}if(o.fence.length>40){toast('Fence has too many corners (max. 40)',5000);return}
+ if(P.loop){toast('The loop never ends - fix it first',4000);return}
+ if(SECURE){coreHandover(n,JSON.stringify(o));return}
+ bar(20,'Sending to the Core');const w=await coreFetch('/api/route?n='+encodeURIComponent(n),{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(o)});
+ if(!w.ok){bar(null);toast('Not saved: '+(w.text||w.status),6000);return}
+ bar(70,'Loading on the Core');const l=await coreFetch('/api/folgen?c=laden&p='+encodeURIComponent('/routen/'+n+'.route.json'));bar(100,'Done');setTimeout(()=>bar(null),500);
+ toast(l.ok?'On the Core and loaded: '+n+' ('+o.plan.length+' points, '+fmtD(P.total)+'). Start it on the Core page.':'Saved on the Core, but not loaded: '+l.text,7000);
+ $('cCore').classList.add('open');coreCheck(true)};
+/* https: open http://<core>/routein, wait for its "ready", post the route, wait for "done" (page is part of the Core firmware) */
+let hand=null;
+function coreHandover(name,json){store.set('rp_core',$('coreAdr').value.trim());const base=coreBase(),org=new URL(base).origin;if(hand&&hand.w&&!hand.w.closed)hand.w.close();
+ const w=window.open(base+'/routein','mojave_core');if(!w){toast('The browser blocked the new window - allow pop-ups for this page',6000);return}
+ hand={w,org,name,json,sent:false,t:setTimeout(()=>{if(hand&&!hand.sent)toast('The Core did not answer. Same Wi-Fi as the Core? Address right? Needs a Core firmware with the “routein” page.',9000)},9000)};bar(30,'Waiting for the Core')}
+window.addEventListener('message',e=>{if(!hand||e.origin!==hand.org||!e.data)return;
+ if(e.data.t==='routein-ready'&&!hand.sent){hand.sent=true;clearTimeout(hand.t);hand.w.postMessage({t:'route',name:hand.name,json:hand.json},hand.org);bar(70,'Sending to the Core')}
+ else if(e.data.t==='routein-done'){bar(100,'Done');setTimeout(()=>bar(null),500);toast(e.data.ok?'On the Core and loaded: '+hand.name+'. Go on in the Core window.':'Core: '+(e.data.text||'failed'),7000);hand=null}});
+function secureUi(){if(!SECURE)return;$('cCore').classList.add('open');['bRead','bCoreChk','bCoreGet','bCoreLoad','bCoreDel','bCRide','bTrk'].forEach(i=>{$(i).disabled=true;$(i).title='Only when the planner runs from the PC file'});
+ $('coreInfo').textContent='Opened from the internet: “Write to Core” opens a window on the Core. Reading from the Core works only from the PC file.';
+}
+$('bRead').onclick=async()=>{$('cCore').classList.add('open');$('cCore').scrollIntoView({block:'center'});await coreCheck()};
+$('bCoreGet').onclick=async()=>{const n=$('coreRt').value;if(!n){toast('No route chosen');return}const r=await coreFetch('/dl?p='+encodeURIComponent('/routen/'+n+'.route.json'));
+ try{if(!r.ok)throw new Error(r.text);const o=JSON.parse(r.text);if(o.format!=='mojave-route'||!Array.isArray(o.items))throw new Error('not a route file');if(M.items.length&&!confirmBox('Replace the current route with “'+n+'” from the Core?'))return;
+  snap();const d=newMission();M={format:'mojave-route',ver:1,name:o.name||n,vehicle:o.vehicle||'mojave',surface:o.surface||'gravel',home:o.home||null,def:Object.assign(d.def,o.def||{}),fence:o.fence||[],items:o.items};sel=-1;changed();fit();toast('Opened '+n+' from the Core')}
+ catch(e){toast('Cannot open: '+e.message,5000)}};
+$('bCoreLoad').onclick=async()=>{const n=$('coreRt').value;if(!n){toast('No route chosen');return}const l=await coreFetch('/api/folgen?c=laden&p='+encodeURIComponent('/routen/'+n+'.route.json'));toast(l.ok?'Loaded on the Core: '+n:'Not loaded: '+l.text,5000);coreCheck(true)};
+$('bCoreDel').onclick=async()=>{const n=$('coreRt').value;if(!n){toast('No route chosen');return}if(!confirmBox('Delete “'+n+'” on the Core?'))return;const r=await coreFetch('/api/route?n='+encodeURIComponent(n),{method:'DELETE'});toast(r.ok?'Deleted on the Core: '+n:'Not deleted: '+r.text,4000);coreCheck(true)};
+$('bCRide').onclick=async()=>{const p=$('cRides').value;if(!p){toast('No ride chosen');return}bar(30,'Loading ride from the Core');const r=await coreFetch('/dl?p='+encodeURIComponent(p));bar(null);
+ try{if(!r.ok)throw new Error(r.text);rides=[parseRide(r.text,p.replace('/fahrten/','').replace(/\//g,'_'))];lastA=analyse(rides);ride=rides[0];showLearn()}catch(e){toast('Cannot load: '+e.message,5000)}};
+
+/* ---------- search ---------- */
+function llFrom(t){const m=t.match(/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/)||t.match(/@(-?\d+\.\d+),(-?\d+\.\d+)/)||t.match(/[?&](?:q|query|ll|destination|center)=(-?\d+\.\d+)(?:,|%2C)\s*(-?\d+\.\d+)/)||t.match(/^\s*(-?\d{1,2}\.\d+)\s*[,; ]\s*(-?\d{1,3}\.\d+)\s*$/);return m?[+m[1],+m[2]]:null}
+/* Plus Codes (Open Location Code), full ("8FWQ48WF+24C") or short with a place ("48WF+24C Mank") */
+const OLC='23456789CFGHJMPQRVWX',OLR=[20,1,0.05,0.0025,0.000125];
+function olcDecode(c){c=c.toUpperCase().replace('+','');let la=-90,lo=-180,i=0,k=0,hl=0,ho=0;
+ for(;i<10&&i+1<c.length;i+=2,k++){la+=OLC.indexOf(c[i])*OLR[k];lo+=OLC.indexOf(c[i+1])*OLR[k];hl=ho=OLR[k]}
+ for(;i<c.length;i++){const d=OLC.indexOf(c[i]);hl/=5;ho/=4;la+=Math.floor(d/4)*hl;lo+=(d%4)*ho}return[la+hl/2,lo+ho/2]}
+function olcPrefix(ll,n){let la=ll[0]+90,lo=ll[1]+180,r='';for(let k=0;k<n/2;k++){const a=Math.floor(la/OLR[k]),b=Math.floor(lo/OLR[k]);r+=OLC[a]+OLC[b];la-=a*OLR[k];lo-=b*OLR[k]}return r}
+function olcParse(t){const m=t.toUpperCase().match(/(^|\s)([23456789CFGHJMPQRVWX]{2,8})\+([23456789CFGHJMPQRVWX]{2,3})(?=\s|,|$)/);if(!m)return null;
+ return{pre:m[2],post:m[3],rest:t.replace(new RegExp(m[2]+'\\+'+m[3],'i'),' ').replace(/plus\s*code/i,' ').replace(/[,;]/g,' ').trim()}}
+function olcNear(o,ref){const miss=8-o.pre.length;if(miss<=0)return olcDecode(o.pre+o.post);const ll=olcDecode(olcPrefix(ref,miss)+o.pre+o.post),res=OLR[miss/2-1];
+ if(ll[0]-ref[0]>res/2)ll[0]-=res;else if(ref[0]-ll[0]>res/2)ll[0]+=res;if(ll[1]-ref[1]>res/2)ll[1]-=res;else if(ref[1]-ll[1]>res/2)ll[1]+=res;return ll}
+async function search(){let t=$('q').value.trim();if(!t)return;let ll=llFrom(t);
+ const pc=ll?null:olcParse(t);
+ if(pc&&pc.pre.length%2===0){let ref=[map.getCenter().lat,map.getCenter().lng];
+  if(pc.pre.length<8&&pc.rest){try{const r=await fetch('https://nominatim.openstreetmap.org/search?format=json&countrycodes=at&limit=1&q='+encodeURIComponent(pc.rest));const j=await r.json();if(j[0])ref=[+j[0].lat,+j[0].lon];else toast('Place “'+pc.rest+'” not found, using the map centre')}catch(e){}}
+  ll=olcNear(pc,ref);map.setView(ll,19);gMisc.eachLayer(l=>{if(l._pc)gMisc.removeLayer(l)});const mk=L.circleMarker(ll,{radius:9,color:'#ff8a00',weight:3,fillOpacity:.15}).addTo(gMisc);mk._pc=1;mk.bindTooltip(ll[0].toFixed(6)+', '+ll[1].toFixed(6),{permanent:true,direction:'top'});return}
+ try{if(!ll&&/^https?:\/\//.test(t)){const r=await fetch(ZENT+'/api/resolve?u='+encodeURIComponent(t));const j=await r.json();ll=(j.lat!=null)?[j.lat,j.lon]:llFrom(j.url||'')}
+  if(!ll){const r=await fetch('https://nominatim.openstreetmap.org/search?format=json&countrycodes=at&limit=1&q='+encodeURIComponent(t));const j=await r.json();if(j[0])ll=[+j[0].lat,+j[0].lon]}}catch(e){}
+ if(!ll){toast('Nothing found');return}map.setView(ll,18)}
+$('qGo').onclick=search;$('q').onkeydown=e=>{if(e.key==='Enter')search()};
+
+/* ---------- snap to paths (OpenStreetMap routing for walkers: follows forest and field paths) ---------- */
+$('bSnap').onclick=async()=>{const idx=[];M.items.forEach((x,i)=>{if(x.cmd==='WP'&&!x.auto)idx.push(i)});if(idx.length<2){toast('Set at least two waypoints first');return}
+ const anchors=idx.map(i=>M.items[i]);bar(5,'Looking up paths');const segs=[];
+ try{for(let k=0;k<anchors.length-1;k++){const a=anchors[k],b=anchors[k+1];
+   const r=await fetch(`https://routing.openstreetmap.de/routed-foot/route/v1/foot/${a.lon},${a.lat};${b.lon},${b.lat}?overview=full&geometries=geojson`);const j=await r.json();
+   if(!j.routes||!j.routes[0])throw new Error('no path between waypoint '+(k+1)+' and '+(k+2));
+   const pts=j.routes[0].geometry.coordinates.map(c=>[c[1],c[0]]);segs.push(simplify(pts,0.8).map(i=>pts[i]));bar(5+95*(k+1)/(anchors.length-1),'Looking up paths')}}
+ catch(e){bar(null);toast('Snap failed: '+e.message,5000);return}
+ snap();const out=[],o2n=[];let seg=-1;M.items.forEach((x,i)=>{if(x.cmd==='WP'&&x.auto){o2n[i]=-1;return} /* old path points are replaced */
+  if(x.cmd==='WP'){if(seg>=0){const s=segs[seg];for(let q=1;q<s.length-1;q++)out.push({cmd:'WP',lat:+s[q][0].toFixed(7),lon:+s[q][1].toFixed(7),max:null,auto:1})}
+   const s2=seg+1<segs.length?segs[seg+1][0]:segs[seg][segs[seg].length-1];const y=Object.assign({},x);y.lat=+s2[0].toFixed(7);y.lon=+s2[1].toFixed(7);o2n[i]=out.length;out.push(y);seg++}
+  else{o2n[i]=out.length;out.push(x)}});
+ /* loops point at row numbers - move them along */
+ for(let i=o2n.length-1,nx=out.length-1;i>=0;i--){if(o2n[i]<0)o2n[i]=nx;else nx=o2n[i]}
+ out.forEach(x=>{if(x.cmd==='JUMP'&&o2n[x.to-1]!=null)x.to=o2n[x.to-1]+1});
+ M.items=out;sel=-1;bar(null);changed();fit();toast('Line put on the paths. Small dots are path points, numbered ones are yours.',5000)};
+
+/* ---------- learning from Core rides ---------- */
+function parseRide(text,name){const L=text.trim().split(/\r?\n/),h=L[0].split(','),c=n=>h.indexOf(n);const iT=c('t'),iLa=c('lat'),iLo=c('lon'),iV=c('kmh'),iK=c('kurs'),iR=c('roll'),iM=c('mAh'),iE=c('ev');
+ if(iLa<0||iLo<0||iV<0)throw new Error('not a Core ride file');const pts=[];
+ for(let i=1;i<L.length;i++){const f=L[i].split(',');const la=+f[iLa],lo=+f[iLo];if(!la||!lo)continue;pts.push({t:+f[iT],p:[la,lo],v:+f[iV]/KMH,k:+f[iK],roll:iR>=0&&f[iR]!==''?+f[iR]:null,mah:iM>=0&&f[iM]!==''?+f[iM]:null,ev:iE>=0?f[iE]:''})}
+ if(pts.length<5)throw new Error('ride too short');return{name,pts}}
+function analyse(rides){let stable=[],tips=[],km=0,mah=0,n=0;const TIP=45,OK=20;
+ rides.forEach(r=>{const P=r.pts,rolls=P.map(p=>p.roll).filter(v=>v!=null).sort((a,b)=>a-b),base=rolls.length?rolls[rolls.length>>1]:0;let lastTip=-99;
+  for(let i=1;i<P.length;i++){const a=P[i-1],b=P[i],dt=b.t-a.t;if(!(dt>0)||dt>3)continue;const d=dist(a.p,b.p);km+=d/1000;
+   if(a.mah!=null&&b.mah!=null&&b.mah>=a.mah)mah+=b.mah-a.mah;
+   const v=(a.v+b.v)/2;if(v<2)continue;let dk=((b.k-a.k+540)%360)-180;const rate=Math.abs(rad(dk))/dt;if(rate>rad(120))continue;
+   const g=v*rate/G,rd=b.roll==null?0:Math.abs(b.roll-base);n++;
+   if(rd>=TIP||/roll|kipp|flip/i.test(b.ev||'')){if(b.t-lastTip>5){let m=g;for(let q=i;q>0&&b.t-P[q].t<=2;q--){const a2=P[q-1],b2=P[q],dt2=b2.t-a2.t;if(dt2>0){const dk2=((b2.k-a2.k+540)%360)-180;m=Math.max(m,(a2.v+b2.v)/2*Math.abs(rad(dk2))/dt2/G)}}tips.push(m);lastTip=b.t}}
+   else if(rd<OK&&g>0.05)stable.push(g)}});
+ stable.sort((a,b)=>a-b);const p=q=>stable.length?stable[Math.min(stable.length-1,Math.floor(stable.length*q))]:0;
+ const p95=p(0.95),mx=p(0.995),minTip=tips.length?Math.min(...tips):null;let sug=null;
+ if(stable.length>=30){sug=0.85*p95;if(minTip!=null)sug=Math.min(sug,0.7*minTip);sug=Math.max(0.1,Math.min(1.2,+sug.toFixed(2)))}
+ return{n,bends:stable.length,p95,mx,tips:tips.length,minTip,sug,km,mahKm:km>0.2&&mah>0?mah/km:0}}
+let rides=[],lastA=null;
+$('bRide').onclick=()=>$('fRide').click();
+$('fRide').onchange=async e=>{const fs=[...e.target.files];if(!fs.length)return;rides=[];let k=0;
+ for(const f of fs){bar(100*k/fs.length,'Reading rides');try{rides.push(parseRide(await f.text(),f.name))}catch(x){toast(f.name+': '+x.message,4000)}k++}
+ bar(null);e.target.value='';if(!rides.length)return;lastA=analyse(rides);ride=rides[rides.length-1];showLearn()};
+function showLearn(){const a=lastA;let t=`<b>${rides.length} ride${rides.length>1?'s':''}</b>, ${a.km.toFixed(2)} km, ${a.bends} bend samples.<br>`;
+ t+=a.bends?`Side force driven without tipping: usual peak <b>${a.p95.toFixed(2)} g</b>, highest <b>${a.mx.toFixed(2)} g</b>.<br>`:'No bends fast enough to measure.<br>';
+ t+=a.tips?`<b>${a.tips} tip-over${a.tips>1?'s':''}</b> found, the lowest at about <b>${a.minTip.toFixed(2)} g</b>.<br>`:'No tip-over in these rides.<br>';
+ t+=a.sug!=null?`Suggested limit for “${$('dSurf').selectedOptions[0].text}”: <b>${a.sug.toFixed(2)} g</b> (now ${(+M.def.latG).toFixed(2)} g).`:'Too few bends for a suggestion (needs 30 samples).';
+ if(a.mahKm)t+=`<br>Battery use: <b>${Math.round(a.mahKm)} mAh per km</b> (used for the estimate above the table).`;
+ $('learnOut').innerHTML=t;$('learnBtns').style.display='flex';$('bApplyG').disabled=a.sug==null;if(a.mahKm){KM_MAH=a.mahKm;store.set('rp_mah',KM_MAH);drawSum()}
+ gMisc.clearLayers();rides.forEach(r=>L.polyline(r.pts.map(p=>p.p),{color:'#fbbf24',weight:2,opacity:.8,dashArray:'4 4',interactive:false}).addTo(gMisc));if(!M.items.length)map.fitBounds(ride.pts.map(p=>p.p),{padding:[40,40]})}
+$('bApplyG').onclick=()=>{if(!lastA||lastA.sug==null)return;snap();M.def.latG=lastA.sug;SURF[M.surface]=lastA.sug;store.set('rp_surf',SURF);changed();showLearn();toast('Side force limit set to '+lastA.sug.toFixed(2)+' g')};
+function routeFrom(pts,spd){const tol=Math.max(0.3,+$('rTol').value||1.5),keep=simplify(pts.map(p=>p.p),tol);snap();
+ M.items=keep.map((i,n)=>({cmd:'WP',lat:+pts[i].p[0].toFixed(7),lon:+pts[i].p[1].toFixed(7),max:spd&&pts[i].v>1?Math.max(3,Math.round(pts[i].v*KMH)):null,auto:(n>0&&n<keep.length-1)?1:undefined}));
+ M.items.forEach(x=>{if(x.auto===undefined)delete x.auto});sel=-1;changed();fit();toast(keep.length+' points kept out of '+pts.length)}
+$('bRideRoute').onclick=()=>{if(!ride)return;if(M.items.length&&!confirmBox('Replace the current route with this ride?'))return;M.name=ride.name.replace(/\.csv$/i,'');routeFrom(ride.pts,$('rSpd').checked)};
+let TRK=[];
+async function trkLoad(){try{TRK=await(await fetch(ZENT+'/api/tracks')).json();$('trk').innerHTML=TRK.map((t,i)=>`<option value="${i}">${esc(t.name)} · ${t.km} km</option>`).join('')||'<option value="">no drives</option>'}catch(e){$('trk').innerHTML='<option value="">KartenZentrale not reachable</option>'}}
+$('bTrk').onclick=()=>{const t=TRK[+$('trk').value];if(!t){toast('No drive chosen');return}if(M.items.length&&!confirmBox('Replace the current route with this drive?'))return;M.name=t.name;routeFrom(t.pts.map(p=>({p,v:0})),false)};
+
+/* ---------- simulation ---------- */
+let sim=null;
+function evText(e){const a=ACT.find(z=>z[0]===e.act);return e.cmd==='DO'?(a?a[1]:e.act)+(e.arg?' '+e.arg:''):e.cmd==='WAIT'?'Waiting '+e.s+' s':e.cmd==='STOP'?'Stop':e.cmd}
+function carIcon(hd){return L.divIcon({className:'',html:`<svg class="car" viewBox="0 0 26 26" style="transform:rotate(${hd}deg)"><path d="M13 2 L21 22 L13 17 L5 22 Z" fill="#ff8a00" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>`,iconSize:[26,26],iconAnchor:[13,13]})}
+function simStop(){if(!sim)return;cancelAnimationFrame(sim.raf);sim=null;if(simMk){map.removeLayer(simMk);simMk=null}$('hud').style.display='none';$('bSim').textContent='▶ Simulate';$('bSim').classList.remove('on')}
+function simStep(dt){sim.t+=dt*(+$('simX').value);const q=at(sim.t);if(!q){simStop();return false}
+ if(!simMk)simMk=L.marker(q.p,{icon:carIcon(q.hd),zIndexOffset:900,interactive:false}).addTo(map);simMk.setLatLng(q.p);if(Math.abs(q.hd-sim.hd)>1){simMk.setIcon(carIcon(q.hd));sim.hd=q.hd}
+ /* run the commands of every waypoint reached since the last frame */
+ const reached=q.waiting||q.done?q.k+1:q.k;while(sim.done<reached){sim.done++;const st=P.steps[sim.done];st.ev.forEach(e=>{sim.log=evText(e);sim.logT=sim.t})}
+ $('hudV').textContent=(q.v*KMH).toFixed(0);$('hudT').textContent=fmtT(sim.t)+' / '+fmtT(P.time);$('hudD').textContent=fmtD(q.s)+' / '+fmtD(P.total);$('hudE').textContent=sim.log&&sim.t-sim.logT<6*(+$('simX').value)?'▸ '+sim.log:'';
+ if(!map.getBounds().pad(-0.15).contains(q.p))map.panTo(q.p);
+ if(q.done){toast('Route finished in '+fmtT(P.time));simStop();return false}return true}
+$('bSim').onclick=()=>{if(sim){simStop();return}if(P.legs.length<1){toast('Add at least two waypoints');return}
+ sim={t:0,hd:-999,done:0,log:'',logT:0,last:performance.now()};P.steps[0].ev.forEach(e=>{sim.log=evText(e);sim.logT=0});$('hud').style.display='block';$('bSim').textContent='■ Stop';$('bSim').classList.add('on');
+ const loop=now=>{if(!sim)return;const dt=Math.min(0.1,(now-sim.last)/1000);sim.last=now;if(simStep(dt))sim.raf=requestAnimationFrame(loop)};sim.raf=requestAnimationFrame(loop)};
+
+/* ---------- start ---------- */
+$('ver').textContent='V'+VER;$('coreAdr').value=store.get('rp_core','192.168.178.213');
+const dl=document.createElement('datalist');dl.id='snd';dl.innerHTML=SOUNDS.map(s=>`<option value="${s}">`).join('');document.body.appendChild(dl);
+refresh();if(M.items.length)fit();if(!SECURE)trkLoad();secureUi();$('map').style.cursor='crosshair';
+window.RP={get M(){return M},set M(v){M=v;changed()},get P(){return P},profile,at,analyse,parseRide,simplify,simStep,refresh};
+</script>
+</body>
+</html>
