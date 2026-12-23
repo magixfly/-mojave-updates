@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.123",
+  "t": [
+   "Online update: new versions and files are found right after publishing (no 5-minute GitHub cache)"
+  ]
+ },
+ {
   "v": "V2.122",
   "t": [
    "System: new switch Wi-Fi off when armed (switch it off for bench tests, on again before driving)"

@@ -1,8 +1,8 @@
 {
- "fw": "V2.122",
- "fwDatei": "firmware/Core_V2.122.bin",
- "fwGroesse": 2084784,
- "fwMd5": "de2d83f23c3230d9814c8dfce14cd0c0",
+ "fw": "V2.123",
+ "fwDatei": "firmware/Core_V2.123.bin",
+ "fwGroesse": 2085104,
+ "fwMd5": "8a622fa79281a03debe77a518de7f517",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.123",
+   "t": [
+    "Online update: new versions and files are found right after publishing (no 5-minute GitHub cache)"
+   ]
+  },
+  {
    "v": "V2.122",
    "t": [
     "System: new switch Wi-Fi off when armed (switch it off for bench tests, on again before driving)"
@@ -169,12 +175,6 @@
    "v": "V2.109",
    "t": [
     "FC line protection: incoming FC data now counts as FC has power – no more false FC has no power during long answers"
-   ]
-  },
-  {
-   "v": "V2.108",
-   "t": [
-    "Header: firmware version next to Mojave, same font size"
    ]
   }
  ]
