@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.140",
+  "t": [
+   "Autonomous: top speed also for routes from the Route Planner"
+  ]
+ },
+ {
   "v": "V2.139",
   "t": [
    "Autonomous: top speed in km/h instead of percent, corner brake"

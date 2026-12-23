@@ -1,8 +1,8 @@
 {
- "fw": "V2.139",
- "fwDatei": "firmware/Core_V2.139.bin",
- "fwGroesse": 2131760,
- "fwMd5": "4e1f2cbcf078d11d19a4cb69e5513ff7",
+ "fw": "V2.140",
+ "fwDatei": "firmware/Core_V2.140.bin",
+ "fwGroesse": 2132128,
+ "fwMd5": "9651a42f99ddbbdb7f3412faa5799e23",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.140",
+   "t": [
+    "Autonomous: top speed also for routes from the Route Planner"
+   ]
+  },
+  {
    "v": "V2.139",
    "t": [
     "Autonomous: top speed in km/h instead of percent, corner brake"
@@ -169,12 +175,6 @@
    "v": "V2.126",
    "t": [
     "Autonomous: bench test may give up to 20 % throttle (INAV does not pass on the first 10 %)"
-   ]
-  },
-  {
-   "v": "V2.125",
-   "t": [
-    "Autonomous: no more constant short drop-outs (timing error in the freshness check); channel mask for INAV now calculated in INAV order"
    ]
   }
  ]
