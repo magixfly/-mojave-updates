@@ -1,8 +1,8 @@
 {
- "fw": "V2.130",
- "fwDatei": "firmware/Core_V2.130.bin",
- "fwGroesse": 2112224,
- "fwMd5": "473982c30100bf83278c626c41aaee7f",
+ "fw": "V2.131",
+ "fwDatei": "firmware/Core_V2.131.bin",
+ "fwGroesse": 2120544,
+ "fwMd5": "f58ac06b609a97a7c21dc4d0d181df34",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.131",
+   "t": [
+    "Autonomous: the Core learns the car (steering centre, steering angle, throttle per speed); /api/auto for the Route Planner; shadow mode removed"
+   ]
+  },
+  {
    "v": "V2.130",
    "t": [
     "Autonomous: dry run for a car on a stand (steering and route commands real, throttle 0, no GPS)"
@@ -169,12 +175,6 @@
    "v": "V2.117",
    "t": [
     "Battery page: entries can be deleted (button Delete, press twice) – deleted entries are no longer shown or counted"
-   ]
-  },
-  {
-   "v": "V2.116",
-   "t": [
-    "System page: card GPS test (Radio off 10 min) removed"
    ]
   }
  ]
