@@ -1,5 +1,5 @@
 {
- "version": "V9.7",
+ "version": "V9.8",
  "files": [
   {
    "name": "fonts.bin",
@@ -9,12 +9,12 @@
   {
    "name": "main.py",
    "size": 49426,
-   "crc": 2406298794
+   "crc": 3915079941
   },
   {
    "name": "web.py",
-   "size": 18737,
-   "crc": 4115297180
+   "size": 19045,
+   "crc": 2053978726
   },
   {
    "name": "web.html",

@@ -32,6 +32,13 @@ def _cfg_write(new):
         fh.write("\n".join(lines))
 
 
+def _nc():                              # V9.8: wechselnde Zufallszahl gegen den 5-Minuten-Cache von raw.githubusercontent.com
+    try:
+        return "%08x" % int.from_bytes(os.urandom(4), "big")
+    except Exception:
+        return "%d" % time.ticks_us()
+
+
 def _maxblock():                        # V9.0: groesster zusammenhaengender freier Block in KB (Diagnose)
     gc.collect()
     lo, hi = 0, 256
@@ -389,7 +396,7 @@ class Web:
             return
         gc.collect()
         try:
-            s, n = self._get(self.url + "version.json?t=%d" % time.ticks_ms())
+            s, n = self._get(self.url + "version.json?t=" + _nc())   # V9.8: GitHub-Cache (max-age 300) umgehen
             raw = b""
             while True:
                 b = s.read(512)
@@ -422,7 +429,7 @@ class Web:
         try:
             for f in files:
                 progress(done * 100 // total, f["name"])
-                s, n = self._get(self.url + f["name"] + "?v=" + man["version"])
+                s, n = self._get(self.url + f["name"] + "?v=" + man["version"] + "&t=" + _nc())
                 crc, got = 0, 0
                 with open(f["name"] + ".tmp", "wb") as fh:
                     while got < f["size"]:
