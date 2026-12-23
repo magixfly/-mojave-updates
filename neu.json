@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.122",
+  "t": [
+   "System: new switch Wi-Fi off when armed (switch it off for bench tests, on again before driving)"
+  ]
+ },
+ {
   "v": "V2.121",
   "t": [
    "Autonomous: new bench test (car jacked up, no GPS, throttle max 10 %). Log: FC restart after the Configurator is no longer shown as FC has no power"
