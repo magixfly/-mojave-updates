@@ -1,10 +1,11 @@
 {
- "fw": "V2.83",
+ "fw": "V2.84",
  "board": "ESP32-S3-Touch-LCD-2",
  "datei": "Navi_update.bin",
- "groesse": 1375808,
- "md5": "c90d50793136e544a75bf2f9ccf52744",
+ "groesse": 1375856,
+ "md5": "fac438ac5e88db81131fcc0a65f72633",
  "neu": [
+  "V2.84: no status dot at the top while connected to the MT12 (it covered the battery voltage)",
   "V2.83: update list, firmware file and area list are fetched with a changing number - GitHub no longer hands out a copy up to 5 min old (update was found only minutes later)",
   "V2.82: idle HTTPS connections are always closed (RAM ran out even with nothing to load); a resumed area-list step counts as done (no more 45 % after every restart); /ram.log: free RAM every minute",
   "V2.81: shared area list only in the home network - in the phone hotspot only the driven route and the area around the position are loaded (saves mobile data)",
