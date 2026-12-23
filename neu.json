@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.132",
+  "t": [
+   "Fix: learning and following never started (GPS fix value)"
+  ]
+ },
+ {
   "v": "V2.131",
   "t": [
    "Autonomous: the Core learns the car (steering centre, steering angle, throttle per speed); /api/auto for the Route Planner; shadow mode removed"
