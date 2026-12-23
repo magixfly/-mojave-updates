@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.124",
+  "t": [
+   "Autonomous: test no longer aborts in the first moment (FC data counted as stale too early), start and end are logged"
+  ]
+ },
+ {
   "v": "V2.123",
   "t": [
    "Online update: new versions and files are found right after publishing (no 5-minute GitHub cache)"

@@ -1,8 +1,8 @@
 {
- "fw": "V2.123",
- "fwDatei": "firmware/Core_V2.123.bin",
- "fwGroesse": 2085104,
- "fwMd5": "8a622fa79281a03debe77a518de7f517",
+ "fw": "V2.124",
+ "fwDatei": "firmware/Core_V2.124.bin",
+ "fwGroesse": 2085424,
+ "fwMd5": "4ba1e22cab8ef67dba17790e5cb4e050",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.124",
+   "t": [
+    "Autonomous: test no longer aborts in the first moment (FC data counted as stale too early), start and end are logged"
+   ]
+  },
+  {
    "v": "V2.123",
    "t": [
     "Online update: new versions and files are found right after publishing (no 5-minute GitHub cache)"
@@ -169,12 +175,6 @@
    "v": "V2.110",
    "t": [
     "OSD page: only the 8 Core elements are shown and moved – INAV elements are arranged in the INAV Configurator again"
-   ]
-  },
-  {
-   "v": "V2.109",
-   "t": [
-    "FC line protection: incoming FC data now counts as FC has power – no more false FC has no power during long answers"
    ]
   }
  ]
