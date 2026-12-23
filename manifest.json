@@ -1,8 +1,8 @@
 {
- "fw": "V2.125",
- "fwDatei": "firmware/Core_V2.125.bin",
- "fwGroesse": 2085808,
- "fwMd5": "3f9aadd85e127c145ebb43ab70258f5f",
+ "fw": "V2.126",
+ "fwDatei": "firmware/Core_V2.126.bin",
+ "fwGroesse": 2086112,
+ "fwMd5": "afdb857323aa732371b69b0a971b80ec",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.126",
+   "t": [
+    "Autonomous: bench test may give up to 20 % throttle (INAV does not pass on the first 10 %)"
+   ]
+  },
+  {
    "v": "V2.125",
    "t": [
     "Autonomous: no more constant short drop-outs (timing error in the freshness check); channel mask for INAV now calculated in INAV order"
@@ -169,12 +175,6 @@
    "v": "V2.112",
    "t": [
     "OSD preview uses the grid of the INAV video system (e.g. DJIWTF 60 × 22 instead of 53 × 20)"
-   ]
-  },
-  {
-   "v": "V2.111",
-   "t": [
-    "OSD: positions of the Core texts always come from INAV – the Core only sends the texts; the OSD page is a preview only"
    ]
   }
  ]

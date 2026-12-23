@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.126",
+  "t": [
+   "Autonomous: bench test may give up to 20 % throttle (INAV does not pass on the first 10 %)"
+  ]
+ },
+ {
   "v": "V2.125",
   "t": [
    "Autonomous: no more constant short drop-outs (timing error in the freshness check); channel mask for INAV now calculated in INAV order"
