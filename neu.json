@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.128",
+  "t": [
+   "Autonomous: soft start and soft steering, throttle counts from the motor start point, steering keeps to the transmitter end stops"
+  ]
+ },
+ {
   "v": "V2.127",
   "t": [
    "Page: new tab Autonomous (settings, test, follow a ride, LiDAR); the Drift tab keeps only the drift cards"

@@ -1,8 +1,8 @@
 {
- "fw": "V2.127",
- "fwDatei": "firmware/Core_V2.127.bin",
- "fwGroesse": 2086384,
- "fwMd5": "8c0c319a39509a2727885e9edb51d2a1",
+ "fw": "V2.128",
+ "fwDatei": "firmware/Core_V2.128.bin",
+ "fwGroesse": 2089328,
+ "fwMd5": "7999be62f9ef30103f9ccb45a04b6a4a",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.128",
+   "t": [
+    "Autonomous: soft start and soft steering, throttle counts from the motor start point, steering keeps to the transmitter end stops"
+   ]
+  },
+  {
    "v": "V2.127",
    "t": [
     "Page: new tab Autonomous (settings, test, follow a ride, LiDAR); the Drift tab keeps only the drift cards"
@@ -169,12 +175,6 @@
    "v": "V2.114",
    "t": [
     "New: Configurator bridge – connect the INAV Configurator to the FC over Wi-Fi (System page, card Flight controller; address tcp://IP:5761 with copy button)"
-   ]
-  },
-  {
-   "v": "V2.113",
-   "t": [
-    "System page: new button Restart FC (press twice, only when disarmed)"
    ]
   }
  ]
