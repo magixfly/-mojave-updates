@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.134",
+  "t": [
+   "Learning: steering angle only from gentle corners (below 0.3 g)"
+  ]
+ },
+ {
   "v": "V2.133",
   "t": [
    "Autonomous: gentle pull-away, learning at low speed, throttle never negative"
