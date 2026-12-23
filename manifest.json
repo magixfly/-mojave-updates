@@ -1,8 +1,8 @@
 {
- "fw": "V2.124",
- "fwDatei": "firmware/Core_V2.124.bin",
- "fwGroesse": 2085424,
- "fwMd5": "4ba1e22cab8ef67dba17790e5cb4e050",
+ "fw": "V2.125",
+ "fwDatei": "firmware/Core_V2.125.bin",
+ "fwGroesse": 2085808,
+ "fwMd5": "3f9aadd85e127c145ebb43ab70258f5f",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.125",
+   "t": [
+    "Autonomous: no more constant short drop-outs (timing error in the freshness check); channel mask for INAV now calculated in INAV order"
+   ]
+  },
+  {
    "v": "V2.124",
    "t": [
     "Autonomous: test no longer aborts in the first moment (FC data counted as stale too early), start and end are logged"
@@ -169,12 +175,6 @@
    "v": "V2.111",
    "t": [
     "OSD: positions of the Core texts always come from INAV – the Core only sends the texts; the OSD page is a preview only"
-   ]
-  },
-  {
-   "v": "V2.110",
-   "t": [
-    "OSD page: only the 8 Core elements are shown and moved – INAV elements are arranged in the INAV Configurator again"
    ]
   }
  ]

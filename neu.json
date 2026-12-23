@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.125",
+  "t": [
+   "Autonomous: no more constant short drop-outs (timing error in the freshness check); channel mask for INAV now calculated in INAV order"
+  ]
+ },
+ {
   "v": "V2.124",
   "t": [
    "Autonomous: test no longer aborts in the first moment (FC data counted as stale too early), start and end are logged"
