@@ -1,8 +1,8 @@
 {
- "fw": "V2.136",
- "fwDatei": "firmware/Core_V2.136.bin",
- "fwGroesse": 2127616,
- "fwMd5": "e1a315042ca33ff964f46e561a0a08e7",
+ "fw": "V2.137",
+ "fwDatei": "firmware/Core_V2.137.bin",
+ "fwGroesse": 2129088,
+ "fwMd5": "86dade98826387b36a3c6e3e616de886",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.137",
+   "t": [
+    "Learned car values: check counters for the steering angle"
+   ]
+  },
+  {
    "v": "V2.136",
    "t": [
     "Autonomous: approach phase – the car may start away from the route"
@@ -169,12 +175,6 @@
    "v": "V2.123",
    "t": [
     "Online update: new versions and files are found right after publishing (no 5-minute GitHub cache)"
-   ]
-  },
-  {
-   "v": "V2.122",
-   "t": [
-    "System: new switch Wi-Fi off when armed (switch it off for bench tests, on again before driving)"
    ]
   }
  ]

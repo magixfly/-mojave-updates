@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.137",
+  "t": [
+   "Learned car values: check counters for the steering angle"
+  ]
+ },
+ {
   "v": "V2.136",
   "t": [
    "Autonomous: approach phase – the car may start away from the route"
