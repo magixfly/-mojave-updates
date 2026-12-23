@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.129",
+  "t": [
+   "Routes from the Route Planner (.route.json), new route actions, CORS"
+  ]
+ },
+ {
   "v": "V2.128",
   "t": [
    "Autonomous: soft start and soft steering, throttle counts from the motor start point, steering keeps to the transmitter end stops"

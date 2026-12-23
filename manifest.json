@@ -1,8 +1,8 @@
 {
- "fw": "V2.128",
- "fwDatei": "firmware/Core_V2.128.bin",
- "fwGroesse": 2089328,
- "fwMd5": "7999be62f9ef30103f9ccb45a04b6a4a",
+ "fw": "V2.129",
+ "fwDatei": "firmware/Core_V2.129.bin",
+ "fwGroesse": 2107360,
+ "fwMd5": "b1e7c0df689d40e6c7159f058d8c0055",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.129",
+   "t": [
+    "Routes from the Route Planner (.route.json), new route actions, CORS"
+   ]
+  },
+  {
    "v": "V2.128",
    "t": [
     "Autonomous: soft start and soft steering, throttle counts from the motor start point, steering keeps to the transmitter end stops"
@@ -169,12 +175,6 @@
    "v": "V2.115",
    "t": [
     "Configurator bridge: the address is shown as IP:port only (without tcp://)"
-   ]
-  },
-  {
-   "v": "V2.114",
-   "t": [
-    "New: Configurator bridge – connect the INAV Configurator to the FC over Wi-Fi (System page, card Flight controller; address tcp://IP:5761 with copy button)"
    ]
   }
  ]
