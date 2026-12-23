@@ -1,8 +1,8 @@
 {
- "fw": "V2.138",
- "fwDatei": "firmware/Core_V2.138.bin",
- "fwGroesse": 2129472,
- "fwMd5": "b831561fad605b39aa913e3bcd5ea6df",
+ "fw": "V2.139",
+ "fwDatei": "firmware/Core_V2.139.bin",
+ "fwGroesse": 2131760,
+ "fwMd5": "4e1f2cbcf078d11d19a4cb69e5513ff7",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.139",
+   "t": [
+    "Autonomous: top speed in km/h instead of percent, corner brake"
+   ]
+  },
+  {
    "v": "V2.138",
    "t": [
     "Learning: steering angle learned faster (steering smoothed like the turn rate, short drop-outs tolerated)"
@@ -169,12 +175,6 @@
    "v": "V2.125",
    "t": [
     "Autonomous: no more constant short drop-outs (timing error in the freshness check); channel mask for INAV now calculated in INAV order"
-   ]
-  },
-  {
-   "v": "V2.124",
-   "t": [
-    "Autonomous: test no longer aborts in the first moment (FC data counted as stale too early), start and end are logged"
    ]
   }
  ]
