@@ -1,0 +1,9 @@
+== 292_v19110 on mojave-fpv, 2026-12-26 21:03:39, FPV V1.9.109 ==
+VERSION = "V1.9.110"
+active active active 
+page: PAGE_V = "V1.9.110"  lights tab: 3
+lights: {"on": 0, "port": "/dev/ttyAMA3", "port_err": "", "ok": false, "esp": null, "flags": 0, "light": 0, "blink": 0, "hazard": 0, "cfg": null, "meta": [{"key": "uart_rx_pin", "def": 13, "lo": -1, "hi": 48, "help": "GPIO that listens to
+settings: "lights_blink_swap" "lights_ch_blink" "lights_ch_hazard" "lights_ch_horn" "lights_ch_light" "lights_enable" "lights_port" "shutdown_channel" "shutdown_hold_s" 
+[100%] done
+
+== exit code 0, 10.9 s ==
