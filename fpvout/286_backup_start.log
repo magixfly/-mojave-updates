@@ -1,0 +1,15 @@
+== 286_backup_start on mojave-fpv, 2026-12-26 13:55:36, FPV V1.9.109 ==
+== existing backups
+
+      4096 20.12.23:48 .
+      4096 21.12.17:38 ..
+1970017451 20.12.23:46 mojave-fpv_2026-12-20_2332_V1.9.91.img.gz
+== plan
+plan: copy 4264 MB, left out 2611 MB, system part 5803 MB, free 50023 MB, needed 7848 MB
+== start
+{"ok": false}
+{"state": "idle", "pct": 0, "stage": "", "file": {"name": "mojave-fpv_2026-12-20_2332_V1.9.91.img.gz", "bytes": 1970017451, "made": 1797806773}, "free_mb": 50022, "used_mb": 6874}
+
+[100%] done
+
+== exit code 0, 12.3 s ==
