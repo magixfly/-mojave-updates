@@ -1,0 +1,16 @@
+== 296_v19112 on mojave-fpv, 2026-12-26 22:30:43, FPV V1.9.111 ==
+VERSION = "V1.9.112"
+active active active 
+page: PAGE_V = "V1.9.112"
+/plan -> 200 8738 bytes
+/plan.svg -> 200 49609 bytes
+/plan.png -> 200 497186 bytes
+/plan2.svg -> 200 34945 bytes
+/plan2.png -> 200 410723 bytes
+/plan?sheet=2 -> 200 8738 bytes
+sheet 1 title: Blatt 1: Raspberry Pi 4, FC, Nachtsicht, Piezo, LED
+sheet 2 title: Blatt 2: Lichter (ESP32-S3 „FPV Lights“, LED-Streifen)
+from outside (as the server would ask): plan 200
+[100%] done
+
+== exit code 0, 10.1 s ==
