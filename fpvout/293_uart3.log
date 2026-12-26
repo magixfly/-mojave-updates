@@ -1,0 +1,13 @@
+== 293_uart3 on mojave-fpv, 2026-12-26 21:05:18, FPV V1.9.110 ==
+before: serial0 -> ttyAMA0  ttyAMA: /dev/ttyAMA0 
+pins 4/5 now:  4: ip    pu | hi // GPIO4 = input; 5: ip    pu | hi // GPIO5 = input;
+overlay file is there
+line added:
+
+# FPV: second serial line for the light board (GPIO 4 = TX pin 7, GPIO 5 = RX pin 29)
+[all]
+dtoverlay=uart3
+restart of the Pi in 45 s
+[100%] done
+
+== exit code 0, 0.1 s ==
