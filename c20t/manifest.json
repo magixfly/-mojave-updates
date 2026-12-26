@@ -1,10 +1,14 @@
 {
- "fw":"4.999.35",
- "ver":"4.35",
- "file":"firmware/C20T_HeadTracking_V4.35.bin",
- "size":1466256,
- "md5":"e32c29403a2a31d07da4f2d04283d4fc",
+ "fw":"4.999.36",
+ "ver":"4.36",
+ "file":"firmware/C20T_HeadTracking_V4.36.bin",
+ "size":1467184,
+ "md5":"795497a4f363917fc362f667bee250c4",
  "notes":[
+  {
+   "v":"4.36",
+   "t":"• Wiring plan: zoom with the mouse wheel towards the pointer, drag to move, double click, buttons + / - / Fit (instead of the single Zoom button)"
+  },
   {
    "v":"4.35",
    "t":"• Check for update finds a new version at once: GitHub no longer hands out its up to 5 minutes old copy of the update list"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.90",
    "t":"• Firmware version of the gimbal is shown on the web page only (header, next to the Gimbal dot), no longer in the OSD"
-  },
-  {
-   "v":"4.0.89",
-   "t":"• iNav OSD: the firmware version of the gimbal is shown behind the pan angle (PAN +140 FW:4.0)"
   }
  ],
  "gimbal":{
