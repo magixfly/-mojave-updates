@@ -1,0 +1,12 @@
+== 297_v19113 on mojave-fpv, 2026-12-26 23:07:06, FPV V1.9.112 ==
+VERSION = "V1.9.113"
+active active active 
+page: PAGE_V = "V1.9.113"
+/plan2.svg -> 200 30424 bytes
+/plan2z.svg -> 200 30692 bytes
+/plan2z.png -> 200 393090 bytes
+board on this Pi: "board": "supermini"  setting offered: 1
+zero sheet: Lichter mit Waveshare ESP32-S3-Zero
+[100%] done
+
+== exit code 0, 10.0 s ==
