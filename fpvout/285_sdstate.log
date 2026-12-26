@@ -1,0 +1,21 @@
+== 285_sdstate on mojave-fpv, 2026-12-26 13:52:28, FPV V1.9.109 ==
+== root
+/dev/mmcblk0p2 ext4 rw,noatime
+/dev/mmcblk0p1 vfat rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=ascii,shortname=mixed,errors=remount-ro
+== overlay
+0
+1
+== other mounts
+/sys/fs/cgroup cgroup2 cgroup2 rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot
+/tmp tmpfs tmpfs rw,nosuid,nodev,size=373888k,nr_inodes=1048576
+== recordings
+record_armed = 1;record_after_s = 5;record_cam2 = 1;record_keep_free_mb = 3500;
+/dev/mmcblk0p2   58G  6.8G   49G  13% /
+== journal
+== swap
+/dev/zram0 partition 730M 10.6M 100
+== fs errors since boot
+0
+[100%] done
+
+== exit code 0, 0.2 s ==
