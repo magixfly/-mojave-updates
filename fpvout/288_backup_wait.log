@@ -1,0 +1,17 @@
+== 288_backup_wait on mojave-fpv, 2026-12-26 13:57:42, FPV V1.9.109 ==
+13:59 {"state":"running","pct":46,"stage":"Copying the system ( 2947 of 4264 MB)","at":1798289971}
+14:01 {"state":"running","pct":65,"stage":"Copying the system ( 4425 of 4264 MB)","at":1798290093}
+14:03 {"state":"running","pct":83,"stage":"Compressing","at":1798290212}
+14:05 {"state":"running","pct":93,"stage":"Compressing","at":1798290334}
+14:07 {"state":"running","pct":98,"stage":"Compressing","at":1798290392}
+{"state":"done","pct":100,"stage":"Ready","at":1798290476,"name":"mojave-fpv_2026-12-26_1356_V1.9.109.img.gz","bytes":1946788120,"image_mb":6323,"files":139510,"rec":0}
+inactive
+
+      4096 26.12.14:07 .
+      4096 21.12.17:38 ..
+1946788120 26.12.14:06 mojave-fpv_2026-12-26_1356_V1.9.109.img.gz
+check: gzip ok 403060b8ab026a9c452a7caf6aade025b5edf1ad36f1767a435bebb31ab35c52
+/dev/mmcblk0p2   58G  6.7G   49G  13% /
+[100%] done
+
+== exit code 0, 748.0 s ==
