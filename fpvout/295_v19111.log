@@ -1,0 +1,11 @@
+== 295_v19111 on mojave-fpv, 2026-12-26 21:16:59, FPV V1.9.110 ==
+VERSION = "V1.9.111"
+active active active 
+page: PAGE_V = "V1.9.111"  lights tab: 3
+lights: {"on": 0, "port": "/dev/ttyAMA3", "port_err": "", "ok": false, "esp": null, "flags": 0, "light": 0, "blink": 0, "hazard": 0, "cfg": null, "meta": [{"key": "uart_rx_pin", "def": 13, "lo": -1, "hi": 48, "help": "GPIO that listens to
+firmware file: 96d0a74d54ca0209  test button: 3
+{"ok": true} -> "flags": 2
+{"ok": true}
+[100%] done
+
+== exit code 0, 11.9 s ==
