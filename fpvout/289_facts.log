@@ -1,0 +1,65 @@
+== 289_facts on mojave-fpv, 2026-12-26 19:12:34, FPV V1.9.109 ==
+== os
+Debian GNU/Linux 13 (trixie) | kernel 6.18.60+rpt-rpi-v8 | arm64
+== bootloader
+2026/09/23 12:02:14 version 456428dcbedc313131e5dc8be59a80f1f55cd9ba (release) 
+To configure the bootloader update policy run "sudo raspi-config"
+BOOTLOADER: update available
+   CURRENT: Wed 23 Sep 12:02:14 UTC 2026 (1790164934)
+    LATEST: Tue 17 Nov 20:39:59 UTC 2026 (1794947999)
+== boot files
+cmdline.txt config.txt config.txt.before-fpv fpv-config.txt fpv-config.txt.bak initramfs_2712 initramfs8 network-config 
+console=tty1 root=PARTUUID=… rootfstype=ext4 fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles ds=nocloud;i=rpi-imager-1796049017415 cfg80211.ieee80211_regdom=DE22:# Automatically load initramfs files, if found;23:auto_initramfs=1;42:[cm4];48:[cm5];51:[pi5];54:[all];57:[all];
+
+== fstab
+proc            /proc           proc    defaults          0       0
+PARTUUID=…  /boot/firmware  vfat    defaults          0       2
+PARTUUID=…  /               ext4    defaults,noatime  0       1
+== partitions
+NAME         SIZE FSTYPE MOUNTPOINT
+mmcblk0     59.5G        
+├─mmcblk0p1  512M vfat   /boot/firmware
+└─mmcblk0p2   59G ext4   /
+Disk /dev/mmcblk0: 59.48 GiB, 63864569856 bytes, 124735488 sectors
+/dev/mmcblk0p1 16384 1064959 1048576 512M c W95 FAT32 (LBA)
+/dev/mmcblk0p2 1064960 124735487 123670528 59G 83 Linux
+== packages
+busybox 1:1.37.0-6+b9;cloud-guest-utils 0.33-1;e2fsprogs 1.47.2-3+b12;initramfs-tools 0.148.4+rpt2;
+  Installed: (none)   Candidate: 0.18.debian14 
+== who wrote to the card in the last 60 s
+      1 /var/lib/systemd/timesync
+== state folders
+1857 /var/lib/fpv
+1 /var/lib/tailscale
+1 /etc/NetworkManager/system-connections
+1 /var/log
+1 /var/lib/systemd
+175 /var/cache
+3 /home
+== fpv state files
+
+ 4096 21.12.17:38 .
+ 4096 30.11.16:05 ..
+ 4096 26.12.14:07 backup
+   15 21.12.16:17 outside_ip
+ 4096 30.11.15:45 rec
+  147 17.12.23:36 usbcams.json
+== remote state
+ExecStart=/usr/bin/python3 /opt/fpv/remote.py
+/var/lib/fpv-remote:
+152_check_desktop_off.sh
+153_tailscale_install.sh
+154_ts_check.sh
+155_v1936.sh
+156_lte_metric.sh
+157_camdiag.sh
+158_v1937.sh
+159_pic2.sh
+160_v1938.sh
+161_v1939.sh
+162_v1940.sh
+== services writing
+avahi-daemon.service cron.service dbus.service fpv-bridge.service fpv-mediamtx.service fpv-remote.service fpv-stickpage.service getty@tty1.service NetworkManager.service ssh.service systemd-journald.service systemd-logind.service systemd-timesyncd.service systemd-udevd.service tailscaled.service wpa_supplicant.service 
+[100%] done
+
+== exit code 0, 69.6 s ==
