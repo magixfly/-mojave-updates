@@ -21,6 +21,7 @@
 </div>
  <p class="hint np" style="margin:0 0 6px">Mouse wheel zooms, drag moves the plan, double click zooms in and back.</p>
  <div id="wBox" style="overflow:auto;border:1px solid var(--line);border-radius:10px;scrollbar-width:thin"><div id="wSvg"></div></div>
+ <p class="hint" style="margin:8px 0 0"><b>Cable of the DJI O4 (6 wires):</b> red = VCC (O4 Pro 7.4–26.4 V, O4 3.7–13.2 V) · black = GND (power) · white = RX and grey = TX (both go to the OSD UART of the flight controller) · brown = GND (signal) · <b>yellow = S.Bus</b> (head tracking, 0–3.3 V) → GPIO4. For the ESP32 only yellow and a ground are needed.</p>
 <script>const $=q=>document.querySelector(q);
 function wiringSvg(o){
 const YEL='#d4a017',BLU='#1f7ad6',ORA='#e8590c',GRN='#2b8a3e',RED='#e03131',BLK='#222',PUR='#7048e8',TEA='#0ca678',BRN='#7a2e2a',INK='#1c2b33',MUT='#5d6b72';
@@ -36,7 +37,7 @@ if(srcLeft==!!p.l)W(c,[[sx,sy],[cs,sy],[cs,p.y],[p.x,p.y]]);else W(c,[[sx,sy],[c
 W(BLK,[[320,30],[860,30],[860,760]]);
 let p=P('GND');used.GND=BLK;if(p.l)W(BLK,[[470,p.y],[450,p.y],[450,30]]);else W(BLK,[[730,p.y],[860,p.y]]);
 box(20,50,280,122,YEL,'DJI O4 Air Unit Pro','Goggles head tracking as S.Bus');
-term(300,120,YEL,'S.Bus output → GPIO4',1);term(300,150,BLK,'GND',1);
+term(300,120,YEL,'YELLOW · S.Bus → GPIO4',1);term(300,150,BLK,'BROWN · GND (signal)',1);
 conn(YEL,300,120,'4',370);W(BLK,[[300,150],[335,150],[335,30]]);
 if(o.sw){box(20,195,280,115,BLU,'PWM input (switch)','Servo signal from the receiver',1);
 term(300,262,BLU,'PWM signal → GPIO5',1);term(300,292,BLK,'GND (–)',1);conn(BLU,300,262,'5',350);W(BLK,[[300,292],[320,292],[320,30]])}
