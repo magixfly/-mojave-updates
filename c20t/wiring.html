@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>C-20T Head Tracking – wiring plan</title>
 <style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding:14px;background:#f6f5f1;color:#1f2a2e}h1{font-size:20px;margin:0 0 10px}
 .btn{border:1px solid #cfd6d3;background:#fff;border-radius:10px;padding:9px 12px;font-size:14px;font-weight:700;cursor:pointer}.btn.p{background:#0f766e;color:#fff;border-color:#0f766e}
-.ck{font-size:14px}.hint{font-size:13px;color:#66737a}:root{--line:#e3e6e4}@media print{.np{display:none}@page{size:A4 landscape;margin:8mm}}</style></head><body>
+.ck{font-size:14px}.hint{font-size:13px;color:#66737a}:root{--line:#e3e6e4}@media print{.np{display:none}#wSvg{width:100%!important}#wBox{overflow:visible!important;max-height:none!important}@page{size:A4 landscape;margin:8mm}}</style></head><body>
 <h1>C-20T Head Tracking – wiring plan</h1><div class="np">
  <p style="margin:0 0 8px">Your board: <button class="btn p" id="wbM" onclick="wBoard(0)">ESP32-S3 SuperMini (black)</button> <button class="btn" id="wbZ" onclick="wBoard(1)">ESP32-S3-Zero (blue)</button></p>
  <p class="hint" style="margin:0 0 6px">Show in the plan:</p>
@@ -16,10 +16,11 @@
   <label class="ck"><input type="checkbox" id="wD1" onchange="wDraw()"> Diode D1</label>
   <label class="ck"><input type="checkbox" id="wV6" onchange="wDraw()"> Supply has 6 V</label>
  </p>
- <p style="margin:0 0 8px"><button class="btn" onclick="print()">Print (A4)</button> <button class="btn" onclick="wZoom()">Zoom</button> <a class="btn" id="wBack" href="install/" style="text-decoration:none;display:inline-block;color:inherit">← Back</a></p>
+ <p style="margin:0 0 8px"><button class="btn" onclick="print()">Print (A4)</button> <button class="btn" onclick="wZoom(1.4)" title="Zoom in">+</button> <button class="btn" onclick="wZoom(1/1.4)" title="Zoom out">−</button> <button class="btn" onclick="wZoom(0)">Fit</button> <a class="btn" id="wBack" href="install/" style="text-decoration:none;display:inline-block;color:inherit">← Back</a></p>
 <script>if(window.self!==window.top)document.getElementById("wBack").style.display="none"</script>
 </div>
- <div id="wBox" style="overflow:auto;border:1px solid var(--line);border-radius:10px"><div id="wSvg" style="min-width:760px"></div></div>
+ <p class="hint np" style="margin:0 0 6px">Mouse wheel zooms, drag moves the plan, double click zooms in and back.</p>
+ <div id="wBox" style="overflow:auto;border:1px solid var(--line);border-radius:10px;scrollbar-width:thin"><div id="wSvg"></div></div>
 <script>const $=q=>document.querySelector(q);
 function wiringSvg(o){
 const YEL='#d4a017',BLU='#1f7ad6',ORA='#e8590c',GRN='#2b8a3e',RED='#e03131',BLK='#222',PUR='#7048e8',TEA='#0ca678',BRN='#7a2e2a',INK='#1c2b33',MUT='#5d6b72';
@@ -74,8 +75,24 @@ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" font-fami
 let wZ=0;
 function wDraw(){const out=+(document.querySelector('input[name=wOut]:checked')||{value:0}).value;document.querySelectorAll('.wS').forEach(e=>e.style.display=out?'':'none');
  $('#wSvg').innerHTML=wiringSvg({z:wZ,out:out,pan:$('#wPan').checked,tilt:$('#wTilt').checked,bec:$('#wBec').checked,sw:$('#wSw').checked,fc:$('#wFc').checked,d1:$('#wD1').checked,v6:$('#wV6').checked});
- $('#wbM').className='btn'+(wZ?'':' p');$('#wbZ').className='btn'+(wZ?' p':'')}
-function wZoom(){const s=$('#wSvg').style;s.width=s.width?'':'1150px'}
+ $('#wbM').className='btn'+(wZ?'':' p');$('#wbZ').className='btn'+(wZ?' p':'');wZinit()}
+// zoom of the plan: mouse wheel (towards the pointer), drag with the mouse, buttons + / - / Fit. The plan gets wider inside
+// its box and the box scrolls - so on a phone one finger still scrolls as usual. k = 1 fits the box (phone: at least 760 px).
+var WZ={k:0,drag:null,on:0};
+function wZbase(){return Math.max(1,760/Math.max(1,$('#wBox').clientWidth))}
+function wZset(k,cx,cy){const b=$('#wBox'),s=$('#wSvg'),w0=s.offsetWidth||1,h0=s.offsetHeight||1;k=Math.min(8,Math.max(1,k));
+ if(cx==null){cx=b.clientWidth/2;cy=b.clientHeight/2}const fx=(b.scrollLeft+cx)/w0,fy=(b.scrollTop+cy)/h0;
+ WZ.k=k;s.style.width=(k*100)+'%';b.style.maxHeight=k>wZbase()*1.001?Math.round(Math.max(320,Math.min(innerHeight*0.85,b.clientWidth*2/3)))+'px':'';
+ b.scrollLeft=fx*s.offsetWidth-cx;b.scrollTop=fy*s.offsetHeight-cy;b.style.cursor=k>wZbase()*1.001?'grab':''}
+function wZoom(f){if(!WZ.on){wZinit();if(!WZ.on)return}if(!f)wZset(wZbase(),0,0);else wZset(WZ.k*f)}
+function wZinit(){const b=$('#wBox');if(WZ.on||!b.clientWidth)return;WZ.on=1;const pos=e=>{const r=b.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+ WZ.k=wZbase();wZset(WZ.k,0,0);
+ b.addEventListener('wheel',e=>{if(e.ctrlKey)return;if(e.deltaY>0&&WZ.k<=wZbase()*1.001)return;e.preventDefault();const p=pos(e);wZset(WZ.k*Math.exp(-e.deltaY*0.0016),p[0],p[1])},{passive:false});
+ b.addEventListener('pointerdown',e=>{if(e.pointerType!='mouse'||e.button||WZ.k<=wZbase()*1.001)return;WZ.drag=[e.clientX,e.clientY];b.setPointerCapture(e.pointerId);b.style.cursor='grabbing';e.preventDefault()});
+ b.addEventListener('pointermove',e=>{if(!WZ.drag)return;b.scrollLeft-=e.clientX-WZ.drag[0];b.scrollTop-=e.clientY-WZ.drag[1];WZ.drag=[e.clientX,e.clientY]});
+ const up=()=>{if(WZ.drag){WZ.drag=null;b.style.cursor=WZ.k>wZbase()*1.001?'grab':''}};b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);
+ b.addEventListener('dblclick',e=>{const p=pos(e);wZset(WZ.k>wZbase()*1.05?wZbase():WZ.k*2.5,p[0],p[1])});
+ let rw=b.clientWidth;addEventListener('resize',()=>{if(Math.abs(b.clientWidth-rw)>2){rw=b.clientWidth;wZset(Math.max(WZ.k,wZbase()))}})}
 function wBoard(z){wZ=z;wDraw()}
 document.querySelector('input[name=wOut]').checked=true;['#wPan','#wTilt','#wBec','#wSw','#wFc','#wD1'].forEach(i=>$(i).checked=true);wDraw();
 </script></body></html>
