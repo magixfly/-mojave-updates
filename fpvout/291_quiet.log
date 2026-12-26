@@ -1,0 +1,25 @@
+== 291_quiet on mojave-fpv, 2026-12-26 19:30:05, FPV V1.9.109 ==
+== before
+apt-daily.timer enabled active
+apt-daily-upgrade.timer enabled active
+man-db.timer enabled active
+dpkg-db-backup.timer enabled active
+e2scrub_all.timer enabled active
+logrotate.timer enabled active
+Removed '/etc/systemd/system/timers.target.wants/man-db.timer'.
+Removed '/etc/systemd/system/timers.target.wants/apt-daily-upgrade.timer'.
+Removed '/etc/systemd/system/timers.target.wants/apt-daily.timer'.
+== after
+apt-daily.timer disabled inactive
+apt-daily-upgrade.timer disabled inactive
+man-db.timer disabled inactive
+dpkg-db-backup.timer disabled inactive
+e2scrub_all.timer disabled inactive
+logrotate.timer disabled inactive
+== timers left
+fpv-wifi-retry.timer systemd-tmpfiles-clean.timer rpi-zram-writeback.timer fstrim.timer 
+== fpv services
+active active active active active 
+[100%] done
+
+== exit code 0, 3.1 s ==
