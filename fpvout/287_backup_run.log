@@ -1,0 +1,7 @@
+== 287_backup_run on mojave-fpv, 2026-12-26 13:56:21, FPV V1.9.109 ==
+Running as unit: fpv-backup.service; invocation ID: 2fa5c50743f745c88bcd28cfa859a240
+{"state":"running","pct":8,"stage":"Copying the system (  243 of 4264 MB)","at":1798289795}
+active
+[100%] done
+
+== exit code 0, 15.8 s ==
