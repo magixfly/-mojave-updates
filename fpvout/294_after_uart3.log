@@ -1,0 +1,12 @@
+== 294_after_uart3 on mojave-fpv, 2026-12-26 21:09:06, FPV V1.9.110 ==
+uptime: up 2 minutes
+serial0 -> ttyAMA0  ttyAMA: /dev/ttyAMA0 /dev/ttyAMA3 
+pins 4/5:  4: a4    pn | hi // GPIO4 = TXD3; 5: a4    pu | hi // GPIO5 = RXD3;
+services: active active active active active active 
+page: PAGE_V = "V1.9.110"
+second line: /dev/ttyAMA3
+port opens and writes; answer from a board: none (no board soldered on yet)
+throttled: throttled=0x0  temp: temp=65.7'C
+[100%] done
+
+== exit code 0, 1.0 s ==
