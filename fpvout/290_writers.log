@@ -1,0 +1,21 @@
+== 290_writers on mojave-fpv, 2026-12-26 19:15:49, FPV V1.9.109 ==
+== journald
+File path: /run/log/journal/98a52a6014fe4bb298854370f8a9cdc8/system.journal
+Storage=volatile 
+== timers
+fpv-wifi-retry.timer fpv-wifi-retry.service;dpkg-db-backup.timer dpkg-db-backup.service;logrotate.timer logrotate.service;e2scrub_all.timer e2scrub_all.service;apt-daily.timer apt-daily.service;apt-daily-upgrade.timer apt-daily-upgrade.service;man-db.timer man-db.service;systemd-tmpfiles-clean.timer systemd-tmpfiles-clean.service;rpi-zram-writeback.timer rpi-zram-writeback.service;fstrim.timer fstrim.service;
+== remote working copy
+32:STATE_DIR = os.environ.get("FPV_REMOTE_STATE", "/var/lib/fpv-remote")
+33:STATUS = os.environ.get("FPV_REMOTE_STATUS", "/run/fpv-remote.json")
+== tmp mounts
+/run tmpfs;/dev/shm tmpfs;/run/lock tmpfs;/run/credentials/systemd-journald.service tmpfs;/tmp tmpfs;/run/credentials/getty@tty1.service tmpfs;
+== card writes before
+writes 129647 sectors 15690685
+== card writes after 13 min
+writes 129674 sectors 15691029
+== files written on the card in 13 min
+/var/lib/systemd/timesync/clock
+/var/lib/tailscale/tailscaled.log1.txt
+[100%] done
+
+== exit code 0, 789.4 s ==
