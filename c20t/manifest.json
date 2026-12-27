@@ -1,10 +1,14 @@
 {
- "fw":"4.999.43",
- "ver":"4.43",
- "file":"firmware/C20T_HeadTracking_V4.43.bin",
- "size":1475024,
- "md5":"50267ac10a407f64183062aa515b5410",
+ "fw":"4.999.44",
+ "ver":"4.44",
+ "file":"firmware/C20T_HeadTracking_V4.44.bin",
+ "size":1475488,
+ "md5":"f28976ae93de26367446a4df5b29273a",
  "notes":[
+  {
+   "v":"4.44",
+   "t":"• Servos: the servo moves along at once while you change \"Straight ahead\", and stays there as long as the field is selected"
+  },
   {
    "v":"4.43",
    "t":"• Page rearranged: buttons at the top jump to each section; servo settings, servo tester and movement test are together; Wi-Fi, OSD, gestures, wiring and model have their own sections\n• iPhone: numbers and lists no longer cut off, larger tick boxes, more room because the header scrolls away\n• Wiring plan keeps its size after turning the phone"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.98",
    "t":"• Dropout counter for the head data from the goggles: number of dropouts (0.25 s or longer), how many lasted 1 s or longer, and the longest - shown on the page under Set-up, the last run is kept over a power cycle\n• iNav OSD: G3:3 instead of G3 OK shows the number of dropouts since power-on (can be switched off)\n• Clearer text for the setting Goggles lost"
-  },
-  {
-   "v":"4.0.97",
-   "t":"• The setting HEAD_TIMEOUT_MS is gone from the config file (fixed now); the time for goggles lost is set only on the page"
   }
  ],
  "gimbal":{
