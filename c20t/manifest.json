@@ -1,10 +1,14 @@
 {
- "fw":"4.999.60",
- "ver":"4.60",
- "file":"firmware/C20T_HeadTracking_V4.60.bin",
- "size":1483392,
- "md5":"beb72253a09f870c01d141fcaafce625",
+ "fw":"4.999.61",
+ "ver":"4.61",
+ "file":"firmware/C20T_HeadTracking_V4.61.bin",
+ "size":1483808,
+ "md5":"646d4d9f95609a5ed7efaceb624fedcf",
  "notes":[
+  {
+   "v":"4.61",
+   "t":"• Yaw always uses the head angle at which the camera is at its end; an old head gain is converted once (Mojave: 75 degrees)\n• Head gain and its actions are only shown when pitch or roll follows the head"
+  },
   {
    "v":"4.60",
    "t":"• Movement: axes and mounting direction is always open"
@@ -84,10 +88,6 @@
   {
    "v":"4.41",
    "t":"• Sweep test: a servo turns only within its real range (page and OSD show the real angle), softer at both ends\n• Sweep test and servo tester start at your centre and return to it gently after Stop\n• Servo output glides between two values instead of jumping"
-  },
-  {
-   "v":"4.40",
-   "t":"• New under Servos: servo tester with a slider (500-2500 us) to find the real pulse range; values can be taken over with a button\n• Check for update finds a new version at once (no more waiting for the GitHub cache)\n• Servo type list: degrees first, no longer cut off"
   }
  ],
  "gimbal":{
