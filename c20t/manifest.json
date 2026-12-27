@@ -1,10 +1,14 @@
 {
- "fw":"4.999.50",
- "ver":"4.50",
- "file":"firmware/C20T_HeadTracking_V4.50.bin",
- "size":1479760,
- "md5":"3cc25f31dbd613c1d775a5ed1063b570",
+ "fw":"4.999.51",
+ "ver":"4.51",
+ "file":"firmware/C20T_HeadTracking_V4.51.bin",
+ "size":1481392,
+ "md5":"753654a7347f56b25d48f203a66bc81a",
  "notes":[
+  {
+   "v":"4.51",
+   "t":"• Each button at the top now opens its own page; the last one is shown again next time\n• While a servo test is running, a blinking TEST sign with a Stop button is shown on every page\n• Check for update gives up after about 30 seconds and says when the Wi-Fi is too weak"
+  },
   {
    "v":"4.50",
    "t":"• Servo tester: buttons Shortest / Centre / Longest with their values move the servo there\n• Servo tester runs until Stop or Save; the servo does not react to the head meanwhile"
@@ -84,10 +88,6 @@
   {
    "v":"4.31",
    "t":"• iNav OSD: the texts are sent at most 2 times per second, fixed (the setting Updates per second is gone). With 10 per second the GPS of the flight controller dropped out while the gimbal was moving"
-  },
-  {
-   "v":"4.30",
-   "t":"• Short version numbers: V4.30, then V4.31 and so on (it follows 4.103)"
   }
  ],
  "gimbal":{
