@@ -1,8 +1,8 @@
 {
- "fw": "V2.141",
- "fwDatei": "firmware/Core_V2.141.bin",
- "fwGroesse": 2135664,
- "fwMd5": "0b337d2e1a60835b84d432517c42f42a",
+ "fw": "V2.142",
+ "fwDatei": "firmware/Core_V2.142.bin",
+ "fwGroesse": 2136144,
+ "fwMd5": "398f4353fe0338fc2ee9d51dc7dc5321",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.142",
+   "t": [
+    "Ride recording: hdop, eph_m, gps_err"
+   ]
+  },
+  {
    "v": "V2.141",
    "t": [
     "Autonomous: braking (stop points, route end, too fast, after an abort), calmer steering at speed"
@@ -169,12 +175,6 @@
    "v": "V2.128",
    "t": [
     "Autonomous: soft start and soft steering, throttle counts from the motor start point, steering keeps to the transmitter end stops"
-   ]
-  },
-  {
-   "v": "V2.127",
-   "t": [
-    "Page: new tab Autonomous (settings, test, follow a ride, LiDAR); the Drift tab keeps only the drift cards"
    ]
   }
  ]
