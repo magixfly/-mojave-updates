@@ -1,10 +1,14 @@
 {
- "fw":"4.999.47",
- "ver":"4.47",
- "file":"firmware/C20T_HeadTracking_V4.47.bin",
- "size":1476224,
- "md5":"2ac983cd299292aed76d8bc61ea34942",
+ "fw":"4.999.48",
+ "ver":"4.48",
+ "file":"firmware/C20T_HeadTracking_V4.48.bin",
+ "size":1477744,
+ "md5":"a03f2c3c039b0e41e361bee0e442735e",
  "notes":[
+  {
+   "v":"4.48",
+   "t":"• New under Movement: full turn to the side - e.g. 90 = the camera is at its end when the head is turned by 90 degrees, on each side by itself, also with the servo centre far off the middle\n• Yaw limits up to 180 degrees for servos (gimbal still 160)\n• Centre of a servo can be set from 600 to 2400 us"
+  },
   {
    "v":"4.47",
    "t":"• Servos: travel is chosen from a list (90, 120, 180, 270, 300 degrees)"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.102",
    "t":"• Save: the page said Saving failed although everything was saved - fixed\n• What's new: a long list now scrolls inside the header instead of running off the screen\n• After an update the page loads the new version by itself; after a restart it reads the settings again\n• Page in the background (other tab, screen off): no more requests to the ESP32\n• Zero point by switch also works while the air unit leaves out frames; a short failsafe of the air unit is held like a gap (no swing to the rest position)\n• Online check: after a failed try it waits 5 min instead of trying again and again"
-  },
-  {
-   "v":"4.0.101",
-   "t":"• Dropout counter: the earlier runs are listed one below the other, numbered Run 1 to Run 5 (1 = the last one)"
   }
  ],
  "gimbal":{
