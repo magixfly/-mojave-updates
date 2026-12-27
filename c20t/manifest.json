@@ -1,10 +1,14 @@
 {
- "fw":"4.999.52",
- "ver":"4.52",
- "file":"firmware/C20T_HeadTracking_V4.52.bin",
- "size":1481824,
- "md5":"92cb6b0654890ce7ddf684e82d549213",
+ "fw":"4.999.53",
+ "ver":"4.53",
+ "file":"firmware/C20T_HeadTracking_V4.53.bin",
+ "size":1483136,
+ "md5":"ab55a5ed404ab7fb96ef3026ae016350",
  "notes":[
+  {
+   "v":"4.53",
+   "t":"• Servos: top speed while following the head can be set (200 degrees per second, 0 = no limit)\n• Servo tester: -90 / +90 degree buttons to check whether Travel is right\n• Movement test: the shortest time depends on the travel (1 s per 100 degrees)"
+  },
   {
    "v":"4.52",
    "t":"• Pan servo: only its shortest and longest pulse count now; the yaw limits Min / Max are for the gimbal only\n• Gain is hidden where it has no effect (full turn to the side is set)\n• Movement test shows from where to where it runs"
@@ -84,10 +88,6 @@
   {
    "v":"4.33",
    "t":"• iNav OSD: the flight controller no longer answers the texts from the ESP32 - its send pin stays silent (the answers probably disturbed the GPS on the Mojave)"
-  },
-  {
-   "v":"4.32",
-   "t":"• iNav OSD: with pan angle and connections both switched off, the pilot name is cleared - no old values stay on the screen"
   }
  ],
  "gimbal":{
