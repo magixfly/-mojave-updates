@@ -1,0 +1,13 @@
+== 298_v19114 on mojave-fpv, 2026-12-27 02:54:44, FPV V1.9.113 ==
+VERSION = "V1.9.114"
+active active active 
+page: PAGE_V = "V1.9.114"
+titles: <title>Mojave LTE <title>Mojave LTE - wiring plan <title>Mojave LTE - Settings <title>Mojave LTE - camera only 
+brand: Mojave<i>LTE</i>
+old name left on the pages: 0
+network named mojave-lte seen by the Pi: no
+hotspot profiles stored on the Pi: 0  wifi of the Pi works as: infrastructure
+LTE stick plugged in: 1
+[100%] done
+
+== exit code 0, 14.3 s ==
