@@ -1,10 +1,14 @@
 {
- "fw":"4.999.46",
- "ver":"4.46",
- "file":"firmware/C20T_HeadTracking_V4.46.bin",
- "size":1476080,
- "md5":"805ff7b657592be6c504f6dbbbca3c8e",
+ "fw":"4.999.47",
+ "ver":"4.47",
+ "file":"firmware/C20T_HeadTracking_V4.47.bin",
+ "size":1476224,
+ "md5":"2ac983cd299292aed76d8bc61ea34942",
  "notes":[
+  {
+   "v":"4.47",
+   "t":"• Servos: travel is chosen from a list (90, 120, 180, 270, 300 degrees)"
+  },
   {
    "v":"4.46",
    "t":"• Servo tester and movement test show the live pulse and angle\n• Save stops the servo tester, the movement test and the live centre at once"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.101",
    "t":"• Dropout counter: the earlier runs are listed one below the other, numbered Run 1 to Run 5 (1 = the last one)"
-  },
-  {
-   "v":"4.0.100",
-   "t":"• Dropout counter: the numbers of the last 5 runs with the goggles are kept (newest first), also runs without any dropout; switching on without goggles just to read them does not count as a run"
   }
  ],
  "gimbal":{
