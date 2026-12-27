@@ -1,8 +1,8 @@
 {
- "fw": "V2.142",
- "fwDatei": "firmware/Core_V2.142.bin",
- "fwGroesse": 2136144,
- "fwMd5": "398f4353fe0338fc2ee9d51dc7dc5321",
+ "fw": "V2.143",
+ "fwDatei": "firmware/Core_V2.143.bin",
+ "fwGroesse": 2138880,
+ "fwMd5": "9f2830e0124629fe3b0e19dbf0868fee",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.143",
+   "t": [
+    "Autonomous: brake to standstill, predicted position; recording: Wi-Fi and other interference"
+   ]
+  },
+  {
    "v": "V2.142",
    "t": [
     "Ride recording: hdop, eph_m, gps_err"
@@ -169,12 +175,6 @@
    "v": "V2.129",
    "t": [
     "Routes from the Route Planner (.route.json), new route actions, CORS"
-   ]
-  },
-  {
-   "v": "V2.128",
-   "t": [
-    "Autonomous: soft start and soft steering, throttle counts from the motor start point, steering keeps to the transmitter end stops"
    ]
   }
  ]
