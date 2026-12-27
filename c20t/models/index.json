@@ -4,7 +4,7 @@
    "name": "Funjet",
    "file": "Funjet.txt",
    "out": "1 servo (pan)",
-   "note": "Multiplex FunJet with one pan servo (300 degree servo); everything else like Mojave."
+   "note": "Multiplex FunJet with one pan servo (300 degrees, digital, 300 Hz); settings of 27.12.2026."
   },
   {
    "name": "Mojave",
