@@ -1,10 +1,14 @@
 {
- "fw":"4.999.41",
- "ver":"4.41",
- "file":"firmware/C20T_HeadTracking_V4.41.bin",
- "size":1474336,
- "md5":"39b403f35bdb1289d91c6ea45ccdb8ec",
+ "fw":"4.999.42",
+ "ver":"4.42",
+ "file":"firmware/C20T_HeadTracking_V4.42.bin",
+ "size":1473968,
+ "md5":"64da37415ef45ae39ddc7e94649a8802",
  "notes":[
+  {
+   "v":"4.42",
+   "t":"• Servos: list of servo types removed; standard is 1000-2000 us with the centre at 1500 us (saved settings stay as they are), the real ends are found with the servo tester"
+  },
   {
    "v":"4.41",
    "t":"• Sweep test: a servo turns only within its real range (page and OSD show the real angle), softer at both ends\n• Sweep test and servo tester start at your centre and return to it gently after Stop\n• Servo output glides between two values instead of jumping"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.96",
    "t":"• Goggles lost: the camera now holds its position for 1 s (adjustable), only then it goes to the rest position and tracking stays off until you switch it on again - no more short swing to the front at gaps under 1 s\n• iNav OSD: G3 instead of GOG (G3 OK / NO G3)\n• iNav OSD, pilot name: choose on the page whether it shows the pan angle, the connections, or both"
-  },
-  {
-   "v":"4.0.95",
-   "t":"• Goggles lost for 1 s or longer (was 2 s): camera goes to the rest position and stays there when the goggles return, until you switch tracking on again\n• The actions FPV mode, Horizon mode and FPV <-> Horizon now also switch tracking on again from the rest position\n• iNav OSD, pilot name: behind the pan angle GOG OK, or the fault NO GOG / NO O4 / NO GIM"
   }
  ],
  "gimbal":{
