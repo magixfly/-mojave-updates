@@ -1,10 +1,14 @@
 {
- "fw":"4.999.45",
- "ver":"4.45",
- "file":"firmware/C20T_HeadTracking_V4.45.bin",
- "size":1475872,
- "md5":"1e9b7a2f3b3bf6b8f8ceecb4436fc8c7",
+ "fw":"4.999.46",
+ "ver":"4.46",
+ "file":"firmware/C20T_HeadTracking_V4.46.bin",
+ "size":1476080,
+ "md5":"805ff7b657592be6c504f6dbbbca3c8e",
  "notes":[
+  {
+   "v":"4.46",
+   "t":"• Servo tester and movement test show the live pulse and angle\n• Save stops the servo tester, the movement test and the live centre at once"
+  },
   {
    "v":"4.45",
    "t":"• Movement test: starts softly at your centre and then runs at an even speed; it slows down only at the two ends\n• Movement test can be started while the servo tester is running"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.100",
    "t":"• Dropout counter: the numbers of the last 5 runs with the goggles are kept (newest first), also runs without any dropout; switching on without goggles just to read them does not count as a run"
-  },
-  {
-   "v":"4.0.99",
-   "t":"• Dot next to the title: green = the page is getting live data from the ESP32, orange = no answer (also when a request hangs for more than 3 s)"
   }
  ],
  "gimbal":{
