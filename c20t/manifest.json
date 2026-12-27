@@ -1,10 +1,14 @@
 {
- "fw":"4.999.39",
- "ver":"4.39",
- "file":"firmware/C20T_HeadTracking_V4.39.bin",
- "size":1469824,
- "md5":"8cdb9db44fc9a0247bce545baa508ec0",
+ "fw":"4.999.40",
+ "ver":"4.40",
+ "file":"firmware/C20T_HeadTracking_V4.40.bin",
+ "size":1472400,
+ "md5":"aeadf76c457cd40eabfb999e819d5461",
  "notes":[
+  {
+   "v":"4.40",
+   "t":"• New under Servos: servo tester with a slider (500-2500 us) to find the real pulse range; values can be taken over with a button\n• Check for update finds a new version at once (no more waiting for the GitHub cache)\n• Servo type list: degrees first, no longer cut off"
+  },
   {
    "v":"4.39",
    "t":"• Network name fixed: the router now learns the name (ht-...), and the .local name is announced again once the ESP32 has its address\n• Wi-Fi section shows the current addresses (Wi-Fi and own hotspot)\n• Hint: the own hotspot stays on as long as a device is connected to it\n• Servo type list: text no longer cut off"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.94",
    "t":"• Goggles lost for 2 s or longer: tracking is switched off and stays off when the goggles return, until you switch it on again by switch or gesture (time adjustable, 0 = comes back by itself)\n• iNav OSD, pilot name: behind the pan angle GOG OK, or the fault NO GOG / NO O4 / NO GIM"
-  },
-  {
-   "v":"4.0.93",
-   "t":"• Wi-Fi log under Advanced - Wi-Fi: every start, connection, lost connection and Wi-Fi off with the reason and the free memory; kept over a power cycle\n• The reason for the last Wi-Fi off is shown in the Wi-Fi section"
   }
  ],
  "gimbal":{
