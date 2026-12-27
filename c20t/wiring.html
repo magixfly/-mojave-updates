@@ -49,9 +49,9 @@ p=P('5V');used['5V']=RED;if(p.l)W(RED,[[300,725],[390,725],[390,p.y],[470,p.y]])
 const dio=x=>'<polygon points="'+x+',713 '+x+',737 '+(x+20)+',725" fill="'+INK+'"/><rect x="'+(x+20)+'" y="712" width="5" height="26" fill="'+INK+'"/>';
 const note=(a,b,c)=>{boxes+='<text x="34" y="738" class="x">'+a+'</text><text x="34" y="753" class="x">'+b+'</text><text x="34" y="768" class="x">'+c+'</text>'};
 if(o.v6){wires+=dio(318)+dio(352)+'<text x="348" y="703" class="s" text-anchor="middle" font-weight="700" fill="'+RED+'">D1 D2</text>';
-note('D1 + D2 = 2 × diode 1N4007 in series,','rings to the ESP32: 6 V → about 4.6 V.','Then USB may be plugged in as well.')}
+note('D1 + D2 = 2 × 1N4007 in series,','rings to the ESP32: 6 → 4.6 V.','USB may be plugged in as well.')}
 else if(o.d1){wires+=dio(336)+'<text x="349" y="703" class="s" text-anchor="middle" font-weight="700" fill="'+RED+'">D1</text>';
-note('D1 = Schottky diode 1N5817 / 1N5819,','ring towards the ESP32. Then USB and','battery may be plugged in together.')}
+note('D1 = Schottky 1N5817 / 1N5819,','ring to the ESP32. Then USB and','battery may be used together.')}
 if(!o.out){
 box(900,50,280,195,ORA,'XF C-20T gimbal','8-pin cable (JST-SH 1.0 mm)');
 term(900,125,GRN,'GREEN · UART_Tx → GPIO6');term(900,157,BRN,'BROWN · UART_Rx ← GPIO7');term(900,189,BLK,'BLACK · GND');term(900,221,RED,'RED · + 7.4–26.4 V');

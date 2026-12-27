@@ -1,10 +1,14 @@
 {
- "fw":"4.999.42",
- "ver":"4.42",
- "file":"firmware/C20T_HeadTracking_V4.42.bin",
- "size":1473968,
- "md5":"64da37415ef45ae39ddc7e94649a8802",
+ "fw":"4.999.43",
+ "ver":"4.43",
+ "file":"firmware/C20T_HeadTracking_V4.43.bin",
+ "size":1475024,
+ "md5":"50267ac10a407f64183062aa515b5410",
  "notes":[
+  {
+   "v":"4.43",
+   "t":"• Page rearranged: buttons at the top jump to each section; servo settings, servo tester and movement test are together; Wi-Fi, OSD, gestures, wiring and model have their own sections\n• iPhone: numbers and lists no longer cut off, larger tick boxes, more room because the header scrolls away\n• Wiring plan keeps its size after turning the phone"
+  },
   {
    "v":"4.42",
    "t":"• Servos: list of servo types removed; standard is 1000-2000 us with the centre at 1500 us (saved settings stay as they are), the real ends are found with the servo tester"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.97",
    "t":"• The setting HEAD_TIMEOUT_MS is gone from the config file (fixed now); the time for goggles lost is set only on the page"
-  },
-  {
-   "v":"4.0.96",
-   "t":"• Goggles lost: the camera now holds its position for 1 s (adjustable), only then it goes to the rest position and tracking stays off until you switch it on again - no more short swing to the front at gaps under 1 s\n• iNav OSD: G3 instead of GOG (G3 OK / NO G3)\n• iNav OSD, pilot name: choose on the page whether it shows the pan angle, the connections, or both"
   }
  ],
  "gimbal":{
