@@ -1,10 +1,14 @@
 {
- "fw":"4.999.44",
- "ver":"4.44",
- "file":"firmware/C20T_HeadTracking_V4.44.bin",
- "size":1475488,
- "md5":"f28976ae93de26367446a4df5b29273a",
+ "fw":"4.999.45",
+ "ver":"4.45",
+ "file":"firmware/C20T_HeadTracking_V4.45.bin",
+ "size":1475872,
+ "md5":"1e9b7a2f3b3bf6b8f8ceecb4436fc8c7",
  "notes":[
+  {
+   "v":"4.45",
+   "t":"• Movement test: starts softly at your centre and then runs at an even speed; it slows down only at the two ends\n• Movement test can be started while the servo tester is running"
+  },
   {
    "v":"4.44",
    "t":"• Servos: the servo moves along at once while you change \"Straight ahead\", and stays there as long as the field is selected"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.99",
    "t":"• Dot next to the title: green = the page is getting live data from the ESP32, orange = no answer (also when a request hangs for more than 3 s)"
-  },
-  {
-   "v":"4.0.98",
-   "t":"• Dropout counter for the head data from the goggles: number of dropouts (0.25 s or longer), how many lasted 1 s or longer, and the longest - shown on the page under Set-up, the last run is kept over a power cycle\n• iNav OSD: G3:3 instead of G3 OK shows the number of dropouts since power-on (can be switched off)\n• Clearer text for the setting Goggles lost"
   }
  ],
  "gimbal":{
