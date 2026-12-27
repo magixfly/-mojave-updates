@@ -1,10 +1,14 @@
 {
- "fw":"4.999.57",
- "ver":"4.57",
- "file":"firmware/C20T_HeadTracking_V4.57.bin",
- "size":1483104,
- "md5":"c80090a2d1887cc37cf87b24ba1cd67e",
+ "fw":"4.999.58",
+ "ver":"4.58",
+ "file":"firmware/C20T_HeadTracking_V4.58.bin",
+ "size":1483200,
+ "md5":"dd27cfd4bd0351c473648869c8b01026",
  "notes":[
+  {
+   "v":"4.58",
+   "t":"• Movement: with only a pan servo everything about pitch, and trim / rest while they are 0, is hidden"
+  },
   {
    "v":"4.57",
    "t":"• Buttons at the top stay in place when something is clicked or new data arrive; Update and its message have their own line\n• TEST sign is at the right end of the menu and no longer moves the other buttons"
@@ -84,10 +88,6 @@
   {
    "v":"4.38",
    "t":"• New under Setup: Test - move the servo / gimbal back and forth between its limits until you press Stop; axis (pan or tilt) and speed can be chosen"
-  },
-  {
-   "v":"4.37",
-   "t":"• Wiring plan: wire colours of the DJI O4 cable (yellow = S.Bus, brown = signal ground) in the plan, all six wires explained below it"
   }
  ],
  "gimbal":{
