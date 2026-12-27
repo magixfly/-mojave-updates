@@ -1,10 +1,14 @@
 {
- "fw":"4.999.37",
- "ver":"4.37",
- "file":"firmware/C20T_HeadTracking_V4.37.bin",
- "size":1467344,
- "md5":"2067fd7b73b0ee43864c1a50d1e62f04",
+ "fw":"4.999.38",
+ "ver":"4.38",
+ "file":"firmware/C20T_HeadTracking_V4.38.bin",
+ "size":1469472,
+ "md5":"218ce9f7e1eb325e06a6917110bde65f",
  "notes":[
+  {
+   "v":"4.38",
+   "t":"• New under Setup: Test - move the servo / gimbal back and forth between its limits until you press Stop; axis (pan or tilt) and speed can be chosen"
+  },
   {
    "v":"4.37",
    "t":"• Wiring plan: wire colours of the DJI O4 cable (yellow = S.Bus, brown = signal ground) in the plan, all six wires explained below it"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.92",
    "t":"• The ESP32 remembers why and when it switched its Wi-Fi off the last time (timer, switch/gesture or button) and shows it under Advanced - Wi-Fi, also after a power cycle"
-  },
-  {
-   "v":"4.0.91",
-   "t":"• The page tells you when the manufacturer has a newer firmware for the C-20T gimbal than the one installed, with a link to the download"
   }
  ],
  "gimbal":{
