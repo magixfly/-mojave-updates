@@ -1,10 +1,14 @@
 {
- "fw":"4.999.55",
- "ver":"4.55",
- "file":"firmware/C20T_HeadTracking_V4.55.bin",
+ "fw":"4.999.56",
+ "ver":"4.56",
+ "file":"firmware/C20T_HeadTracking_V4.56.bin",
  "size":1482992,
- "md5":"84f488c76a564854be5d97f8b4743827",
+ "md5":"3bb5637f668f90361e8877ed1a7e8dbd",
  "notes":[
+  {
+   "v":"4.56",
+   "t":"• Servo tests: values are updated again when switching between pan and tilt\n• iNav OSD: NO HEAD instead of NO G3 when no head data arrive\n• Servos: Travel is hidden for the pan servo while full turn to the side is set - only shortest, longest and centre are needed"
+  },
   {
    "v":"4.55",
    "t":"• iNav OSD: NO HEAD instead of NO G3 when no head data arrive\n• Servos: Travel is hidden for the pan servo while full turn to the side is set - only shortest, longest and centre are needed"
@@ -84,10 +88,6 @@
   {
    "v":"4.36",
    "t":"• Wiring plan: zoom with the mouse wheel towards the pointer, drag to move, double click, buttons + / - / Fit (instead of the single Zoom button)"
-  },
-  {
-   "v":"4.35",
-   "t":"• Check for update finds a new version at once: GitHub no longer hands out its up to 5 minutes old copy of the update list"
   }
  ],
  "gimbal":{
