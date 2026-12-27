@@ -1,10 +1,14 @@
 {
- "fw":"4.999.49",
- "ver":"4.49",
- "file":"firmware/C20T_HeadTracking_V4.49.bin",
- "size":1479280,
- "md5":"a9ab0211c563062c5092db07a606406d",
+ "fw":"4.999.50",
+ "ver":"4.50",
+ "file":"firmware/C20T_HeadTracking_V4.50.bin",
+ "size":1479760,
+ "md5":"3cc25f31dbd613c1d775a5ed1063b570",
  "notes":[
+  {
+   "v":"4.50",
+   "t":"• Servo tester: buttons Shortest / Centre / Longest with their values move the servo there\n• Servo tester runs until Stop or Save; the servo does not react to the head meanwhile"
+  },
   {
    "v":"4.49",
    "t":"• Save asks for a restart when a changed setting needs one, and does it after OK"
@@ -84,10 +88,6 @@
   {
    "v":"4.30",
    "t":"• Short version numbers: V4.30, then V4.31 and so on (it follows 4.103)"
-  },
-  {
-   "v":"4.103",
-   "t":"• Short version numbers: V4.103 follows 4.0.102\n• Header more compact on phones (tap the status line to see all of it); Restart only at the bottom\n• Switch: the signal value from the radio (µs) and the recognised position are shown under Setup and Switch\n• Unused code removed"
   }
  ],
  "gimbal":{
