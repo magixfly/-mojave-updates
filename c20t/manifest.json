@@ -1,10 +1,14 @@
 {
- "fw":"4.999.38",
- "ver":"4.38",
- "file":"firmware/C20T_HeadTracking_V4.38.bin",
- "size":1469472,
- "md5":"218ce9f7e1eb325e06a6917110bde65f",
+ "fw":"4.999.39",
+ "ver":"4.39",
+ "file":"firmware/C20T_HeadTracking_V4.39.bin",
+ "size":1469824,
+ "md5":"8cdb9db44fc9a0247bce545baa508ec0",
  "notes":[
+  {
+   "v":"4.39",
+   "t":"• Network name fixed: the router now learns the name (ht-...), and the .local name is announced again once the ESP32 has its address\n• Wi-Fi section shows the current addresses (Wi-Fi and own hotspot)\n• Hint: the own hotspot stays on as long as a device is connected to it\n• Servo type list: text no longer cut off"
+  },
   {
    "v":"4.38",
    "t":"• New under Setup: Test - move the servo / gimbal back and forth between its limits until you press Stop; axis (pan or tilt) and speed can be chosen"
@@ -84,10 +88,6 @@
   {
    "v":"4.0.93",
    "t":"• Wi-Fi log under Advanced - Wi-Fi: every start, connection, lost connection and Wi-Fi off with the reason and the free memory; kept over a power cycle\n• The reason for the last Wi-Fi off is shown in the Wi-Fi section"
-  },
-  {
-   "v":"4.0.92",
-   "t":"• The ESP32 remembers why and when it switched its Wi-Fi off the last time (timer, switch/gesture or button) and shows it under Advanced - Wi-Fi, also after a power cycle"
   }
  ],
  "gimbal":{
