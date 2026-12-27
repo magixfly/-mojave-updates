@@ -1,10 +1,14 @@
 {
- "fw":"4.999.54",
- "ver":"4.54",
- "file":"firmware/C20T_HeadTracking_V4.54.bin",
- "size":1482896,
- "md5":"bb1a6e625f721fbbfadcaa7c9f773edc",
+ "fw":"4.999.55",
+ "ver":"4.55",
+ "file":"firmware/C20T_HeadTracking_V4.55.bin",
+ "size":1482992,
+ "md5":"84f488c76a564854be5d97f8b4743827",
  "notes":[
+  {
+   "v":"4.55",
+   "t":"• iNav OSD: NO HEAD instead of NO G3 when no head data arrive\n• Servos: Travel is hidden for the pan servo while full turn to the side is set - only shortest, longest and centre are needed"
+  },
   {
    "v":"4.54",
    "t":"• iNav OSD: pan angle removed; mode, sensitivity and faults stay"
@@ -84,10 +88,6 @@
   {
    "v":"4.35",
    "t":"• Check for update finds a new version at once: GitHub no longer hands out its up to 5 minutes old copy of the update list"
-  },
-  {
-   "v":"4.34",
-   "t":"• iNav OSD: everything is now in the craft name (e.g. FPV S-12 P+140), sent with the simple command only. The pilot name is no longer used - setting it made the steering servo hang and the GPS drop out on the Mojave\n• Remove the element Pilot Name from the iNav OSD; the dropout number is on the web page only"
   }
  ],
  "gimbal":{
