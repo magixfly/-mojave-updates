@@ -1,10 +1,14 @@
 {
- "fw":"4.999.51",
- "ver":"4.51",
- "file":"firmware/C20T_HeadTracking_V4.51.bin",
- "size":1481392,
- "md5":"753654a7347f56b25d48f203a66bc81a",
+ "fw":"4.999.52",
+ "ver":"4.52",
+ "file":"firmware/C20T_HeadTracking_V4.52.bin",
+ "size":1481824,
+ "md5":"92cb6b0654890ce7ddf684e82d549213",
  "notes":[
+  {
+   "v":"4.52",
+   "t":"• Pan servo: only its shortest and longest pulse count now; the yaw limits Min / Max are for the gimbal only\n• Gain is hidden where it has no effect (full turn to the side is set)\n• Movement test shows from where to where it runs"
+  },
   {
    "v":"4.51",
    "t":"• Each button at the top now opens its own page; the last one is shown again next time\n• While a servo test is running, a blinking TEST sign with a Stop button is shown on every page\n• Check for update gives up after about 30 seconds and says when the Wi-Fi is too weak"
@@ -84,10 +88,6 @@
   {
    "v":"4.32",
    "t":"• iNav OSD: with pan angle and connections both switched off, the pilot name is cleared - no old values stay on the screen"
-  },
-  {
-   "v":"4.31",
-   "t":"• iNav OSD: the texts are sent at most 2 times per second, fixed (the setting Updates per second is gone). With 10 per second the GPS of the flight controller dropped out while the gimbal was moving"
   }
  ],
  "gimbal":{
