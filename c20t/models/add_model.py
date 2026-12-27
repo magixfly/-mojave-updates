@@ -27,7 +27,7 @@ def main():
     text = open(src, encoding="utf-8").read()
     if "#=== CONFIG ===" in text: text = text.split("#=== CONFIG ===", 1)[1].split("#=== ", 1)[0]   # full backup: only the active settings
     lines = clean(text)
-    if len(lines) < 10 or not any(l.startswith("GAIN=") for l in lines): sys.exit("not a config file")
+    if len(lines) < 10 or not any(l.startswith("SENS=") for l in lines): sys.exit("not a config file")
     fn = re.sub(r"[^A-Za-z0-9_-]+", "_", name).strip("_") + ".txt"
     open(os.path.join(here, fn), "w", encoding="utf-8").write("# C-20T Head Tracking - model \"%s\" (no Wi-Fi or device settings)\n" % name + "\n".join(lines) + "\n")
     ip = os.path.join(here, "index.json")
