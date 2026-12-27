@@ -1,10 +1,14 @@
 {
- "fw":"4.999.53",
- "ver":"4.53",
- "file":"firmware/C20T_HeadTracking_V4.53.bin",
- "size":1483136,
- "md5":"ab55a5ed404ab7fb96ef3026ae016350",
+ "fw":"4.999.54",
+ "ver":"4.54",
+ "file":"firmware/C20T_HeadTracking_V4.54.bin",
+ "size":1482896,
+ "md5":"bb1a6e625f721fbbfadcaa7c9f773edc",
  "notes":[
+  {
+   "v":"4.54",
+   "t":"• iNav OSD: pan angle removed; mode, sensitivity and faults stay"
+  },
   {
    "v":"4.53",
    "t":"• Servos: top speed while following the head can be set (200 degrees per second, 0 = no limit)\n• Servo tester: -90 / +90 degree buttons to check whether Travel is right\n• Movement test: the shortest time depends on the travel (1 s per 100 degrees)"
@@ -84,10 +88,6 @@
   {
    "v":"4.34",
    "t":"• iNav OSD: everything is now in the craft name (e.g. FPV S-12 P+140), sent with the simple command only. The pilot name is no longer used - setting it made the steering servo hang and the GPS drop out on the Mojave\n• Remove the element Pilot Name from the iNav OSD; the dropout number is on the web page only"
-  },
-  {
-   "v":"4.33",
-   "t":"• iNav OSD: the flight controller no longer answers the texts from the ESP32 - its send pin stays silent (the answers probably disturbed the GPS on the Mojave)"
   }
  ],
  "gimbal":{
