@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.144",
+  "t": [
+   "Wi-Fi pause while armed, repeat lap from the transmitter, roaming code and espnow column removed"
+  ]
+ },
+ {
   "v": "V2.143",
   "t": [
    "Autonomous: brake to standstill, predicted position; recording: Wi-Fi and other interference"
