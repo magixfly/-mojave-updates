@@ -1,10 +1,14 @@
 {
- "fw":"4.999.58",
- "ver":"4.58",
- "file":"firmware/C20T_HeadTracking_V4.58.bin",
- "size":1483200,
- "md5":"dd27cfd4bd0351c473648869c8b01026",
+ "fw":"4.999.59",
+ "ver":"4.59",
+ "file":"firmware/C20T_HeadTracking_V4.59.bin",
+ "size":1483376,
+ "md5":"91d8b355640fbe7b5ae1473ed9ddf23a",
  "notes":[
+  {
+   "v":"4.59",
+   "t":"• Servos: the rate is chosen from a list (50, 100, 200, 300 Hz) that shows the step size; more than 50 Hz only for digital servos"
+  },
   {
    "v":"4.58",
    "t":"• Movement: with only a pan servo everything about pitch, and trim / rest while they are 0, is hidden"
@@ -84,10 +88,6 @@
   {
    "v":"4.39",
    "t":"• Network name fixed: the router now learns the name (ht-...), and the .local name is announced again once the ESP32 has its address\n• Wi-Fi section shows the current addresses (Wi-Fi and own hotspot)\n• Hint: the own hotspot stays on as long as a device is connected to it\n• Servo type list: text no longer cut off"
-  },
-  {
-   "v":"4.38",
-   "t":"• New under Setup: Test - move the servo / gimbal back and forth between its limits until you press Stop; axis (pan or tilt) and speed can be chosen"
   }
  ],
  "gimbal":{
