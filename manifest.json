@@ -1,8 +1,8 @@
 {
- "fw": "V2.150",
- "fwDatei": "firmware/Core_V2.150.bin",
- "fwGroesse": 2142064,
- "fwMd5": "67c82e834059426ce267a17946963578",
+ "fw": "V2.151",
+ "fwDatei": "firmware/Core_V2.151.bin",
+ "fwGroesse": 2144304,
+ "fwMd5": "1e910e0e610c59cadd894d428825a288",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.151",
+   "t": [
+    "Home Wi-Fi: joins the strongest access point; clearer Wi-Fi page"
+   ]
+  },
+  {
    "v": "V2.150",
    "t": [
     "Web page: reload arrow lines up with the cards"
@@ -169,12 +175,6 @@
    "v": "V2.137",
    "t": [
     "Learned car values: check counters for the steering angle"
-   ]
-  },
-  {
-   "v": "V2.136",
-   "t": [
-    "Autonomous: approach phase – the car may start away from the route"
    ]
   }
  ]
