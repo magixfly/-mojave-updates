@@ -1,8 +1,8 @@
 {
- "fw": "V2.151",
- "fwDatei": "firmware/Core_V2.151.bin",
- "fwGroesse": 2144304,
- "fwMd5": "1e910e0e610c59cadd894d428825a288",
+ "fw": "V2.152",
+ "fwDatei": "firmware/Core_V2.152.bin",
+ "fwGroesse": 2144832,
+ "fwMd5": "5f7649c576ea28cabf9096da2fc8683b",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.152",
+   "t": [
+    "Web page: the IP address of the Core is shown at the top of every page"
+   ]
+  },
+  {
    "v": "V2.151",
    "t": [
     "Home Wi-Fi: joins the strongest access point; clearer Wi-Fi page"
@@ -169,12 +175,6 @@
    "v": "V2.138",
    "t": [
     "Learning: steering angle learned faster (steering smoothed like the turn rate, short drop-outs tolerated)"
-   ]
-  },
-  {
-   "v": "V2.137",
-   "t": [
-    "Learned car values: check counters for the steering angle"
    ]
   }
  ]
