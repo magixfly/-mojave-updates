@@ -1,0 +1,10 @@
+== 299_video_cfg on mojave-fpv, 2026-12-28 15:56:18, FPV V1.9.114 ==
+== video settings stored on the Pi
+video_width = 1920;video_height = 1080;video_fps = 30 # Pi 4 hardware encoder: max 30 at 1080p, 60 at 720p;video_bitrate_kbps = 3000 # 2500 = 2.5 Mbit/s (test 28.11. for less delay over LTE, before 4000);video_idr_period = 30 # full picture every N frames (60 at 60 fps = once per second);video_shutter_us = 0;video_wide = 0;
+== what the page gets
+video_width=1920; video_height=1080; video_fps=30; video_bitrate_kbps=3000; video_idr_period=30; video_shutter_us=0; video_wide=0; video_ev_x10=-2; video_metering=centre; video_contrast_pct=100; video_brightness_pct=0; video_saturation_pct=80; video_sharpness_pct=60; video_denoise=cdn_hq; video_tuning=imx462; video_profile=high; video_hflip=0; video_vflip=0
+== last saves
+3353 20.12.21:56 /boot/firmware/fpv-config.txt
+[100%] done
+
+== exit code 0, 0.2 s ==
