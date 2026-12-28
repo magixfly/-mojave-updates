@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.146",
+  "t": [
+   "FC line paced below its limit (steering and GPS first), more diagnosis columns in the ride recording"
+  ]
+ },
+ {
   "v": "V2.145",
   "t": [
    "Removed the unused ESP-NOW/Navi radio code and page leftovers"

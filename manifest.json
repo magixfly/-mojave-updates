@@ -1,8 +1,8 @@
 {
- "fw": "V2.145",
- "fwDatei": "firmware/Core_V2.145.bin",
- "fwGroesse": 2127040,
- "fwMd5": "10f6fa5d635b722fe36ed46af3daea57",
+ "fw": "V2.146",
+ "fwDatei": "firmware/Core_V2.146.bin",
+ "fwGroesse": 2129872,
+ "fwMd5": "3d0ed20d234031b4d8461be7f92a2ef6",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.146",
+   "t": [
+    "FC line paced below its limit (steering and GPS first), more diagnosis columns in the ride recording"
+   ]
+  },
+  {
    "v": "V2.145",
    "t": [
     "Removed the unused ESP-NOW/Navi radio code and page leftovers"
@@ -169,12 +175,6 @@
    "v": "V2.132",
    "t": [
     "Fix: learning and following never started (GPS fix value)"
-   ]
-  },
-  {
-   "v": "V2.131",
-   "t": [
-    "Autonomous: the Core learns the car (steering centre, steering angle, throttle per speed); /api/auto for the Route Planner; shadow mode removed"
    ]
   }
  ]
