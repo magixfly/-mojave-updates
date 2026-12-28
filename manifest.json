@@ -1,8 +1,8 @@
 {
- "fw": "V2.159",
- "fwDatei": "firmware/Core_V2.159.bin",
- "fwGroesse": 2156832,
- "fwMd5": "7e6d8681169812ffee45b128435f41e4",
+ "fw": "V2.160",
+ "fwDatei": "firmware/Core_V2.160.bin",
+ "fwGroesse": 2158064,
+ "fwMd5": "ac07cfe13434575f01fa2dc572646526",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.160",
+   "t": [
+    "Welcome light 'Sweep' redesigned: spark, ice-blue comet, stacking segments, bright wave"
+   ]
+  },
+  {
    "v": "V2.159",
    "t": [
     "Welcome light when the battery is plugged in: Sweep, Scanner or Heartbeat (Outputs page, with 'Play now')"
@@ -170,12 +176,6 @@
    "v": "V2.146",
    "t": [
     "FC line paced below its limit (steering and GPS first), more diagnosis columns in the ride recording"
-   ]
-  },
-  {
-   "v": "V2.145",
-   "t": [
-    "Removed the unused ESP-NOW/Navi radio code and page leftovers"
    ]
   }
  ]
