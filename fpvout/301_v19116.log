@@ -1,0 +1,8 @@
+== 301_v19116 on mojave-fpv, 2026-12-28 16:10:44, FPV V1.9.115 ==
+VERSION = "V1.9.116"
+active active active 
+page: PAGE_V = "V1.9.116"  switch on the main page: 1  net now: {"kind": "lte", "name": "", "sig": null, "dev": "eth1", "other": "", "wifi_on": false, "lte_up": true}
+settings groups without a place on the page: none
+[100%] done
+
+== exit code 0, 11.1 s ==
