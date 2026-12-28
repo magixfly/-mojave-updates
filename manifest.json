@@ -1,8 +1,8 @@
 {
- "fw": "V2.147",
- "fwDatei": "firmware/Core_V2.147.bin",
- "fwGroesse": 2129952,
- "fwMd5": "5284b2e69e87496055e8605439cfb199",
+ "fw": "V2.148",
+ "fwDatei": "firmware/Core_V2.148.bin",
+ "fwGroesse": 2130128,
+ "fwMd5": "9e085d8494926a730632ce4ae691e55e",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.148",
+   "t": [
+    "Fixed: brake limit and look-ahead time were 0, so the Core never braked"
+   ]
+  },
+  {
    "v": "V2.147",
    "t": [
     "Fixed: FC response time was shown wrong"
@@ -169,12 +175,6 @@
    "v": "V2.134",
    "t": [
     "Learning: steering angle only from gentle corners (below 0.3 g)"
-   ]
-  },
-  {
-   "v": "V2.133",
-   "t": [
-    "Autonomous: gentle pull-away, learning at low speed, throttle never negative"
    ]
   }
  ]

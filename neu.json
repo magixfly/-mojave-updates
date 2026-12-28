@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.148",
+  "t": [
+   "Fixed: brake limit and look-ahead time were 0, so the Core never braked"
+  ]
+ },
+ {
   "v": "V2.147",
   "t": [
    "Fixed: FC response time was shown wrong"
