@@ -1,5 +1,12 @@
 [
  {
+  "v": "V2.154",
+  "t": [
+   "Lights: new option 'Four separate lights' – front left/right and rear left/right each with its own data wire, LED count and direction",
+   "Button 'Show' lights one of the four for checking"
+  ]
+ },
+ {
   "v": "V2.153",
   "t": [
    "LED chains: new switch 'Reverse one side' (left / right) for a strip half that is mounted the other way round"

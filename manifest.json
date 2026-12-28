@@ -1,8 +1,8 @@
 {
- "fw": "V2.153",
- "fwDatei": "firmware/Core_V2.153.bin",
- "fwGroesse": 2146160,
- "fwMd5": "d41e6ac3ac34aecfa861150f35ebda28",
+ "fw": "V2.154",
+ "fwDatei": "firmware/Core_V2.154.bin",
+ "fwGroesse": 2151648,
+ "fwMd5": "313db53aeb42d093489e94aeb1a1ebe5",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,13 @@
  ],
  "neu": [
   {
+   "v": "V2.154",
+   "t": [
+    "Lights: new option 'Four separate lights' – front left/right and rear left/right each with its own data wire, LED count and direction",
+    "Button 'Show' lights one of the four for checking"
+   ]
+  },
+  {
    "v": "V2.153",
    "t": [
     "LED chains: new switch 'Reverse one side' (left / right) for a strip half that is mounted the other way round"
@@ -169,12 +176,6 @@
    "v": "V2.140",
    "t": [
     "Autonomous: top speed also for routes from the Route Planner"
-   ]
-  },
-  {
-   "v": "V2.139",
-   "t": [
-    "Autonomous: top speed in km/h instead of percent, corner brake"
    ]
   }
  ]
