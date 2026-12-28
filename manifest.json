@@ -1,8 +1,8 @@
 {
- "fw": "V2.149",
- "fwDatei": "firmware/Core_V2.149.bin",
- "fwGroesse": 2141600,
- "fwMd5": "b41900966b47e088ecf3a83ce81e5ebf",
+ "fw": "V2.150",
+ "fwDatei": "firmware/Core_V2.150.bin",
+ "fwGroesse": 2142064,
+ "fwMd5": "67c82e834059426ce267a17946963578",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.150",
+   "t": [
+    "Web page: reload arrow lines up with the cards"
+   ]
+  },
+  {
    "v": "V2.149",
    "t": [
     "Automatic check of every ride with traffic light and suggestions"
@@ -169,12 +175,6 @@
    "v": "V2.136",
    "t": [
     "Autonomous: approach phase – the car may start away from the route"
-   ]
-  },
-  {
-   "v": "V2.135",
-   "t": [
-    "Finer throttle, calmer speed control, learning with smoothed turn rate, ride length and auto flag in the ride list, OSD fix"
    ]
   }
  ]

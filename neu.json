@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.150",
+  "t": [
+   "Web page: reload arrow lines up with the cards"
+  ]
+ },
+ {
   "v": "V2.149",
   "t": [
    "Automatic check of every ride with traffic light and suggestions"
