@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.157",
+  "t": [
+   "Automatic indicators only below a set speed (default 5 km/h, adjustable on the Outputs page)"
+  ]
+ },
+ {
   "v": "V2.156",
   "t": [
    "Indicators always start with the first LED when switched on"
