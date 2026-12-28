@@ -1,8 +1,8 @@
 {
- "fw": "V2.144",
- "fwDatei": "firmware/Core_V2.144.bin",
- "fwGroesse": 2140768,
- "fwMd5": "4ee7c52a54a8223bd0b6c77e7122ca5b",
+ "fw": "V2.145",
+ "fwDatei": "firmware/Core_V2.145.bin",
+ "fwGroesse": 2127040,
+ "fwMd5": "10f6fa5d635b722fe36ed46af3daea57",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.145",
+   "t": [
+    "Removed the unused ESP-NOW/Navi radio code and page leftovers"
+   ]
+  },
+  {
    "v": "V2.144",
    "t": [
     "Wi-Fi pause while armed, repeat lap from the transmitter, roaming code and espnow column removed"
@@ -169,12 +175,6 @@
    "v": "V2.131",
    "t": [
     "Autonomous: the Core learns the car (steering centre, steering angle, throttle per speed); /api/auto for the Route Planner; shadow mode removed"
-   ]
-  },
-  {
-   "v": "V2.130",
-   "t": [
-    "Autonomous: dry run for a car on a stand (steering and route commands real, throttle 0, no GPS)"
    ]
   }
  ]

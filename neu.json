@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.145",
+  "t": [
+   "Removed the unused ESP-NOW/Navi radio code and page leftovers"
+  ]
+ },
+ {
   "v": "V2.144",
   "t": [
    "Wi-Fi pause while armed, repeat lap from the transmitter, roaming code and espnow column removed"
