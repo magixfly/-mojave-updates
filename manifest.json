@@ -1,8 +1,8 @@
 {
- "fw": "V2.148",
- "fwDatei": "firmware/Core_V2.148.bin",
- "fwGroesse": 2130128,
- "fwMd5": "9e085d8494926a730632ce4ae691e55e",
+ "fw": "V2.149",
+ "fwDatei": "firmware/Core_V2.149.bin",
+ "fwGroesse": 2141600,
+ "fwMd5": "b41900966b47e088ecf3a83ce81e5ebf",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.149",
+   "t": [
+    "Automatic check of every ride with traffic light and suggestions"
+   ]
+  },
+  {
    "v": "V2.148",
    "t": [
     "Fixed: brake limit and look-ahead time were 0, so the Core never braked"
@@ -169,12 +175,6 @@
    "v": "V2.135",
    "t": [
     "Finer throttle, calmer speed control, learning with smoothed turn rate, ride length and auto flag in the ride list, OSD fix"
-   ]
-  },
-  {
-   "v": "V2.134",
-   "t": [
-    "Learning: steering angle only from gentle corners (below 0.3 g)"
    ]
   }
  ]

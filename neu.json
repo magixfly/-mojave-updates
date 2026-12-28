@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.149",
+  "t": [
+   "Automatic check of every ride with traffic light and suggestions"
+  ]
+ },
+ {
   "v": "V2.148",
   "t": [
    "Fixed: brake limit and look-ahead time were 0, so the Core never braked"
