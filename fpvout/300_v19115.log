@@ -1,0 +1,8 @@
+== 300_v19115 on mojave-fpv, 2026-12-28 16:00:06, FPV V1.9.114 ==
+VERSION = "V1.9.115"
+active active active 
+page: PAGE_V = "V1.9.115"  fix in the page: 4
+settings groups without a place on the page: none
+[100%] done
+
+== exit code 0, 13.8 s ==
