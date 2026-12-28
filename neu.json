@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.156",
+  "t": [
+   "Indicators always start with the first LED when switched on"
+  ]
+ },
+ {
   "v": "V2.155",
   "t": [
    "Fix: switching 'Four separate lights' on or off could crash and restart the Core"

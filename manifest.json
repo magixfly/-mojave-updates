@@ -1,8 +1,8 @@
 {
- "fw": "V2.155",
- "fwDatei": "firmware/Core_V2.155.bin",
- "fwGroesse": 2151040,
- "fwMd5": "822f0564ebd63819b8dfbfaa87b8eb10",
+ "fw": "V2.156",
+ "fwDatei": "firmware/Core_V2.156.bin",
+ "fwGroesse": 2151232,
+ "fwMd5": "415cb32ccae8975e5ed2205029bad9de",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.156",
+   "t": [
+    "Indicators always start with the first LED when switched on"
+   ]
+  },
+  {
    "v": "V2.155",
    "t": [
     "Fix: switching 'Four separate lights' on or off could crash and restart the Core"
@@ -170,12 +176,6 @@
    "v": "V2.142",
    "t": [
     "Ride recording: hdop, eph_m, gps_err"
-   ]
-  },
-  {
-   "v": "V2.141",
-   "t": [
-    "Autonomous: braking (stop points, route end, too fast, after an abort), calmer steering at speed"
    ]
   }
  ]
