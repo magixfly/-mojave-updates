@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.153",
+  "t": [
+   "LED chains: new switch 'Reverse one side' (left / right) for a strip half that is mounted the other way round"
+  ]
+ },
+ {
   "v": "V2.152",
   "t": [
    "Web page: the IP address of the Core is shown at the top of every page"

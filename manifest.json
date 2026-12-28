@@ -1,8 +1,8 @@
 {
- "fw": "V2.152",
- "fwDatei": "firmware/Core_V2.152.bin",
- "fwGroesse": 2144832,
- "fwMd5": "5f7649c576ea28cabf9096da2fc8683b",
+ "fw": "V2.153",
+ "fwDatei": "firmware/Core_V2.153.bin",
+ "fwGroesse": 2146160,
+ "fwMd5": "d41e6ac3ac34aecfa861150f35ebda28",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.153",
+   "t": [
+    "LED chains: new switch 'Reverse one side' (left / right) for a strip half that is mounted the other way round"
+   ]
+  },
+  {
    "v": "V2.152",
    "t": [
     "Web page: the IP address of the Core is shown at the top of every page"
@@ -169,12 +175,6 @@
    "v": "V2.139",
    "t": [
     "Autonomous: top speed in km/h instead of percent, corner brake"
-   ]
-  },
-  {
-   "v": "V2.138",
-   "t": [
-    "Learning: steering angle learned faster (steering smoothed like the turn rate, short drop-outs tolerated)"
    ]
   }
  ]
