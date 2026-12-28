@@ -1,8 +1,8 @@
 {
- "fw": "V2.160",
- "fwDatei": "firmware/Core_V2.160.bin",
- "fwGroesse": 2158064,
- "fwMd5": "ac07cfe13434575f01fa2dc572646526",
+ "fw": "V2.161",
+ "fwDatei": "firmware/Core_V2.161.bin",
+ "fwGroesse": 2158224,
+ "fwMd5": "94b3359cf79fa2a365ef9b5706ff0398",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.161",
+   "t": [
+    "Welcome light Sweep: pure white, more flashes"
+   ]
+  },
+  {
    "v": "V2.160",
    "t": [
     "Welcome light 'Sweep' redesigned: spark, ice-blue comet, stacking segments, bright wave"
@@ -170,12 +176,6 @@
    "v": "V2.147",
    "t": [
     "Fixed: FC response time was shown wrong"
-   ]
-  },
-  {
-   "v": "V2.146",
-   "t": [
-    "FC line paced below its limit (steering and GPS first), more diagnosis columns in the ride recording"
    ]
   }
  ]
