@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.155",
+  "t": [
+   "Fix: switching 'Four separate lights' on or off could crash and restart the Core"
+  ]
+ },
+ {
   "v": "V2.154",
   "t": [
    "Lights: new option 'Four separate lights' – front left/right and rear left/right each with its own data wire, LED count and direction",

@@ -1,8 +1,8 @@
 {
- "fw": "V2.154",
- "fwDatei": "firmware/Core_V2.154.bin",
- "fwGroesse": 2151648,
- "fwMd5": "313db53aeb42d093489e94aeb1a1ebe5",
+ "fw": "V2.155",
+ "fwDatei": "firmware/Core_V2.155.bin",
+ "fwGroesse": 2151040,
+ "fwMd5": "822f0564ebd63819b8dfbfaa87b8eb10",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.155",
+   "t": [
+    "Fix: switching 'Four separate lights' on or off could crash and restart the Core"
+   ]
+  },
+  {
    "v": "V2.154",
    "t": [
     "Lights: new option 'Four separate lights' – front left/right and rear left/right each with its own data wire, LED count and direction",
@@ -170,12 +176,6 @@
    "v": "V2.141",
    "t": [
     "Autonomous: braking (stop points, route end, too fast, after an abort), calmer steering at speed"
-   ]
-  },
-  {
-   "v": "V2.140",
-   "t": [
-    "Autonomous: top speed also for routes from the Route Planner"
    ]
   }
  ]
