@@ -1,8 +1,8 @@
 {
- "fw": "V2.146",
- "fwDatei": "firmware/Core_V2.146.bin",
- "fwGroesse": 2129872,
- "fwMd5": "3d0ed20d234031b4d8461be7f92a2ef6",
+ "fw": "V2.147",
+ "fwDatei": "firmware/Core_V2.147.bin",
+ "fwGroesse": 2129952,
+ "fwMd5": "5284b2e69e87496055e8605439cfb199",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.147",
+   "t": [
+    "Fixed: FC response time was shown wrong"
+   ]
+  },
+  {
    "v": "V2.146",
    "t": [
     "FC line paced below its limit (steering and GPS first), more diagnosis columns in the ride recording"
@@ -169,12 +175,6 @@
    "v": "V2.133",
    "t": [
     "Autonomous: gentle pull-away, learning at low speed, throttle never negative"
-   ]
-  },
-  {
-   "v": "V2.132",
-   "t": [
-    "Fix: learning and following never started (GPS fix value)"
    ]
   }
  ]

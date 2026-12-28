@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.147",
+  "t": [
+   "Fixed: FC response time was shown wrong"
+  ]
+ },
+ {
   "v": "V2.146",
   "t": [
    "FC line paced below its limit (steering and GPS first), more diagnosis columns in the ride recording"
