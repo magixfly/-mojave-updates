@@ -1,8 +1,8 @@
 {
- "fw": "V2.161",
- "fwDatei": "firmware/Core_V2.161.bin",
- "fwGroesse": 2158224,
- "fwMd5": "94b3359cf79fa2a365ef9b5706ff0398",
+ "fw": "V2.162",
+ "fwDatei": "firmware/Core_V2.162.bin",
+ "fwGroesse": 2159184,
+ "fwMd5": "af282f0c91fae52121db2889b1b9d34c",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.162",
+   "t": [
+    "Four separate lights: swap left/right (front, rear); rear swapped now"
+   ]
+  },
+  {
    "v": "V2.161",
    "t": [
     "Welcome light Sweep: pure white, more flashes"
@@ -170,12 +176,6 @@
    "v": "V2.148",
    "t": [
     "Fixed: brake limit and look-ahead time were 0, so the Core never braked"
-   ]
-  },
-  {
-   "v": "V2.147",
-   "t": [
-    "Fixed: FC response time was shown wrong"
    ]
   }
  ]

@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.162",
+  "t": [
+   "Four separate lights: swap left/right (front, rear); rear swapped now"
+  ]
+ },
+ {
   "v": "V2.161",
   "t": [
    "Welcome light Sweep: pure white, more flashes"
