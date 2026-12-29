@@ -1,8 +1,8 @@
 {
- "fw": "V2.191",
- "fwDatei": "firmware/Core_V2.191.bin",
- "fwGroesse": 2205792,
- "fwMd5": "a05b5986bda5282cadb2cb4e246c7573",
+ "fw": "V2.192",
+ "fwDatei": "firmware/Core_V2.192.bin",
+ "fwGroesse": 2207200,
+ "fwMd5": "b35469154c9cfb7c04905bfca021e44c",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.192",
+   "t": [
+    "Autonomous: no more swinging, sand pile not remembered as hill"
+   ]
+  },
+  {
    "v": "V2.191",
    "t": [
     "Compensates battery voltage for replayed throttle"
@@ -169,12 +175,6 @@
    "v": "V2.178",
    "t": [
     "Autonomous: repeats parts you drove backwards on purpose"
-   ]
-  },
-  {
-   "v": "V2.177",
-   "t": [
-    "Autonomous: never drive backwards, also after the end"
    ]
   }
  ]

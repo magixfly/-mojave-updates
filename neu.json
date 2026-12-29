@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.192",
+  "t": [
+   "Autonomous: no more swinging, sand pile not remembered as hill"
+  ]
+ },
+ {
   "v": "V2.191",
   "t": [
    "Compensates battery voltage for replayed throttle"
