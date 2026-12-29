@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.201",
+  "t": [
+   "Core V2.201: fix crash at start of an autonomous ride, GPS settling 20 s"
+  ]
+ },
+ {
   "v": "V2.200",
   "t": [
    "Core V2.200: simpler Autonomous page, ride list fits the phone"
