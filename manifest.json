@@ -1,8 +1,8 @@
 {
- "fw": "V2.177",
- "fwDatei": "firmware/Core_V2.177.bin",
- "fwGroesse": 2180736,
- "fwMd5": "7bb2f683f9d3056107d475b84f300a39",
+ "fw": "V2.178",
+ "fwDatei": "firmware/Core_V2.178.bin",
+ "fwGroesse": 2187056,
+ "fwMd5": "83d1c68c9f86162c20329387b46d468b",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.178",
+   "t": [
+    "Autonomous: repeats parts you drove backwards on purpose"
+   ]
+  },
+  {
    "v": "V2.177",
    "t": [
     "Autonomous: never drive backwards, also after the end"
@@ -169,12 +175,6 @@
    "v": "V2.164",
    "t": [
     "Reverse light follows the throttle like the ESC, in both directions"
-   ]
-  },
-  {
-   "v": "V2.163",
-   "t": [
-    "Reverse light: rear lights turn white in reverse gear, brightness adjustable"
    ]
   }
  ]

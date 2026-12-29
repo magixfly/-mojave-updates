@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.178",
+  "t": [
+   "Autonomous: repeats parts you drove backwards on purpose"
+  ]
+ },
+ {
   "v": "V2.177",
   "t": [
    "Autonomous: never drive backwards, also after the end"
