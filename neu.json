@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.180",
+  "t": [
+   "Start with the transmitter only: AUTO on - off - on"
+  ]
+ },
+ {
   "v": "V2.179",
   "t": [
    "After Load ride the transmitter is enough: arm, AUTO on once"
