@@ -1,8 +1,8 @@
 {
- "fw": "V2.163",
- "fwDatei": "firmware/Core_V2.163.bin",
- "fwGroesse": 2160192,
- "fwMd5": "83db8648347f66e45db4ac6d0c8cea40",
+ "fw": "V2.164",
+ "fwDatei": "firmware/Core_V2.164.bin",
+ "fwGroesse": 2160752,
+ "fwMd5": "0249b5eee7de2b8a0bd7aac53118e4ab",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.164",
+   "t": [
+    "Reverse light follows the throttle like the ESC, in both directions"
+   ]
+  },
+  {
    "v": "V2.163",
    "t": [
     "Reverse light: rear lights turn white in reverse gear, brightness adjustable"
@@ -170,12 +176,6 @@
    "v": "V2.150",
    "t": [
     "Web page: reload arrow lines up with the cards"
-   ]
-  },
-  {
-   "v": "V2.149",
-   "t": [
-    "Automatic check of every ride with traffic light and suggestions"
    ]
   }
  ]

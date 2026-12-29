@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.164",
+  "t": [
+   "Reverse light follows the throttle like the ESC, in both directions"
+  ]
+ },
+ {
   "v": "V2.163",
   "t": [
    "Reverse light: rear lights turn white in reverse gear, brightness adjustable"
