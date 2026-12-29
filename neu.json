@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.175",
+  "t": [
+   "AUTO switch decides: 1500 with limits, 2000 without"
+  ]
+ },
+ {
   "v": "V2.174",
   "t": [
    "Exact replay: no early braking before the end"
