@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.196",
+  "t": [
+   "Autonomous: less throttle when carried away from the line"
+  ]
+ },
+ {
   "v": "V2.195",
   "t": [
    "Lights: hard braking goes completely dark between flashes"

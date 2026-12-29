@@ -1,8 +1,8 @@
 {
- "fw": "V2.195",
- "fwDatei": "firmware/Core_V2.195.bin",
- "fwGroesse": 2211984,
- "fwMd5": "b2a1db724622c2fe63ba6b21a1f3ae92",
+ "fw": "V2.196",
+ "fwDatei": "firmware/Core_V2.196.bin",
+ "fwGroesse": 2213232,
+ "fwMd5": "1c8b01c8816046d531d8b57f7ab47ec6",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.196",
+   "t": [
+    "Autonomous: less throttle when carried away from the line"
+   ]
+  },
+  {
    "v": "V2.195",
    "t": [
     "Lights: hard braking goes completely dark between flashes"
@@ -169,12 +175,6 @@
    "v": "V2.182",
    "t": [
     "Safety: no full braking off the line, slide detection, gentle catching up"
-   ]
-  },
-  {
-   "v": "V2.181",
-   "t": [
-    "Fix: heading offset learned (no false backwards stop); way back keeps the lap; AUTO switch stops welcome light"
    ]
   }
  ]
