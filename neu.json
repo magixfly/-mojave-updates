@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.195",
+  "t": [
+   "Lights: hard braking goes completely dark between flashes"
+  ]
+ },
+ {
   "v": "V2.194",
   "t": [
    "Autonomous (optional): remembers crash spots and drives slower there"

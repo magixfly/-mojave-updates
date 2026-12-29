@@ -1,8 +1,8 @@
 {
- "fw": "V2.194",
- "fwDatei": "firmware/Core_V2.194.bin",
- "fwGroesse": 2211616,
- "fwMd5": "7fceb4ecc15059d1ad6f6d7c2ee296fd",
+ "fw": "V2.195",
+ "fwDatei": "firmware/Core_V2.195.bin",
+ "fwGroesse": 2211984,
+ "fwMd5": "b2a1db724622c2fe63ba6b21a1f3ae92",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.195",
+   "t": [
+    "Lights: hard braking goes completely dark between flashes"
+   ]
+  },
+  {
    "v": "V2.194",
    "t": [
     "Autonomous (optional): remembers crash spots and drives slower there"
@@ -169,12 +175,6 @@
    "v": "V2.181",
    "t": [
     "Fix: heading offset learned (no false backwards stop); way back keeps the lap; AUTO switch stops welcome light"
-   ]
-  },
-  {
-   "v": "V2.180",
-   "t": [
-    "Start with the transmitter only: AUTO on - off - on"
    ]
   }
  ]
