@@ -1,8 +1,8 @@
 {
- "fw": "V2.169",
- "fwDatei": "firmware/Core_V2.169.bin",
- "fwGroesse": 2169552,
- "fwMd5": "97f3cf3910b2b7a46f6ebdb916ce955d",
+ "fw": "V2.170",
+ "fwDatei": "firmware/Core_V2.170.bin",
+ "fwGroesse": 2171760,
+ "fwMd5": "795a84b8822217de4e5553ecdf09a31e",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.170",
+   "t": [
+    "Check for updates and Update now at the top of every page (GitHub firmware only)"
+   ]
+  },
+  {
    "v": "V2.169",
    "t": [
     "Autonomous: drive exactly like I did (speed, steering, throttle); lap for the transmitter survives restart"
@@ -169,12 +175,6 @@
    "v": "V2.156",
    "t": [
     "Indicators always start with the first LED when switched on"
-   ]
-  },
-  {
-   "v": "V2.155",
-   "t": [
-    "Fix: switching 'Four separate lights' on or off could crash and restart the Core"
    ]
   }
  ]

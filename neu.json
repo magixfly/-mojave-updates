@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.170",
+  "t": [
+   "Check for updates and Update now at the top of every page (GitHub firmware only)"
+  ]
+ },
+ {
   "v": "V2.169",
   "t": [
    "Autonomous: drive exactly like I did (speed, steering, throttle); lap for the transmitter survives restart"
