@@ -1,8 +1,8 @@
 {
- "fw": "V2.173",
- "fwDatei": "firmware/Core_V2.173.bin",
- "fwGroesse": 2176720,
- "fwMd5": "e1de954050b3135892fae19c61ba4b1b",
+ "fw": "V2.174",
+ "fwDatei": "firmware/Core_V2.174.bin",
+ "fwGroesse": 2176816,
+ "fwMd5": "7239bc688c01e0a3e0b78fa14a303573",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.174",
+   "t": [
+    "Exact replay: no early braking before the end"
+   ]
+  },
+  {
    "v": "V2.173",
    "t": [
     "Exact replay without limits, page shows your top speed and throttle"
@@ -169,12 +175,6 @@
    "v": "V2.160",
    "t": [
     "Welcome light 'Sweep' redesigned: spark, ice-blue comet, stacking segments, bright wave"
-   ]
-  },
-  {
-   "v": "V2.159",
-   "t": [
-    "Welcome light when the battery is plugged in: Sweep, Scanner or Heartbeat (Outputs page, with 'Play now')"
    ]
   }
  ]
