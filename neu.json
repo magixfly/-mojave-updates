@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.183",
+  "t": [
+   "Steering compensation at speed: stays closer to the line"
+  ]
+ },
+ {
   "v": "V2.182",
   "t": [
    "Safety: no full braking off the line, slide detection, gentle catching up"

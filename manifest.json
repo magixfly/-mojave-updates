@@ -1,8 +1,8 @@
 {
- "fw": "V2.182",
- "fwDatei": "firmware/Core_V2.182.bin",
- "fwGroesse": 2191232,
- "fwMd5": "395147336f1e736a71351dab97c384f8",
+ "fw": "V2.183",
+ "fwDatei": "firmware/Core_V2.183.bin",
+ "fwGroesse": 2191984,
+ "fwMd5": "5575b41826d753ab791a3a22cb6deba7",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.183",
+   "t": [
+    "Steering compensation at speed: stays closer to the line"
+   ]
+  },
+  {
    "v": "V2.182",
    "t": [
     "Safety: no full braking off the line, slide detection, gentle catching up"
@@ -169,12 +175,6 @@
    "v": "V2.169",
    "t": [
     "Autonomous: drive exactly like I did (speed, steering, throttle); lap for the transmitter survives restart"
-   ]
-  },
-  {
-   "v": "V2.168",
-   "t": [
-    "Autonomous: corners at your own speed, brake light when the Core brakes"
    ]
   }
  ]
