@@ -1,8 +1,8 @@
 {
- "fw": "V2.196",
- "fwDatei": "firmware/Core_V2.196.bin",
- "fwGroesse": 2213232,
- "fwMd5": "1c8b01c8816046d531d8b57f7ab47ec6",
+ "fw": "V2.197",
+ "fwDatei": "firmware/Core_V2.197.bin",
+ "fwGroesse": 2221248,
+ "fwMd5": "93f3901cba7a92220489019b571d200a",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.197",
+   "t": [
+    "Autonomous: one switch - drive slower at crash spots, taken from your last rides"
+   ]
+  },
+  {
    "v": "V2.196",
    "t": [
     "Autonomous: less throttle when carried away from the line"
@@ -169,12 +175,6 @@
    "v": "V2.183",
    "t": [
     "Steering compensation at speed: stays closer to the line"
-   ]
-  },
-  {
-   "v": "V2.182",
-   "t": [
-    "Safety: no full braking off the line, slide detection, gentle catching up"
    ]
   }
  ]

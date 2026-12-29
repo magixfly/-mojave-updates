@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.197",
+  "t": [
+   "Autonomous: one switch - drive slower at crash spots, taken from your last rides"
+  ]
+ },
+ {
   "v": "V2.196",
   "t": [
    "Autonomous: less throttle when carried away from the line"
