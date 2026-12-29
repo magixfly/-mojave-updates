@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.203",
+  "t": [
+   "Core V2.203: crash spots get faster after clean passes, only recent rides"
+  ]
+ },
+ {
   "v": "V2.202",
   "t": [
    "Core V2.202: back to own speed on straights after slowed places"
