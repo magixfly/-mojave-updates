@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.167",
+  "t": [
+   "Ride evaluation: Wi-Fi no longer shown as searching while the radio was off"
+  ]
+ },
+ {
   "v": "V2.166",
   "t": [
    "Welcome light also after every arming"

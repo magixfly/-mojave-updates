@@ -1,8 +1,8 @@
 {
- "fw": "V2.166",
- "fwDatei": "firmware/Core_V2.166.bin",
- "fwGroesse": 2162576,
- "fwMd5": "ffadf4ea74bbec5b59f29a5aadea2b99",
+ "fw": "V2.167",
+ "fwDatei": "firmware/Core_V2.167.bin",
+ "fwGroesse": 2162784,
+ "fwMd5": "b7740f736dde6fddfd7cf4734dacde2e",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.167",
+   "t": [
+    "Ride evaluation: Wi-Fi no longer shown as searching while the radio was off"
+   ]
+  },
+  {
    "v": "V2.166",
    "t": [
     "Welcome light also after every arming"
@@ -170,12 +176,6 @@
    "v": "V2.153",
    "t": [
     "LED chains: new switch 'Reverse one side' (left / right) for a strip half that is mounted the other way round"
-   ]
-  },
-  {
-   "v": "V2.152",
-   "t": [
-    "Web page: the IP address of the Core is shown at the top of every page"
    ]
   }
  ]
