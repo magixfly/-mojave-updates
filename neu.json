@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.166",
+  "t": [
+   "Welcome light also after every arming"
+  ]
+ },
+ {
   "v": "V2.165",
   "t": [
    "Wi-Fi after disarm: straight back to the last network, radio restarts itself if needed, mojave.local announced after every connect"

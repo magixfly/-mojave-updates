@@ -1,8 +1,8 @@
 {
- "fw": "V2.165",
- "fwDatei": "firmware/Core_V2.165.bin",
- "fwGroesse": 2162240,
- "fwMd5": "b698a7141ef3a52af261a65206296acb",
+ "fw": "V2.166",
+ "fwDatei": "firmware/Core_V2.166.bin",
+ "fwGroesse": 2162576,
+ "fwMd5": "ffadf4ea74bbec5b59f29a5aadea2b99",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.166",
+   "t": [
+    "Welcome light also after every arming"
+   ]
+  },
+  {
    "v": "V2.165",
    "t": [
     "Wi-Fi after disarm: straight back to the last network, radio restarts itself if needed, mojave.local announced after every connect"
@@ -170,12 +176,6 @@
    "v": "V2.152",
    "t": [
     "Web page: the IP address of the Core is shown at the top of every page"
-   ]
-  },
-  {
-   "v": "V2.151",
-   "t": [
-    "Home Wi-Fi: joins the strongest access point; clearer Wi-Fi page"
    ]
   }
  ]
