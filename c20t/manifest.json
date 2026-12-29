@@ -1,10 +1,14 @@
 {
- "fw":"4.999.62",
- "ver":"4.62",
- "file":"firmware/C20T_HeadTracking_V4.62.bin",
- "size":1484832,
- "md5":"23bf08761b1f483f79a36d7d8bf9092b",
+ "fw":"4.999.63",
+ "ver":"4.63",
+ "file":"firmware/C20T_HeadTracking_V4.63.bin",
+ "size":1485792,
+ "md5":"f76835fdf927ee59a5f5e3eb10b848c4",
  "notes":[
+  {
+   "v":"4.63",
+   "t":"• Goggles put down: after 5 seconds without any movement the camera goes to the rest position and tracking stays off until you switch it on again\n• Seconds and sensitivity can be set on the page Setup (0 seconds = never)"
+  },
   {
    "v":"4.62",
    "t":"• Movement: moving picture of head and camera; for each axis you set how far the camera goes to each side\n• Pitch and roll use the head angle too (45 and 30 degrees); head gain is gone, old settings are converted once"
@@ -84,10 +88,6 @@
   {
    "v":"4.43",
    "t":"• Page rearranged: buttons at the top jump to each section; servo settings, servo tester and movement test are together; Wi-Fi, OSD, gestures, wiring and model have their own sections\n• iPhone: numbers and lists no longer cut off, larger tick boxes, more room because the header scrolls away\n• Wiring plan keeps its size after turning the phone"
-  },
-  {
-   "v":"4.42",
-   "t":"• Servos: list of servo types removed; standard is 1000-2000 us with the centre at 1500 us (saved settings stay as they are), the real ends are found with the servo tester"
   }
  ],
  "gimbal":{
