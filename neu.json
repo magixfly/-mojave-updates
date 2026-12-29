@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.193",
+  "t": [
+   "Autonomous: no catching up, earlier lift, recovers after a slide"
+  ]
+ },
+ {
   "v": "V2.192",
   "t": [
    "Autonomous: no more swinging, sand pile not remembered as hill"

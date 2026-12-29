@@ -1,8 +1,8 @@
 {
- "fw": "V2.192",
- "fwDatei": "firmware/Core_V2.192.bin",
- "fwGroesse": 2207200,
- "fwMd5": "b35469154c9cfb7c04905bfca021e44c",
+ "fw": "V2.193",
+ "fwDatei": "firmware/Core_V2.193.bin",
+ "fwGroesse": 2207760,
+ "fwMd5": "e8c024a733c38df1637dfef28daab1fb",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.193",
+   "t": [
+    "Autonomous: no catching up, earlier lift, recovers after a slide"
+   ]
+  },
+  {
    "v": "V2.192",
    "t": [
     "Autonomous: no more swinging, sand pile not remembered as hill"
@@ -169,12 +175,6 @@
    "v": "V2.179",
    "t": [
     "After Load ride the transmitter is enough: arm, AUTO on once"
-   ]
-  },
-  {
-   "v": "V2.178",
-   "t": [
-    "Autonomous: repeats parts you drove backwards on purpose"
    ]
   }
  ]
