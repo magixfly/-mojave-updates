@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.199",
+  "t": [
+   "Core V2.199: learns from every ride, GPS settling check, molehill fix"
+  ]
+ },
+ {
   "v": "V2.198",
   "t": [
    "Check for updates: progress bar from the start, page no longer hangs"

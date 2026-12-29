@@ -1,8 +1,8 @@
 {
- "fw": "V2.198",
- "fwDatei": "firmware/Core_V2.198.bin",
- "fwGroesse": 2225072,
- "fwMd5": "9695b17036a1475324b8087d2432486c",
+ "fw": "V2.199",
+ "fwDatei": "firmware/Core_V2.199.bin",
+ "fwGroesse": 2232000,
+ "fwMd5": "5a5d5cb1c925106a15333f25d4a78974",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.199",
+   "t": [
+    "Core V2.199: learns from every ride, GPS settling check, molehill fix"
+   ]
+  },
+  {
    "v": "V2.198",
    "t": [
     "Check for updates: progress bar from the start, page no longer hangs"
@@ -169,12 +175,6 @@
    "v": "V2.185",
    "t": [
     "Short light animation after arming"
-   ]
-  },
-  {
-   "v": "V2.184",
-   "t": [
-    "Ground measurement, gyro stabilisation, tilt protection, tidy page"
    ]
   }
  ]
