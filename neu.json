@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.173",
+  "t": [
+   "Exact replay without limits, page shows your top speed and throttle"
+  ]
+ },
+ {
   "v": "V2.172",
   "t": [
    "Autonomous: stops when the car rolls over"
