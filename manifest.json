@@ -1,8 +1,8 @@
 {
- "fw": "V2.186",
- "fwDatei": "firmware/Core_V2.186.bin",
- "fwGroesse": 2199360,
- "fwMd5": "965234708cc3292b95d5132e9595a722",
+ "fw": "V2.187",
+ "fwDatei": "firmware/Core_V2.187.bin",
+ "fwGroesse": 2201760,
+ "fwMd5": "314bb09cf126b012e926cd5ead1c25a0",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.187",
+   "t": [
+    "Molehills: self-righting steering, remembers bumps"
+   ]
+  },
+  {
    "v": "V2.186",
    "t": [
     "Calmer steering: early unwind, expo; turning loops fixed"
@@ -169,12 +175,6 @@
    "v": "V2.173",
    "t": [
     "Exact replay without limits, page shows your top speed and throttle"
-   ]
-  },
-  {
-   "v": "V2.172",
-   "t": [
-    "Autonomous: stops when the car rolls over"
    ]
   }
  ]

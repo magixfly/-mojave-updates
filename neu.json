@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.187",
+  "t": [
+   "Molehills: self-righting steering, remembers bumps"
+  ]
+ },
+ {
   "v": "V2.186",
   "t": [
    "Calmer steering: early unwind, expo; turning loops fixed"
