@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.179",
+  "t": [
+   "After Load ride the transmitter is enough: arm, AUTO on once"
+  ]
+ },
+ {
   "v": "V2.178",
   "t": [
    "Autonomous: repeats parts you drove backwards on purpose"

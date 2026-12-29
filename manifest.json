@@ -1,8 +1,8 @@
 {
- "fw": "V2.178",
- "fwDatei": "firmware/Core_V2.178.bin",
- "fwGroesse": 2187056,
- "fwMd5": "83d1c68c9f86162c20329387b46d468b",
+ "fw": "V2.179",
+ "fwDatei": "firmware/Core_V2.179.bin",
+ "fwGroesse": 2187008,
+ "fwMd5": "f5a90672f738d3df27f3ae0c5fcfbd5b",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.179",
+   "t": [
+    "After Load ride the transmitter is enough: arm, AUTO on once"
+   ]
+  },
+  {
    "v": "V2.178",
    "t": [
     "Autonomous: repeats parts you drove backwards on purpose"
@@ -169,12 +175,6 @@
    "v": "V2.165",
    "t": [
     "Wi-Fi after disarm: straight back to the last network, radio restarts itself if needed, mojave.local announced after every connect"
-   ]
-  },
-  {
-   "v": "V2.164",
-   "t": [
-    "Reverse light follows the throttle like the ESC, in both directions"
    ]
   }
  ]
