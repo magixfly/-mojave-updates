@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.171",
+  "t": [
+   "Autonomous: stops when blocked, more throttle in corners"
+  ]
+ },
+ {
   "v": "V2.170",
   "t": [
    "Check for updates and Update now at the top of every page (GitHub firmware only)"

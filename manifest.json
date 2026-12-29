@@ -1,8 +1,8 @@
 {
- "fw": "V2.170",
- "fwDatei": "firmware/Core_V2.170.bin",
- "fwGroesse": 2171760,
- "fwMd5": "795a84b8822217de4e5553ecdf09a31e",
+ "fw": "V2.171",
+ "fwDatei": "firmware/Core_V2.171.bin",
+ "fwGroesse": 2174944,
+ "fwMd5": "c29a69402a6f2a6343636d92daa55733",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.171",
+   "t": [
+    "Autonomous: stops when blocked, more throttle in corners"
+   ]
+  },
+  {
    "v": "V2.170",
    "t": [
     "Check for updates and Update now at the top of every page (GitHub firmware only)"
@@ -169,12 +175,6 @@
    "v": "V2.157",
    "t": [
     "Automatic indicators only below a set speed (default 5 km/h, adjustable on the Outputs page)"
-   ]
-  },
-  {
-   "v": "V2.156",
-   "t": [
-    "Indicators always start with the first LED when switched on"
    ]
   }
  ]
