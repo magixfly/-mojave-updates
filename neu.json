@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.172",
+  "t": [
+   "Autonomous: stops when the car rolls over"
+  ]
+ },
+ {
   "v": "V2.171",
   "t": [
    "Autonomous: stops when blocked, more throttle in corners"
