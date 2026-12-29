@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.182",
+  "t": [
+   "Safety: no full braking off the line, slide detection, gentle catching up"
+  ]
+ },
+ {
   "v": "V2.181",
   "t": [
    "Fix: heading offset learned (no false backwards stop); way back keeps the lap; AUTO switch stops welcome light"
