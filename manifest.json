@@ -1,8 +1,8 @@
 {
- "fw": "V2.176",
- "fwDatei": "firmware/Core_V2.176.bin",
- "fwGroesse": 2180112,
- "fwMd5": "3ee8e7185dda420512a2affa7e2fc666",
+ "fw": "V2.177",
+ "fwDatei": "firmware/Core_V2.177.bin",
+ "fwGroesse": 2180736,
+ "fwMd5": "7bb2f683f9d3056107d475b84f300a39",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.177",
+   "t": [
+    "Autonomous: never drive backwards, also after the end"
+   ]
+  },
+  {
    "v": "V2.176",
    "t": [
     "Autonomous: no reverse after brake taps"
@@ -169,12 +175,6 @@
    "v": "V2.163",
    "t": [
     "Reverse light: rear lights turn white in reverse gear, brightness adjustable"
-   ]
-  },
-  {
-   "v": "V2.162",
-   "t": [
-    "Four separate lights: swap left/right (front, rear); rear swapped now"
    ]
   }
  ]
