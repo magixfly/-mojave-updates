@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.186",
+  "t": [
+   "Calmer steering: early unwind, expo; turning loops fixed"
+  ]
+ },
+ {
   "v": "V2.185",
   "t": [
    "Short light animation after arming"

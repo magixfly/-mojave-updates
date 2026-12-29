@@ -1,8 +1,8 @@
 {
- "fw": "V2.185",
- "fwDatei": "firmware/Core_V2.185.bin",
- "fwGroesse": 2196816,
- "fwMd5": "309744f7d7c833b30f2a9d30077d49a0",
+ "fw": "V2.186",
+ "fwDatei": "firmware/Core_V2.186.bin",
+ "fwGroesse": 2199360,
+ "fwMd5": "965234708cc3292b95d5132e9595a722",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.186",
+   "t": [
+    "Calmer steering: early unwind, expo; turning loops fixed"
+   ]
+  },
+  {
    "v": "V2.185",
    "t": [
     "Short light animation after arming"
@@ -169,12 +175,6 @@
    "v": "V2.172",
    "t": [
     "Autonomous: stops when the car rolls over"
-   ]
-  },
-  {
-   "v": "V2.171",
-   "t": [
-    "Autonomous: stops when blocked, more throttle in corners"
    ]
   }
  ]
