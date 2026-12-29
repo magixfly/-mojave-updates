@@ -1,8 +1,8 @@
 {
- "fw": "V2.184",
- "fwDatei": "firmware/Core_V2.184.bin",
- "fwGroesse": 2196304,
- "fwMd5": "ec29cf7bb7b82d81c73c272baecd9296",
+ "fw": "V2.185",
+ "fwDatei": "firmware/Core_V2.185.bin",
+ "fwGroesse": 2196816,
+ "fwMd5": "309744f7d7c833b30f2a9d30077d49a0",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.185",
+   "t": [
+    "Short light animation after arming"
+   ]
+  },
+  {
    "v": "V2.184",
    "t": [
     "Ground measurement, gyro stabilisation, tilt protection, tidy page"
@@ -169,12 +175,6 @@
    "v": "V2.171",
    "t": [
     "Autonomous: stops when blocked, more throttle in corners"
-   ]
-  },
-  {
-   "v": "V2.170",
-   "t": [
-    "Check for updates and Update now at the top of every page (GitHub firmware only)"
    ]
   }
  ]

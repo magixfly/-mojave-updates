@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.185",
+  "t": [
+   "Short light animation after arming"
+  ]
+ },
+ {
   "v": "V2.184",
   "t": [
    "Ground measurement, gyro stabilisation, tilt protection, tidy page"
