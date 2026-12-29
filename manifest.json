@@ -1,8 +1,8 @@
 {
- "fw": "V2.199",
- "fwDatei": "firmware/Core_V2.199.bin",
- "fwGroesse": 2232000,
- "fwMd5": "5a5d5cb1c925106a15333f25d4a78974",
+ "fw": "V2.200",
+ "fwDatei": "firmware/Core_V2.200.bin",
+ "fwGroesse": 2225056,
+ "fwMd5": "d2bb7968d102ee30d4d32953b5f37e80",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.200",
+   "t": [
+    "Core V2.200: simpler Autonomous page, ride list fits the phone"
+   ]
+  },
+  {
    "v": "V2.199",
    "t": [
     "Core V2.199: learns from every ride, GPS settling check, molehill fix"
@@ -169,12 +175,6 @@
    "v": "V2.186",
    "t": [
     "Calmer steering: early unwind, expo; turning loops fixed"
-   ]
-  },
-  {
-   "v": "V2.185",
-   "t": [
-    "Short light animation after arming"
    ]
   }
  ]
