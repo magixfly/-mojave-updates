@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.168",
+  "t": [
+   "Autonomous: corners at your own speed, brake light when the Core brakes"
+  ]
+ },
+ {
   "v": "V2.167",
   "t": [
    "Ride evaluation: Wi-Fi no longer shown as searching while the radio was off"
