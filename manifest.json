@@ -1,8 +1,8 @@
 {
- "fw": "V2.201",
- "fwDatei": "firmware/Core_V2.201.bin",
- "fwGroesse": 2225056,
- "fwMd5": "c29e5e6c6eae09d846de84c6c549ea1c",
+ "fw": "V2.202",
+ "fwDatei": "firmware/Core_V2.202.bin",
+ "fwGroesse": 2226160,
+ "fwMd5": "681898b55d54c6de7b3f99784530615f",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.202",
+   "t": [
+    "Core V2.202: back to own speed on straights after slowed places"
+   ]
+  },
+  {
    "v": "V2.201",
    "t": [
     "Core V2.201: fix crash at start of an autonomous ride, GPS settling 20 s"
@@ -169,12 +175,6 @@
    "v": "V2.188",
    "t": [
     "A crash ends the autonomous ride for good"
-   ]
-  },
-  {
-   "v": "V2.187",
-   "t": [
-    "Molehills: self-righting steering, remembers bumps"
    ]
   }
  ]
