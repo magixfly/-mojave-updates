@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.176",
+  "t": [
+   "Autonomous: no reverse after brake taps"
+  ]
+ },
+ {
   "v": "V2.175",
   "t": [
    "AUTO switch decides: 1500 with limits, 2000 without"
