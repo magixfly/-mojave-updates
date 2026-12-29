@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.191",
+  "t": [
+   "Compensates battery voltage for replayed throttle"
+  ]
+ },
+ {
   "v": "V2.190",
   "t": [
    "Lifts off earlier, gentler in corners, gyro slide detection"
