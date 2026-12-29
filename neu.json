@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.184",
+  "t": [
+   "Ground measurement, gyro stabilisation, tilt protection, tidy page"
+  ]
+ },
+ {
   "v": "V2.183",
   "t": [
    "Steering compensation at speed: stays closer to the line"
