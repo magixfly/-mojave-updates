@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.189",
+  "t": [
+   "Brake light animation when braking hard"
+  ]
+ },
+ {
   "v": "V2.188",
   "t": [
    "A crash ends the autonomous ride for good"

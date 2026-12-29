@@ -1,8 +1,8 @@
 {
- "fw": "V2.188",
- "fwDatei": "firmware/Core_V2.188.bin",
- "fwGroesse": 2202448,
- "fwMd5": "99e7e0efb36b7d9276e626973567b7b2",
+ "fw": "V2.189",
+ "fwDatei": "firmware/Core_V2.189.bin",
+ "fwGroesse": 2204272,
+ "fwMd5": "97453b40c3c47e252be713209f06d57d",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.189",
+   "t": [
+    "Brake light animation when braking hard"
+   ]
+  },
+  {
    "v": "V2.188",
    "t": [
     "A crash ends the autonomous ride for good"
@@ -169,12 +175,6 @@
    "v": "V2.175",
    "t": [
     "AUTO switch decides: 1500 with limits, 2000 without"
-   ]
-  },
-  {
-   "v": "V2.174",
-   "t": [
-    "Exact replay: no early braking before the end"
    ]
   }
  ]
