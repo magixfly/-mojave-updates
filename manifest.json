@@ -1,8 +1,8 @@
 {
- "fw": "V2.189",
- "fwDatei": "firmware/Core_V2.189.bin",
- "fwGroesse": 2204272,
- "fwMd5": "97453b40c3c47e252be713209f06d57d",
+ "fw": "V2.190",
+ "fwDatei": "firmware/Core_V2.190.bin",
+ "fwGroesse": 2205392,
+ "fwMd5": "0a083cd4ce39f44d3354a0131401a7a4",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.190",
+   "t": [
+    "Lifts off earlier, gentler in corners, gyro slide detection"
+   ]
+  },
+  {
    "v": "V2.189",
    "t": [
     "Brake light animation when braking hard"
@@ -169,12 +175,6 @@
    "v": "V2.176",
    "t": [
     "Autonomous: no reverse after brake taps"
-   ]
-  },
-  {
-   "v": "V2.175",
-   "t": [
-    "AUTO switch decides: 1500 with limits, 2000 without"
    ]
   }
  ]

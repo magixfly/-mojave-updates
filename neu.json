@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.190",
+  "t": [
+   "Lifts off earlier, gentler in corners, gyro slide detection"
+  ]
+ },
+ {
   "v": "V2.189",
   "t": [
    "Brake light animation when braking hard"
