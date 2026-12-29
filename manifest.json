@@ -1,8 +1,8 @@
 {
- "fw": "V2.197",
- "fwDatei": "firmware/Core_V2.197.bin",
- "fwGroesse": 2221248,
- "fwMd5": "93f3901cba7a92220489019b571d200a",
+ "fw": "V2.198",
+ "fwDatei": "firmware/Core_V2.198.bin",
+ "fwGroesse": 2225072,
+ "fwMd5": "9695b17036a1475324b8087d2432486c",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.198",
+   "t": [
+    "Check for updates: progress bar from the start, page no longer hangs"
+   ]
+  },
+  {
    "v": "V2.197",
    "t": [
     "Autonomous: one switch - drive slower at crash spots, taken from your last rides"
@@ -169,12 +175,6 @@
    "v": "V2.184",
    "t": [
     "Ground measurement, gyro stabilisation, tilt protection, tidy page"
-   ]
-  },
-  {
-   "v": "V2.183",
-   "t": [
-    "Steering compensation at speed: stays closer to the line"
    ]
   }
  ]
