@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.206",
+  "t": [
+   "V2.206: learns the line in corners, notices light touches, orange on the map"
+  ]
+ },
+ {
   "v": "V2.205",
   "t": [
    "V2.205: AUTO waits at your stops, start help, AUTO rides always saved"

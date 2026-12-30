@@ -1,8 +1,8 @@
 {
- "fw": "V2.205",
- "fwDatei": "firmware/Core_V2.205.bin",
- "fwGroesse": 2237312,
- "fwMd5": "deba35b35fe7d537aba20ae6e9ba09a7",
+ "fw": "V2.206",
+ "fwDatei": "firmware/Core_V2.206.bin",
+ "fwGroesse": 2248112,
+ "fwMd5": "77395017936a0bce219677b689e49025",
  "dateien": [
   {
    "p": "/anim/demon_eyes.mjv",
@@ -88,6 +88,12 @@
  ],
  "neu": [
   {
+   "v": "V2.206",
+   "t": [
+    "V2.206: learns the line in corners, notices light touches, orange on the map"
+   ]
+  },
+  {
    "v": "V2.205",
    "t": [
     "V2.205: AUTO waits at your stops, start help, AUTO rides always saved"
@@ -169,12 +175,6 @@
    "v": "V2.192",
    "t": [
     "Autonomous: no more swinging, sand pile not remembered as hill"
-   ]
-  },
-  {
-   "v": "V2.191",
-   "t": [
-    "Compensates battery voltage for replayed throttle"
    ]
   }
  ]
