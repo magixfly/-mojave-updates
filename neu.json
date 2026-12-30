@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.205",
+  "t": [
+   "V2.205: AUTO waits at your stops, start help, AUTO rides always saved"
+  ]
+ },
+ {
   "v": "V2.204",
   "t": [
    "Core V2.204: fast delete of many rides"
