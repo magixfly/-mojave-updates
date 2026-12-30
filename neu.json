@@ -1,5 +1,11 @@
 [
  {
+  "v": "V2.204",
+  "t": [
+   "Core V2.204: fast delete of many rides"
+  ]
+ },
+ {
   "v": "V2.203",
   "t": [
    "Core V2.203: crash spots get faster after clean passes, only recent rides"
