@@ -1,10 +1,14 @@
 {
- "fw":"4.999.63",
- "ver":"4.63",
- "file":"firmware/C20T_HeadTracking_V4.63.bin",
- "size":1485792,
- "md5":"f76835fdf927ee59a5f5e3eb10b848c4",
+ "fw":"4.999.64",
+ "ver":"4.64",
+ "file":"firmware/C20T_HeadTracking_V4.64.bin",
+ "size":1490384,
+ "md5":"1a209b0de9b730db9d36126a5792f624",
  "notes":[
+  {
+   "v":"4.64",
+   "t":"• Head data recorder: the last 3 recordings are kept, also after switching off\n• Every recording can have a name and can be shown or downloaded later"
+  },
   {
    "v":"4.63",
    "t":"• Goggles put down: after 5 seconds without any movement the camera goes to the rest position and tracking stays off until you switch it on again\n• Seconds and sensitivity can be set on the page Setup (0 seconds = never)"
@@ -84,10 +88,6 @@
   {
    "v":"4.44",
    "t":"• Servos: the servo moves along at once while you change \"Straight ahead\", and stays there as long as the field is selected"
-  },
-  {
-   "v":"4.43",
-   "t":"• Page rearranged: buttons at the top jump to each section; servo settings, servo tester and movement test are together; Wi-Fi, OSD, gestures, wiring and model have their own sections\n• iPhone: numbers and lists no longer cut off, larger tick boxes, more room because the header scrolls away\n• Wiring plan keeps its size after turning the phone"
   }
  ],
  "gimbal":{
