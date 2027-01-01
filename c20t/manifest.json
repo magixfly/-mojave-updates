@@ -1,10 +1,14 @@
 {
- "fw":"4.999.64",
- "ver":"4.64",
- "file":"firmware/C20T_HeadTracking_V4.64.bin",
- "size":1490384,
- "md5":"1a209b0de9b730db9d36126a5792f624",
+ "fw":"4.999.65",
+ "ver":"4.65",
+ "file":"firmware/C20T_HeadTracking_V4.65.bin",
+ "size":1491744,
+ "md5":"0d5d3a92fd6b73d14eb9f9735ce5f1f4",
  "notes":[
+  {
+   "v":"4.65",
+   "t":"• New head gestures: head up and hold, head down and hold - when pitch moves neither the gimbal nor a tilt servo\n• Switch on the page Gestures: head up / down only while tracking is on"
+  },
   {
    "v":"4.64",
    "t":"• Head data recorder: the last 3 recordings are kept, also after switching off\n• Every recording can have a name and can be shown or downloaded later"
@@ -84,10 +88,6 @@
   {
    "v":"4.45",
    "t":"• Movement test: starts softly at your centre and then runs at an even speed; it slows down only at the two ends\n• Movement test can be started while the servo tester is running"
-  },
-  {
-   "v":"4.44",
-   "t":"• Servos: the servo moves along at once while you change \"Straight ahead\", and stays there as long as the field is selected"
   }
  ],
  "gimbal":{
